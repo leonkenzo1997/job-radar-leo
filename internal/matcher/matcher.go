@@ -8,18 +8,86 @@ import (
 	"sort"
 	"strings"
 	"time"
+	"unicode"
+	"unicode/utf8"
 
 	"job-radar-leo/internal/models"
 )
 
 var (
-	reEmail      = regexp.MustCompile(`(?i)[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}`)
-	rePhone      = regexp.MustCompile(`(?:\+84|0)[35789][0-9.\-\s]{7,11}[0-9]`)
-	reZaloLink   = regexp.MustCompile(`(?i)https?://zalo\.me/[a-zA-Z0-9_./\-]+`)
-	reSalaryLine = regexp.MustCompile(`(?i)(?:up[ \t]*to|tới|đến|từ)?[ \t]*(?:\$[ \t]*\d[\d.,]*(?:[ \t]*(?:[-–~]|[ \t]+to[ \t]+)[ \t]*\$?[ \t]*\d[\d.,]*)?|\d[\d.,]*(?:[ \t]*(?:[-–~]|[ \t]+to[ \t]+)[ \t]*\d[\d.,]*)?[ \t]*(?:USD|\$|triệu|tr(?:$|[\s,.;)])|VNĐ|VND|M(?:$|[\s,.;)])))`)
-	reGoWord     = regexp.MustCompile(`(?i)(?:^|[^a-z0-9_])(golang|go)(?:$|[^a-z0-9_])`)
-	reGoGeneric  = regexp.MustCompile(`(?i)(?:^|[^a-z0-9_])go(?:$|[^a-z0-9_])`)
+	reEmail       = regexp.MustCompile(`(?i)[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}`)
+	rePhone       = regexp.MustCompile(`(?:\+84|0)[35789][0-9.\-\s]{7,11}[0-9]`)
+	reZaloLink    = regexp.MustCompile(`(?i)https?://zalo\.me/[a-zA-Z0-9_./\-]+`)
+	reSalaryLine  = regexp.MustCompile(`(?i)(?:up[ \t]*to|tới|đến|từ)?[ \t]*(?:\$[ \t]*\d[\d.,]*(?:[ \t]*(?:[-–~]|[ \t]+to[ \t]+)[ \t]*\$?[ \t]*\d[\d.,]*)?|\d[\d.,]*(?:[ \t]*(?:[-–~]|[ \t]+to[ \t]+)[ \t]*\d[\d.,]*)?[ \t]*(?:USD|\$|triệu|tr(?:$|[\s,.;)])|VNĐ|VND|M(?:$|[\s,.;)])))`)
+	reGoWord      = regexp.MustCompile(`(?i)(?:^|[^\p{L}\p{N}_])(golang|go)(?:$|[^\p{L}\p{N}_])`)
+	reSpacedDash  = regexp.MustCompile(`\s*[-–—]\s*`)
+	reSpacedSlash = regexp.MustCompile(`\s*/\s*`)
 )
+
+// foldVietnamese lowercases text and removes Vietnamese/Unicode diacritics (handles both NFC and NFD).
+func foldVietnamese(s string) string {
+	var b strings.Builder
+	b.Grow(len(s))
+	for _, r := range strings.ToLower(s) {
+		if unicode.Is(unicode.Mn, r) {
+			continue
+		}
+		switch r {
+		case 'à', 'á', 'ả', 'ã', 'ạ', 'ă', 'ằ', 'ắ', 'ẳ', 'ẵ', 'ặ', 'â', 'ầ', 'ấ', 'ẩ', 'ẫ', 'ậ':
+			b.WriteByte('a')
+		case 'è', 'é', 'ẻ', 'ẽ', 'ẹ', 'ê', 'ề', 'ế', 'ể', 'ễ', 'ệ':
+			b.WriteByte('e')
+		case 'ì', 'í', 'ỉ', 'ĩ', 'ị':
+			b.WriteByte('i')
+		case 'ò', 'ó', 'ỏ', 'õ', 'ọ', 'ô', 'ồ', 'ố', 'ổ', 'ỗ', 'ộ', 'ơ', 'ờ', 'ớ', 'ở', 'ỡ', 'ợ':
+			b.WriteByte('o')
+		case 'ù', 'ú', 'ủ', 'ũ', 'ụ', 'ư', 'ừ', 'ứ', 'ử', 'ữ', 'ự':
+			b.WriteByte('u')
+		case 'ỳ', 'ý', 'ỷ', 'ỹ', 'ỵ':
+			b.WriteByte('y')
+		case 'đ':
+			b.WriteByte('d')
+		default:
+			b.WriteRune(r)
+		}
+	}
+	return b.String()
+}
+
+func isWordRune(r rune) bool {
+	return unicode.IsLetter(r) || unicode.IsDigit(r) || r == '_'
+}
+
+// containsUnicodeWord checks whether word appears in text bounded by non-letter/non-digit Unicode runes.
+func containsUnicodeWord(text, word string) bool {
+	if word == "" || len(word) > len(text) {
+		return false
+	}
+	offset := 0
+	for {
+		idx := strings.Index(text[offset:], word)
+		if idx == -1 {
+			return false
+		}
+		start := offset + idx
+		end := start + len(word)
+
+		leftOK := true
+		if start > 0 {
+			r, _ := utf8.DecodeLastRuneInString(text[:start])
+			leftOK = !isWordRune(r)
+		}
+		rightOK := true
+		if end < len(text) {
+			r, _ := utf8.DecodeRuneInString(text[end:])
+			rightOK = !isWordRune(r)
+		}
+		if leftOK && rightOK {
+			return true
+		}
+		offset = start + 1
+	}
+}
 
 // canonicalSkill maps aliases to one canonical display label to avoid double counting.
 var canonicalAliases = map[string]string{
@@ -68,7 +136,7 @@ func canonicalName(skill string) string {
 	return skill
 }
 
-func containsSkill(textLower string, skill string, skillTagsLower []string) bool {
+func containsSkill(rawText, textLower string, skill string, skillTagsLower []string) bool {
 	sLower := strings.ToLower(strings.TrimSpace(skill))
 	if sLower == "" {
 		return false
@@ -79,11 +147,11 @@ func containsSkill(textLower string, skill string, skillTagsLower []string) bool
 		}
 	}
 
-	// Special care for short tokens that match unrelated English words.
+	// Special care for short tokens that match unrelated English or Vietnamese words.
 	switch sLower {
 	case "go":
 		// Only match standalone "Go" if context suggests programming, or exact tag/title match.
-		if !reGoGeneric.MatchString(textLower) {
+		if !containsUnicodeWord(textLower, "go") {
 			return false
 		}
 		// Reject phrases like "go to", "go live", "on the go", "go-to-market"
@@ -93,7 +161,7 @@ func containsSkill(textLower string, skill string, skillTagsLower []string) bool
 		cleaned = strings.ReplaceAll(cleaned, "on the go", " ")
 		cleaned = strings.ReplaceAll(cleaned, "go-live", " ")
 		cleaned = strings.ReplaceAll(cleaned, "go ahead", " ")
-		return reGoGeneric.MatchString(cleaned) && (strings.Contains(cleaned, "golang") ||
+		return containsUnicodeWord(cleaned, "go") && (strings.Contains(cleaned, "golang") ||
 			strings.Contains(cleaned, "go/") ||
 			strings.Contains(cleaned, "/go") ||
 			strings.Contains(cleaned, "go,") ||
@@ -104,29 +172,59 @@ func containsSkill(textLower string, skill string, skillTagsLower []string) bool
 			strings.Contains(cleaned, "(go)") ||
 			strings.Contains(cleaned, "(go,") ||
 			strings.Contains(cleaned, ", go)"))
+	case "node.js", "nodejs":
+		if strings.Contains(textLower, "node.js") || strings.Contains(textLower, "nodejs") {
+			return true
+		}
+		// Also match shorthand "Node" in programming titles/stacks like "Node/React" or "Node & C#"
+		if containsUnicodeWord(textLower, "node") {
+			for _, pat := range []string{
+				"node/", "/node", "node,", ", node", "node &", "& node", "node +", "+ node",
+				"(node)", "(node,", ", node)", "node developer", "node engineer", "node backend",
+				"fullstack node", "full-stack node", "full stack node", "backend node",
+			} {
+				if strings.Contains(textLower, pat) {
+					return true
+				}
+			}
+		}
+		return false
 	case "ai":
-		return containsWordBoundary(textLower, "ai")
+		// Lowercase "ai" is a common Vietnamese pronoun ("who/anyone"), so require uppercase "AI"
+		// with Unicode word boundaries or explicit AI engineering phrases.
+		if containsUnicodeWord(rawText, "AI") {
+			return true
+		}
+		for _, phrase := range []string{
+			"ai engineer", "ai-native", "ai/ml", "genai", "generative ai",
+			"agentic ai", "trí tuệ nhân tạo", "ai agent", "ai platform",
+			"ai product", "ai automation", "ai application", "ai solutions",
+		} {
+			if strings.Contains(textLower, phrase) {
+				return true
+			}
+		}
+		return false
 	case "s3", "ec2", "sqs", "aks", "iot", "mcp", "rag", "llm", "jwt", "gin", "pm2", "zod", "2fa":
-		return containsWordBoundary(textLower, sLower)
+		return containsUnicodeWord(textLower, sLower)
 	case ".net", "c#", "c++":
 		return strings.Contains(textLower, sLower)
 	default:
 		if len(sLower) <= 4 {
-			return containsWordBoundary(textLower, sLower)
+			return containsUnicodeWord(textLower, sLower)
 		}
 		return strings.Contains(textLower, sLower)
 	}
 }
 
 func containsWordBoundary(textLower, word string) bool {
-	escaped := regexp.QuoteMeta(word)
-	re := regexp.MustCompile(`(?:^|[^a-z0-9_])` + escaped + `(?:$|[^a-z0-9_])`)
-	return re.MatchString(textLower)
+	return containsUnicodeWord(textLower, word)
 }
 
 // EvaluateJob scores a job against Leo's CV profile and fills matched skills, track, and project suggestions.
 func EvaluateJob(job *models.Job, profile models.CVProfile) {
 	titleLower := strings.ToLower(job.Title)
+	titleNorm := reSpacedDash.ReplaceAllString(titleLower, "-")
 	fullText := strings.TrimSpace(job.Title + " " + job.Description + " " + strings.Join(job.Skills, " "))
 	textLower := strings.ToLower(fullText)
 
@@ -155,22 +253,22 @@ func EvaluateJob(job *models.Job, profile models.CVProfile) {
 
 	tier1Pts, tier2Pts, tier3Pts, tier4Pts := 0, 0, 0, 0
 	for _, s := range profile.Tier1Skills {
-		if containsSkill(textLower, s, skillTagsLower) {
+		if containsSkill(fullText, textLower, s, skillTagsLower) {
 			addMatched(s, &tier1Pts, 42, 12)
 		}
 	}
 	for _, s := range profile.Tier2Skills {
-		if containsSkill(textLower, s, skillTagsLower) {
+		if containsSkill(fullText, textLower, s, skillTagsLower) {
 			addMatched(s, &tier2Pts, 25, 10)
 		}
 	}
 	for _, s := range profile.Tier3Skills {
-		if containsSkill(textLower, s, skillTagsLower) {
+		if containsSkill(fullText, textLower, s, skillTagsLower) {
 			addMatched(s, &tier3Pts, 20, 4)
 		}
 	}
 	for _, s := range profile.Tier4Skills {
-		if containsSkill(textLower, s, skillTagsLower) {
+		if containsSkill(fullText, textLower, s, skillTagsLower) {
 			addMatched(s, &tier4Pts, 10, 5)
 		}
 	}
@@ -179,10 +277,10 @@ func EvaluateJob(job *models.Job, profile models.CVProfile) {
 	var reasons []string
 
 	// 1. Role alignment (+25)
-	roleSignals := []string{"backend", "back-end", "fullstack", "full-stack", "full stack", "golang", "node", "nestjs", "software engineer", "ai engineer", "agentic", "platform engineer", "distributed", "microservices"}
+	roleSignals := []string{"backend", "back-end", "back end", "fullstack", "full-stack", "full stack", "golang", "node", "nestjs", "software engineer", "ai engineer", "agentic", "platform engineer", "distributed", "microservices"}
 	roleMatched := false
 	for _, sig := range roleSignals {
-		if strings.Contains(titleLower, sig) {
+		if strings.Contains(titleNorm, sig) || strings.Contains(titleLower, sig) {
 			roleMatched = true
 			break
 		}
@@ -190,7 +288,7 @@ func EvaluateJob(job *models.Job, profile models.CVProfile) {
 	if roleMatched {
 		score += 25
 		reasons = append(reasons, "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)")
-	} else if strings.Contains(titleLower, "developer") || strings.Contains(titleLower, "engineer") || strings.Contains(titleLower, "lập trình") {
+	} else if strings.Contains(titleLower, "developer") || strings.Contains(titleLower, "engineer") || strings.Contains(foldVietnamese(job.Title), "lap trinh") {
 		score += 12
 	}
 
@@ -229,8 +327,8 @@ func EvaluateJob(job *models.Job, profile models.CVProfile) {
 	}
 
 	// 4. Location / WorkMode bonus (+8)
-	locLower := strings.ToLower(job.Location + " " + job.WorkMode + " " + textLower)
-	if strings.Contains(locLower, "ho chi minh") || strings.Contains(locLower, "hồ chí minh") || strings.Contains(locLower, "hcm") || strings.Contains(locLower, "remote") || strings.Contains(locLower, "hybrid") {
+	locLower := foldVietnamese(job.Location + " " + job.WorkMode + " " + fullText)
+	if strings.Contains(locLower, "ho chi minh") || strings.Contains(locLower, "hcm") || strings.Contains(locLower, "remote") || strings.Contains(locLower, "hybrid") {
 		score += 8
 		reasons = append(reasons, "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)")
 	}
@@ -240,7 +338,7 @@ func EvaluateJob(job *models.Job, profile models.CVProfile) {
 	hasCoreLeo := seenMatched["Golang"] || seenMatched["Node.js"] || seenMatched["NestJS"] || seenMatched["TypeScript"] || seenMatched["AI"] || seenMatched["LLM"] || seenMatched["RAG"] || seenMatched["ReactJS"] || seenMatched["Flutter"]
 	if !hasCoreLeo {
 		for _, off := range offStackMarkers {
-			if strings.Contains(titleLower, off) || containsSkill(textLower, off, skillTagsLower) {
+			if strings.Contains(titleLower, off) || containsSkill(fullText, textLower, off, skillTagsLower) {
 				score -= 30
 				reasons = append(reasons, "Công nghệ chính không phải Go/Node.js/AI trong CV")
 				break
@@ -251,7 +349,7 @@ func EvaluateJob(job *models.Job, profile models.CVProfile) {
 	// 6. Missing skills detection
 	var missing []string
 	for _, ext := range externalSkillChecks {
-		if containsSkill(textLower, ext, skillTagsLower) {
+		if containsSkill(fullText, textLower, ext, skillTagsLower) {
 			canon := canonicalName(ext)
 			if !seenMatched[canon] {
 				missing = append(missing, canon)
@@ -283,11 +381,12 @@ func EvaluateJob(job *models.Job, profile models.CVProfile) {
 	// Determine RecommendedTrack
 	hasGo := seenMatched["Golang"] || reGoWord.MatchString(titleLower)
 	hasNode := seenMatched["Node.js"] || seenMatched["NestJS"] || seenMatched["Express.js"] || seenMatched["TypeScript"]
-	hasAI := tier2Pts >= 10 || strings.Contains(titleLower, "ai ") || strings.Contains(titleLower, "llm") || strings.Contains(titleLower, "agent") || strings.Contains(titleLower, "rag")
-	hasFE := seenMatched["ReactJS"] || seenMatched["Flutter"] || strings.Contains(titleLower, "fullstack") || strings.Contains(titleLower, "full-stack") || strings.Contains(titleLower, "full stack")
+	titleHasAI := containsUnicodeWord(job.Title, "AI") || strings.Contains(titleLower, "ai ") || strings.Contains(titleLower, "ai-") || strings.Contains(titleLower, "ai/")
+	hasAI := tier2Pts >= 10 || titleHasAI || strings.Contains(titleLower, "llm") || strings.Contains(titleLower, "agent") || strings.Contains(titleLower, "rag")
+	hasFE := seenMatched["ReactJS"] || seenMatched["Flutter"] || strings.Contains(titleNorm, "fullstack") || strings.Contains(titleNorm, "full-stack") || strings.Contains(titleLower, "full stack")
 
 	switch {
-	case hasAI && (hasGo || hasNode || strings.Contains(titleLower, "ai")):
+	case hasAI && (hasGo || hasNode || titleHasAI):
 		job.RecommendedTrack = "AI-Native (LLM / RAG / Agents)"
 	case hasFE && (hasGo || hasNode):
 		job.RecommendedTrack = "Fullstack (Go/Node + React/Flutter)"
@@ -334,7 +433,7 @@ func EvaluateJob(job *models.Job, profile models.CVProfile) {
 			job.WorkMode = "Remote"
 		case strings.Contains(locLower, "hybrid"):
 			job.WorkMode = "Hybrid"
-		case strings.Contains(locLower, "on-site") || strings.Contains(locLower, "onsite") || strings.Contains(locLower, "at office") || strings.Contains(locLower, "trực tiếp"):
+		case strings.Contains(locLower, "on-site") || strings.Contains(locLower, "onsite") || strings.Contains(locLower, "at office") || strings.Contains(locLower, "truc tiep"):
 			job.WorkMode = "On-site"
 		default:
 			job.WorkMode = "Unknown"
@@ -571,16 +670,200 @@ func GeneratePitch(job models.Job, profile models.CVProfile) models.PitchRespons
 	}
 }
 
+var (
+	nonSoftwareTitlePhrases = []string{
+		// Industrial / Hardware / Mechanical / Civil / Repair / Manufacturing
+		"phay", "mai cnc", "gia cong", "khuon duc", "scada", "hvac", "cap thoat nuoc",
+		"co khi", "mechanical", "hardware engineer", "phan cung", "sua chua iphone",
+		"sua chua dien thoai", "sua chua may", "lap dat", "bao tri vien thong", "camera",
+		"site engineer", "mang xay dung", "ky su xay dung", "cong trinh", "construction",
+		"manufacturing", "production engineer", "analytical instruments", "service engineer",
+		"ky thuat gis", "trac dia", "dien lanh", "dien cong nghiep", "dien tu cong nghiep",
+		// Sales / Marketing / PR / E-commerce / Business Development
+		"kinh doanh", "ban hang", "pre-sale", "presale", "tu van ban hang",
+		"phat trien doi tac", "marketing", "chief marketing", "influencer", "livestream",
+		"truyen thong", "san tmdt", "thuong mai dien tu", "telesale", "account executive",
+		"business development", "commercial operation", "growth executive",
+		// HR / Admin / Assistant / Finance / Accounting / Legal / Education / CSKH / Moderation
+		"nhan su", "hr specialist", "talent acquisition", "tuyen dung", "hanh chinh",
+		"van phong", "tro ly", "assistant", "secretary", "management trainee",
+		"ke toan", "accounting", "finance manager", "tai chinh", "kiem toan",
+		"chung khoan", "hang hoa phai sinh", "phien dich", "bien dich", "phap ly",
+		"gan nhan du lieu", "giao vien", "giang vien", "teacher", "tutor",
+		"cham soc khach hang", "customer service", "customer support", "kiem duyet",
+		"content moderator", "tong dai", "call center",
+		// Non-software IT Support / Helpdesk / SysAdmin / Network / Implementation / PM / BA / Design / InfoSec
+		"helpdesk", "help desk", "it support", "platform support", "technical support",
+		"systems administrator", "system administrator", "quan tri he thong", "quan tri mang",
+		"he thong mang", "van hanh he thong-mang", "van hanh he thong mang",
+		"it infrastructure specialist", "nhan vien it infrastructure", "ha tang cong nghe", "ha tang cntt",
+		"nha may", "ky thuat it", "ky thuat vien it", "it senior staff",
+		"nhan vien cong nghe thong tin", "chuyen vien cong nghe thong tin",
+		"trien khai phan mem", "trien khai giai phap", "trien khai ky thuat",
+		"tu van phan mem", "tu van giai phap phan mem", "tu van trien khai",
+		"bao hanh phan mem", "erp administration",
+		"business analyst", "phan tich nghiep vu", "phan tich he thong",
+		"phan tich so lieu", "phan tich du lieu", "data analyst", "data services",
+		"product manager", "project manager", "quan ly du an", "operations manager",
+		"executive officer", "creative designer", "graphic designer", "motion designer",
+		"ui/ux", "ux/ui", "thiet ke do hoa", "thiet ke website", "quantitative researcher",
+		"an ninh mang", "an toan thong tin", "red team", "pentest",
+	}
+
+	nonSoftwareTitleWords = []string{
+		"sales", "sale", "mep", "cmo", "gis", "plc", "cnc", "cskh", "seo", "hr",
+	}
+
+	nonSoftwareDescTraps = []string{
+		"mastercam", "phay cnc", "tien cnc", "lap trinh cnc", "lap trinh plc",
+		"co khi che tao may", "sua chua iphone", "gan nhan du lieu hinh anh",
+	}
+
+	positiveSoftwarePhrases = []string{
+		"software engineer", "software developer", "software development", "software backend",
+		"ky su phan mem", "phat trien phan mem", "phat trien app", "lap trinh",
+		"developer", "backend", "back-end", "back end", "fullstack", "full-stack", "full stack",
+		"frontend", "front-end", "front end", "web dev", "mobile dev", "app dev",
+		"devops", "devsecops", "site reliability", "platform engineer", "cloud engineer", "cloud app",
+		"data engineer", "ai engineer", "ml engineer", "machine learning", "ai/ml", "ky su ai",
+		"tri tue nhan tao", "genai", "generative ai", "llm", "agentic", "ai-native",
+		"ai engineering", "ai automation", "ai & automation", "ai application engineer", "ai quality engineer",
+		"technical architect", "solution architect", "solutions architect",
+		"tech lead", "technical lead", "engineering lead", "engineering team lead",
+		"director, engineering", "director of engineering", "vp of engineering",
+		"forward deployed engineer", "embedded software", "firmware", "robotics software",
+		"automation test", "qa automation", "qc automation", "sdet", "quality engineer",
+		"verification engineer", "bridge software", "bridge system engineer", "brse",
+		"truong nhom java", "truong nhom golang", "truong nhom backend", "truong nhom lap trinh",
+		"golang", "nodejs", "node.js", "nestjs", "typescript", "javascript", "reactjs", "react.js",
+		"nextjs", "next.js", "vuejs", "vue.js", "angular", "flutter", "android", "kotlin",
+		"python", "laravel", ".net", "c#", "c++", "ruby on rails", "cobol", "odoo", "salesforce",
+	}
+
+	positiveSoftwareWords = []string{
+		"dev", "sre", "java", "php", "rust", "scala", "ios", "swift",
+	}
+
+	borderlineTechTitles = []string{
+		"product engineer", "system engineer", "chuyen vien phat trien ai",
+	}
+
+	softwareStackEvidence = []string{
+		"golang", "node.js", "nodejs", "python", "java", "typescript", "javascript",
+		"react", "kubernetes", "docker", "microservices", "machine learning", "llm",
+		"restful", "graphql", "postgresql", "mongodb", "redis", "kafka",
+	}
+)
+
+// IsITSoftwareJob returns true only when a job is a genuine IT Software Engineering role
+// (excluding Sales, Marketing, HR, Admin, Finance, CSKH, Mechanical/CNC/PLC, IT Helpdesk/Hardware, PM/BA/Design).
+func IsITSoftwareJob(job models.Job) bool {
+	titleFolded := foldVietnamese(strings.TrimSpace(job.Title))
+	if titleFolded == "" {
+		return false
+	}
+	titleNorm := reSpacedDash.ReplaceAllString(titleFolded, "-")
+	titleNorm = reSpacedSlash.ReplaceAllString(titleNorm, "/")
+	titleNorm = strings.Join(strings.Fields(titleNorm), " ")
+
+	// Allow explicit software developer titles that happen to start with "nhan vien it" (e.g. "Nhan Vien IT Lap Trinh Web")
+	isExplicitDev := strings.Contains(titleNorm, "lap trinh") ||
+		strings.Contains(titleNorm, "developer") ||
+		strings.Contains(titleNorm, "software")
+
+	// 1. Hard-exclude non-IT-software roles by title phrase
+	for _, ex := range nonSoftwareTitlePhrases {
+		if strings.Contains(titleNorm, ex) || strings.Contains(titleFolded, ex) {
+			return false
+		}
+	}
+	if !isExplicitDev {
+		for _, genericIT := range []string{"nhan vien it", "chuyen vien it"} {
+			if strings.Contains(titleNorm, genericIT) {
+				return false
+			}
+		}
+	}
+	// 2. Hard-exclude non-IT-software standalone words (word-bounded so "sales" does not block "salesforce")
+	for _, w := range nonSoftwareTitleWords {
+		if containsUnicodeWord(titleNorm, w) {
+			return false
+		}
+	}
+
+	// 3. Reject disguised industrial/hardware/data-labeling jobs caught in description
+	descFolded := foldVietnamese(job.Description)
+	for _, trap := range nonSoftwareDescTraps {
+		if strings.Contains(descFolded, trap) {
+			return false
+		}
+	}
+
+	// 4. Positive IT Software role signal required in title
+	for _, pos := range positiveSoftwarePhrases {
+		if strings.Contains(titleNorm, pos) || strings.Contains(titleFolded, pos) {
+			return true
+		}
+	}
+	for _, w := range positiveSoftwareWords {
+		if containsUnicodeWord(titleNorm, w) {
+			return true
+		}
+	}
+
+	// 5. Borderline tech-adjacent titles (e.g. Product Engineer, System Engineer) require dev stack proof or IT-only board
+	for _, bt := range borderlineTechTitles {
+		if strings.Contains(titleNorm, bt) {
+			if job.Platform == "itviec" || job.Platform == "topcv" {
+				return true
+			}
+			hay := foldVietnamese(strings.Join(job.Skills, " ") + " " + job.Description)
+			for _, tk := range softwareStackEvidence {
+				if strings.Contains(hay, tk) {
+					return true
+				}
+			}
+		}
+	}
+
+	return false
+}
+
+// JobDedupKey builds a canonical per-platform key to collapse duplicate postings of the same role & company.
+func JobDedupKey(job models.Job) string {
+	plat := strings.ToLower(strings.TrimSpace(job.Platform))
+	title := strings.Join(strings.Fields(foldVietnamese(job.Title)), " ")
+	company := strings.Join(strings.Fields(foldVietnamese(job.Company)), " ")
+	if title == "" || company == "" {
+		return job.ID
+	}
+	return plat + "|" + title + "|" + company
+}
+
 // IsHCMOrRemote returns true when a job is located in Ho Chi Minh City or supports Remote work.
 func IsHCMOrRemote(job models.Job) bool {
-	hay := strings.ToLower(job.Location + " " + job.WorkMode + " " + job.Title)
+	hay := foldVietnamese(job.Location + " " + job.WorkMode + " " + job.Title)
+	// Remote jobs are always allowed regardless of office location
+	for _, rm := range []string{"remote", "work from home", "wfh", "tu xa"} {
+		if strings.Contains(hay, rm) {
+			return true
+		}
+	}
+
+	locFolded := foldVietnamese(job.Location)
+	// Reject jobs whose explicit street address is in an outside province (e.g. Tay Ninh) even if tagged HCM
+	for _, outside := range []string{"tinh tay ninh", "xa duc hoa", "tinh long an", "tinh dong nai"} {
+		if strings.Contains(locFolded, outside) {
+			return false
+		}
+	}
+
 	markers := []string{
-		"ho chi minh", "hồ chí minh", "hcm", "tphcm", "tp.hcm",
-		"sài gòn", "saigon", "thủ đức", "thu duc",
-		"tân bình", "tan binh", "bình thạnh", "binh thanh", "phú nhuận", "phu nhuan",
-		"quận 1", "quận 2", "quận 3", "quận 4", "quận 5", "quận 7", "quận 10",
+		"ho chi minh", "hcm", "tphcm", "tp.hcm",
+		"sai gon", "saigon", "thu duc",
+		"tan binh", "binh thanh", "phu nhuan",
+		"quan 1", "quan 2", "quan 3", "quan 4", "quan 5", "quan 7", "quan 10",
 		"district 1", "district 3", "district 7",
-		"remote", "work from home", "wfh", "từ xa",
 	}
 	for _, m := range markers {
 		if strings.Contains(hay, m) {

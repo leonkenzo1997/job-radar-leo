@@ -14,11 +14,13 @@ import (
 	"job-radar-leo/internal/models"
 )
 
+const saraminSoftwareCategoryIDs = "2,3,4,5,6,7,8"
+
 var (
-	reNextFChunk = regexp.MustCompile(`self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)`)
-	reRSCTextRef = regexp.MustCompile(`(?s)^([0-9a-fA-F]+):T[0-9a-fA-F]+,(.*)$`)
-	reTopDevJD   = regexp.MustCompile(`(?s)<(?:div|section)[^>]*class="[^"]*(?:prose|description|responsibilities)[^"]*"[^>]*>(.*?)</(?:div|section)>`)
-	reSaraminMeta = regexp.MustCompile(`^,"meta":\{"total":\d+,"per_page":\d+,"current_page":\d+,"last_page":(\d+)`)
+	reNextFChunk  = regexp.MustCompile(`self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)`)
+	reRSCTextRef  = regexp.MustCompile(`(?s)^([0-9a-fA-F]+):T[0-9a-fA-F]+,(.*)$`)
+	reTopDevJD    = regexp.MustCompile(`(?s)<(?:div|section)[^>]*class="[^"]*(?:prose|description|responsibilities)[^"]*"[^>]*>(.*?)</(?:div|section)>`)
+	reSaraminMeta = regexp.MustCompile(`^,"meta":\{"total":(\d+),"per_page":\d+,"current_page":\d+,"last_page":(\d+)`)
 )
 
 type topDevCompany struct {
@@ -44,6 +46,7 @@ type topDevDate struct {
 type topDevRawJob struct {
 	ID                       int              `json:"id"`
 	OwnedID                  int              `json:"owned_id"`
+	JobCategoryID            int              `json:"job_category_id"`
 	Title                    string           `json:"title"`
 	DetailURL                string           `json:"detail_url"`
 	Slug                     string           `json:"slug"`
@@ -118,7 +121,10 @@ func resolveRSCRef(val string, refs map[string]string) string {
 }
 
 func scrapeSaraminPage(client *http.Client, query string, page int) ([]models.Job, int, error) {
-	u := fmt.Sprintf("https://saramin.vn/jobs/search?keyword=%s&region_ids=79&page=%d", url.QueryEscape(query), page)
+	u := fmt.Sprintf("https://saramin.vn/jobs/search?job_categories_ids=%s&region_ids=79&page=%d", saraminSoftwareCategoryIDs, page)
+	if q := strings.TrimSpace(query); q != "" {
+		u += "&keyword=" + url.QueryEscape(q)
+	}
 	req, err := http.NewRequest(http.MethodGet, u, nil)
 	if err != nil {
 		return nil, 1, err
@@ -214,12 +220,18 @@ func scrapeSaraminPage(client *http.Client, query string, page int) ([]models.Jo
 				}
 			}
 			after := full[arrStart+len(arrJSON):]
-			if mMeta := reSaraminMeta.FindStringSubmatch(after); len(mMeta) >= 2 {
-				if lp, err := strconv.Atoi(mMeta[1]); err == nil && lp > lastPage {
+			if mMeta := reSaraminMeta.FindStringSubmatch(after); len(mMeta) >= 3 {
+				total, _ := strconv.Atoi(mMeta[1])
+				lp, _ := strconv.Atoi(mMeta[2])
+				// When total == 0, Saramin returns unrelated fallback recommendations (Sales, Accounting, etc.) — skip them!
+				if total <= 0 || lp <= 0 {
+					continue
+				}
+				if lp > lastPage {
 					lastPage = lp
 				}
 				for _, rj := range rawList {
-					if rj.Title != "" && rj.DetailURL != "" {
+					if rj.Title != "" && rj.DetailURL != "" && (rj.JobCategoryID == 0 || rj.JobCategoryID == 1) {
 						parsedJobs = append(parsedJobs, rj)
 					}
 				}

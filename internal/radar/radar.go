@@ -220,21 +220,21 @@ func BuildRadarMatrix(keyword, location string, days int) []models.PlatformRadar
 			Tip:        "TopDev đã chuyển sang Saramin Vietnam (saramin.vn). Hệ thống tự động quét khu vực TP.HCM (region_ids=79) kèm đầy đủ Mô tả & Yêu cầu.",
 			Links: []models.RadarLink{
 				{
-					Label:       fmt.Sprintf("Saramin TP.HCM: %s", kw),
-					Description: "Tìm trực tiếp tại TP.HCM trên Saramin.vn",
-					URL:         "https://saramin.vn/jobs/search?keyword=" + url.QueryEscape(kw) + "&region_ids=79",
+					Label:       fmt.Sprintf("Saramin IT Software TP.HCM: %s", kw),
+					Description: "Tìm trực tiếp ngành IT Phần mềm tại TP.HCM trên Saramin.vn",
+					URL:         "https://saramin.vn/jobs/search?job_categories_ids=2,3,4,5,6,7,8&keyword=" + url.QueryEscape(kw) + "&region_ids=79",
 					Kind:        "direct",
 				},
 				{
 					Label:       "Saramin AI & Software Engineering TP.HCM",
 					Description: "Xem các vị trí AI / Software Engineer tại TP.HCM trên Saramin",
-					URL:         "https://saramin.vn/jobs/search?keyword=AI&region_ids=79",
+					URL:         "https://saramin.vn/jobs/search?job_categories_ids=2,3,4,5,6,7,8&region_ids=79",
 					Kind:        "direct",
 				},
 				{
 					Label:       "Trang chủ Việc làm IT Saramin",
 					Description: "Khám phá danh mục việc làm công nghệ mới nhất trên saramin.vn",
-					URL:         "https://saramin.vn/viec-lam-it",
+					URL:         "https://saramin.vn/jobs/search?job_categories_ids=2,3,4,5,6,7,8&region_ids=79",
 					Kind:        "direct",
 				},
 			},

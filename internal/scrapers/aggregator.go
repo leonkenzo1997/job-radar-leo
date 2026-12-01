@@ -33,15 +33,16 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 	saraminKeywords := keywords
 	if usingDefault {
 		saraminKeywords = []string{
-			"Golang", "NodeJS", "TypeScript", "React", "Backend", "Fullstack",
-			"AI", "Engineer", "Developer", "Software", "DevOps", "Cloud", "Lập trình",
+			"", "Golang", "NodeJS", "TypeScript", "React", "Backend", "Fullstack",
+			"AI Engineer", "Software", "DevOps",
 		}
 	}
 
 	vl24hKeywords := keywords
 	if usingDefault {
 		vl24hKeywords = []string{
-			"Backend", "Fullstack", "NodeJS", "React", "Golang", "AI", "Lập trình", "Phần mềm", "DevOps",
+			"Backend", "Fullstack", "Frontend", "NodeJS", "React", "Golang",
+			"DevOps", "Software Engineer", "Lập trình viên", "AI Engineer", "Developer",
 		}
 	}
 
@@ -84,7 +85,7 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 			tasks = append(tasks, func() taskResult {
 				linkedinMu.Lock()
 				defer func() {
-					time.Sleep(450 * time.Millisecond)
+					time.Sleep(700 * time.Millisecond)
 					linkedinMu.Unlock()
 				}()
 				jobs, err := ScrapeLinkedIn(client, query, location)
@@ -102,7 +103,7 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 	if platformSet["topdev"] {
 		for _, kw := range saraminKeywords {
 			q := strings.TrimSpace(kw)
-			if q == "" {
+			if q == "" && !usingDefault {
 				continue
 			}
 			query := q
@@ -159,12 +160,15 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 			}
 			continue
 		}
-		st.Fetched += len(res.jobs)
 		for _, j := range res.jobs {
+			if !matcher.IsHCMOrRemote(j) || !matcher.IsITSoftwareJob(j) {
+				continue
+			}
+			st.Fetched++
 			if existing, exists := dedup[j.ID]; exists {
 				// Merge skills if discovered via multiple queries
 				existing.Skills = mergeUniqueStrings(existing.Skills, j.Skills)
-				if existing.Description == "" && j.Description != "" {
+				if len(j.Description) > len(existing.Description) {
 					existing.Description = j.Description
 				}
 				dedup[j.ID] = existing
@@ -174,12 +178,28 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 		}
 	}
 
-	var scored []models.Job
+	// Score and collapse near-identical reposts per (platform, normalized title, normalized company)
+	bySemanticKey := make(map[string]models.Job)
 	for _, j := range dedup {
 		matcher.EvaluateJob(&j, profile)
-		if !matcher.IsHCMOrRemote(j) {
-			continue
+		key := matcher.JobDedupKey(j)
+		if existing, exists := bySemanticKey[key]; exists {
+			existing.Skills = mergeUniqueStrings(existing.Skills, j.Skills)
+			if len(j.Description) > len(existing.Description) || (len(j.Description) == len(existing.Description) && j.MatchScore > existing.MatchScore) {
+				j.Skills = existing.Skills
+				matcher.EvaluateJob(&j, profile)
+				bySemanticKey[key] = j
+			} else {
+				matcher.EvaluateJob(&existing, profile)
+				bySemanticKey[key] = existing
+			}
+		} else {
+			bySemanticKey[key] = j
 		}
+	}
+
+	scored := make([]models.Job, 0, len(bySemanticKey))
+	for _, j := range bySemanticKey {
 		scored = append(scored, j)
 	}
 

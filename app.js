@@ -79,12 +79,23 @@ function escapeRegex(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-function containsWordBoundary(textLower, word) {
-  const re = new RegExp(`(?:^|[^a-z0-9_])${escapeRegex(word)}(?:$|[^a-z0-9_])`, "i");
-  return re.test(textLower);
+function foldVietnameseClient(s) {
+  return String(s || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/Đ/g, "D")
+    .toLowerCase();
 }
 
-function containsSkillClient(textLower, skill, tagsLower) {
+function containsWordBoundary(text, word, caseSensitive = false) {
+  if (!word) return false;
+  const flags = caseSensitive ? "u" : "iu";
+  const re = new RegExp(`(?:^|[^\\p{L}\\p{N}_])${escapeRegex(word)}(?:$|[^\\p{L}\\p{N}_])`, flags);
+  return re.test(text);
+}
+
+function containsSkillClient(rawText, textLower, skill, tagsLower) {
   const sLow = String(skill || "").trim().toLowerCase();
   if (!sLow) return false;
   for (const tag of tagsLower) {
@@ -113,6 +124,25 @@ function containsSkillClient(textLower, skill, tagsLower) {
         cleaned.includes(", go)"))
     );
   }
+  if (sLow === "node.js" || sLow === "nodejs") {
+    if (textLower.includes("node.js") || textLower.includes("nodejs")) return true;
+    if (containsWordBoundary(textLower, "node")) {
+      return [
+        "node/", "/node", "node,", ", node", "node &", "& node", "node +", "+ node",
+        "(node)", "(node,", ", node)", "node developer", "node engineer", "node backend",
+        "fullstack node", "full-stack node", "full stack node", "backend node",
+      ].some((pat) => textLower.includes(pat));
+    }
+    return false;
+  }
+  if (sLow === "ai") {
+    if (containsWordBoundary(rawText, "AI", true)) return true;
+    return [
+      "ai engineer", "ai-native", "ai/ml", "genai", "generative ai",
+      "agentic ai", "trí tuệ nhân tạo", "ai agent", "ai platform",
+      "ai product", "ai automation", "ai application", "ai solutions",
+    ].some((phrase) => textLower.includes(phrase));
+  }
   if (sLow === ".net" || sLow === "c#" || sLow === "c++") return textLower.includes(sLow);
   if (sLow.length <= 4) return containsWordBoundary(textLower, sLow);
   return textLower.includes(sLow);
@@ -120,6 +150,7 @@ function containsSkillClient(textLower, skill, tagsLower) {
 
 function evaluateJobClient(job, profile) {
   const titleLower = (job.title || "").toLowerCase();
+  const titleNorm = titleLower.replace(/\s*[-–—]\s*/g, "-");
   const fullText = `${job.title || ""} ${job.description || ""} ${(job.skills || []).join(" ")}`.trim();
   const textLower = fullText.toLowerCase();
   const tagsLower = (job.skills || []).map((s) => String(s).trim().toLowerCase());
@@ -137,25 +168,25 @@ function evaluateJobClient(job, profile) {
   };
 
   for (const s of profile.tier1Skills || []) {
-    if (containsSkillClient(textLower, s, tagsLower)) t1 = addMatch(s, 42, 12, null, t1);
+    if (containsSkillClient(fullText, textLower, s, tagsLower)) t1 = addMatch(s, 42, 12, null, t1);
   }
   for (const s of profile.tier2Skills || []) {
-    if (containsSkillClient(textLower, s, tagsLower)) t2 = addMatch(s, 25, 10, null, t2);
+    if (containsSkillClient(fullText, textLower, s, tagsLower)) t2 = addMatch(s, 25, 10, null, t2);
   }
   for (const s of profile.tier3Skills || []) {
-    if (containsSkillClient(textLower, s, tagsLower)) t3 = addMatch(s, 20, 4, null, t3);
+    if (containsSkillClient(fullText, textLower, s, tagsLower)) t3 = addMatch(s, 20, 4, null, t3);
   }
   for (const s of profile.tier4Skills || []) {
-    if (containsSkillClient(textLower, s, tagsLower)) t4 = addMatch(s, 10, 5, null, t4);
+    if (containsSkillClient(fullText, textLower, s, tagsLower)) t4 = addMatch(s, 10, 5, null, t4);
   }
 
   let score = 0;
   const reasons = [];
-  const roleSignals = ["backend", "back-end", "fullstack", "full-stack", "full stack", "golang", "node", "nestjs", "software engineer", "ai engineer", "agentic", "platform engineer", "distributed", "microservices"];
-  if (roleSignals.some((sig) => titleLower.includes(sig))) {
+  const roleSignals = ["backend", "back-end", "back end", "fullstack", "full-stack", "full stack", "golang", "node", "nestjs", "software engineer", "ai engineer", "agentic", "platform engineer", "distributed", "microservices"];
+  if (roleSignals.some((sig) => titleNorm.includes(sig) || titleLower.includes(sig))) {
     score += 25;
     reasons.push("Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)");
-  } else if (titleLower.includes("developer") || titleLower.includes("engineer") || titleLower.includes("lập trình")) {
+  } else if (titleLower.includes("developer") || titleLower.includes("engineer") || foldVietnameseClient(job.title).includes("lap trinh")) {
     score += 12;
   }
 
@@ -175,8 +206,8 @@ function evaluateJobClient(job, profile) {
   if (t1 >= 12) reasons.push("Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)");
   if (t2 >= 10) reasons.push("Lợi thế mạnh về AI/LLM/RAG/Agentic");
 
-  const locLower = `${job.location || ""} ${job.workMode || ""} ${textLower}`.toLowerCase();
-  if (["ho chi minh", "hồ chí minh", "hcm", "remote", "hybrid"].some((k) => locLower.includes(k))) {
+  const locLower = foldVietnameseClient(`${job.location || ""} ${job.workMode || ""} ${fullText}`);
+  if (["ho chi minh", "hcm", "remote", "hybrid"].some((k) => locLower.includes(k))) {
     score += 8;
     reasons.push("Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)");
   }
@@ -184,7 +215,7 @@ function evaluateJobClient(job, profile) {
   const hasCore = ["Golang", "Node.js", "NestJS", "TypeScript", "AI", "LLM", "RAG", "ReactJS", "Flutter"].some((k) => seen.has(k));
   if (!hasCore) {
     const offMarkers = [".net", "c#", "laravel", "wordpress", "cobol", "swift", "unity", "ruby on rails", "sap ", "abap", "magento", "drupal"];
-    if (offMarkers.some((off) => titleLower.includes(off) || containsSkillClient(textLower, off, tagsLower))) {
+    if (offMarkers.some((off) => titleLower.includes(off) || containsSkillClient(fullText, textLower, off, tagsLower))) {
       score -= 30;
       reasons.push("Công nghệ chính không phải Go/Node.js/AI trong CV");
     }
@@ -192,7 +223,7 @@ function evaluateJobClient(job, profile) {
 
   const missing = [];
   for (const ext of EXTERNAL_SKILL_CHECKS) {
-    if (containsSkillClient(textLower, ext, tagsLower)) {
+    if (containsSkillClient(fullText, textLower, ext, tagsLower)) {
       const canon = canonicalSkill(ext);
       if (!seen.has(canon)) missing.push(canon);
     }
@@ -205,12 +236,13 @@ function evaluateJobClient(job, profile) {
   job.missingSkills = missing;
   job.matchReasons = reasons;
 
-  const hasGo = seen.has("Golang") || /(?:^|[^a-z0-9_])(golang|go)(?:$|[^a-z0-9_])/i.test(titleLower);
+  const hasGo = seen.has("Golang") || /(?:^|[^\p{L}\p{N}_])(golang|go)(?:$|[^\p{L}\p{N}_])/iu.test(titleLower);
   const hasNode = seen.has("Node.js") || seen.has("NestJS") || seen.has("Express.js") || seen.has("TypeScript");
-  const hasAI = t2 >= 10 || titleLower.includes("ai ") || titleLower.includes("llm") || titleLower.includes("agent") || titleLower.includes("rag");
-  const hasFE = seen.has("ReactJS") || seen.has("Flutter") || titleLower.includes("fullstack") || titleLower.includes("full-stack") || titleLower.includes("full stack");
+  const titleHasAI = containsWordBoundary(job.title || "", "AI", true) || titleLower.includes("ai ") || titleLower.includes("ai-") || titleLower.includes("ai/");
+  const hasAI = t2 >= 10 || titleHasAI || titleLower.includes("llm") || titleLower.includes("agent") || titleLower.includes("rag");
+  const hasFE = seen.has("ReactJS") || seen.has("Flutter") || titleNorm.includes("fullstack") || titleNorm.includes("full-stack") || titleLower.includes("full stack");
 
-  if (hasAI && (hasGo || hasNode || titleLower.includes("ai"))) job.recommendedTrack = "AI-Native (LLM / RAG / Agents)";
+  if (hasAI && (hasGo || hasNode || titleHasAI)) job.recommendedTrack = "AI-Native (LLM / RAG / Agents)";
   else if (hasFE && (hasGo || hasNode)) job.recommendedTrack = "Fullstack (Go/Node + React/Flutter)";
   else if (hasGo) job.recommendedTrack = "Backend Golang & Microservices";
   else if (hasNode) job.recommendedTrack = "Node.js / NestJS Backend";
@@ -227,21 +259,137 @@ function evaluateJobClient(job, profile) {
   if (!job.workMode || job.workMode === "Unknown") {
     if (locLower.includes("remote")) job.workMode = "Remote";
     else if (locLower.includes("hybrid")) job.workMode = "Hybrid";
-    else if (locLower.includes("on-site") || locLower.includes("onsite") || locLower.includes("at office") || locLower.includes("trực tiếp")) job.workMode = "On-site";
+    else if (locLower.includes("on-site") || locLower.includes("onsite") || locLower.includes("at office") || locLower.includes("truc tiep")) job.workMode = "On-site";
     else job.workMode = "Unknown";
   }
   return job;
 }
 
+const NON_SOFTWARE_TITLE_PHRASES = [
+  "phay", "mai cnc", "gia cong", "khuon duc", "scada", "hvac", "cap thoat nuoc",
+  "co khi", "mechanical", "hardware engineer", "phan cung", "sua chua iphone",
+  "sua chua dien thoai", "sua chua may", "lap dat", "bao tri vien thong", "camera",
+  "site engineer", "mang xay dung", "ky su xay dung", "cong trinh", "construction",
+  "manufacturing", "production engineer", "analytical instruments", "service engineer",
+  "ky thuat gis", "trac dia", "dien lanh", "dien cong nghiep", "dien tu cong nghiep",
+  "kinh doanh", "ban hang", "pre-sale", "presale", "tu van ban hang",
+  "phat trien doi tac", "marketing", "chief marketing", "influencer", "livestream",
+  "truyen thong", "san tmdt", "thuong mai dien tu", "telesale", "account executive",
+  "business development", "commercial operation", "growth executive",
+  "nhan su", "hr specialist", "talent acquisition", "tuyen dung", "hanh chinh",
+  "van phong", "tro ly", "assistant", "secretary", "management trainee",
+  "ke toan", "accounting", "finance manager", "tai chinh", "kiem toan",
+  "chung khoan", "hang hoa phai sinh", "phien dich", "bien dich", "phap ly",
+  "gan nhan du lieu", "giao vien", "giang vien", "teacher", "tutor",
+  "cham soc khach hang", "customer service", "customer support", "kiem duyet",
+  "content moderator", "tong dai", "call center",
+  "helpdesk", "help desk", "it support", "platform support", "technical support",
+  "systems administrator", "system administrator", "quan tri he thong", "quan tri mang",
+  "he thong mang", "van hanh he thong-mang", "van hanh he thong mang",
+  "it infrastructure specialist", "nhan vien it infrastructure", "ha tang cong nghe", "ha tang cntt",
+  "nha may", "ky thuat it", "ky thuat vien it", "it senior staff",
+  "nhan vien cong nghe thong tin", "chuyen vien cong nghe thong tin",
+  "trien khai phan mem", "trien khai giai phap", "trien khai ky thuat",
+  "tu van phan mem", "tu van giai phap phan mem", "tu van trien khai",
+  "bao hanh phan mem", "erp administration",
+  "business analyst", "phan tich nghiep vu", "phan tich he thong",
+  "phan tich so lieu", "phan tich du lieu", "data analyst", "data services",
+  "product manager", "project manager", "quan ly du an", "operations manager",
+  "executive officer", "creative designer", "graphic designer", "motion designer",
+  "ui/ux", "ux/ui", "thiet ke do hoa", "thiet ke website", "quantitative researcher",
+  "an ninh mang", "an toan thong tin", "red team", "pentest",
+];
+
+const NON_SOFTWARE_TITLE_WORDS = ["sales", "sale", "mep", "cmo", "gis", "plc", "cnc", "cskh", "seo", "hr"];
+
+const NON_SOFTWARE_DESC_TRAPS = [
+  "mastercam", "phay cnc", "tien cnc", "lap trinh cnc", "lap trinh plc",
+  "co khi che tao may", "sua chua iphone", "gan nhan du lieu hinh anh",
+];
+
+const POSITIVE_SOFTWARE_PHRASES = [
+  "software engineer", "software developer", "software development", "software backend",
+  "ky su phan mem", "phat trien phan mem", "phat trien app", "lap trinh",
+  "developer", "backend", "back-end", "back end", "fullstack", "full-stack", "full stack",
+  "frontend", "front-end", "front end", "web dev", "mobile dev", "app dev",
+  "devops", "devsecops", "site reliability", "platform engineer", "cloud engineer", "cloud app",
+  "data engineer", "ai engineer", "ml engineer", "machine learning", "ai/ml", "ky su ai",
+  "tri tue nhan tao", "genai", "generative ai", "llm", "agentic", "ai-native",
+  "ai engineering", "ai automation", "ai & automation", "ai application engineer", "ai quality engineer",
+  "technical architect", "solution architect", "solutions architect",
+  "tech lead", "technical lead", "engineering lead", "engineering team lead",
+  "director, engineering", "director of engineering", "vp of engineering",
+  "forward deployed engineer", "embedded software", "firmware", "robotics software",
+  "automation test", "qa automation", "qc automation", "sdet", "quality engineer",
+  "verification engineer", "bridge software", "bridge system engineer", "brse",
+  "truong nhom java", "truong nhom golang", "truong nhom backend", "truong nhom lap trinh",
+  "golang", "nodejs", "node.js", "nestjs", "typescript", "javascript", "reactjs", "react.js",
+  "nextjs", "next.js", "vuejs", "vue.js", "angular", "flutter", "android", "kotlin",
+  "python", "laravel", ".net", "c#", "c++", "ruby on rails", "cobol", "odoo", "salesforce",
+];
+
+const POSITIVE_SOFTWARE_WORDS = ["dev", "sre", "java", "php", "rust", "scala", "ios", "swift"];
+
+const BORDERLINE_TECH_TITLES = ["product engineer", "system engineer", "chuyen vien phat trien ai"];
+
+const SOFTWARE_STACK_EVIDENCE = [
+  "golang", "node.js", "nodejs", "python", "java", "typescript", "javascript",
+  "react", "kubernetes", "docker", "microservices", "machine learning", "llm",
+  "restful", "graphql", "postgresql", "mongodb", "redis", "kafka",
+];
+
+function isITSoftwareJobClient(job) {
+  const titleFolded = foldVietnameseClient((job.title || "").trim());
+  if (!titleFolded) return false;
+  const titleNorm = titleFolded
+    .replace(/\s*[-–—]\s*/g, "-")
+    .replace(/\s*\/\s*/g, "/")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  const isExplicitDev = titleNorm.includes("lap trinh") || titleNorm.includes("developer") || titleNorm.includes("software");
+
+  if (NON_SOFTWARE_TITLE_PHRASES.some((ex) => titleNorm.includes(ex) || titleFolded.includes(ex))) return false;
+  if (!isExplicitDev && ["nhan vien it", "chuyen vien it"].some((g) => titleNorm.includes(g))) return false;
+  if (NON_SOFTWARE_TITLE_WORDS.some((w) => containsWordBoundary(titleNorm, w))) return false;
+
+  const descFolded = foldVietnameseClient(job.description || "");
+  if (NON_SOFTWARE_DESC_TRAPS.some((trap) => descFolded.includes(trap))) return false;
+
+  if (POSITIVE_SOFTWARE_PHRASES.some((pos) => titleNorm.includes(pos) || titleFolded.includes(pos))) return true;
+  if (POSITIVE_SOFTWARE_WORDS.some((w) => containsWordBoundary(titleNorm, w))) return true;
+
+  if (BORDERLINE_TECH_TITLES.some((bt) => titleNorm.includes(bt))) {
+    if (job.platform === "itviec" || job.platform === "topcv") return true;
+    const hay = foldVietnameseClient(`${(job.skills || []).join(" ")} ${job.description || ""}`);
+    if (SOFTWARE_STACK_EVIDENCE.some((tk) => hay.includes(tk))) return true;
+  }
+  return false;
+}
+
+function jobDedupKeyClient(job) {
+  const plat = String(job.platform || "").trim().toLowerCase();
+  const title = foldVietnameseClient(job.title || "").replace(/\s+/g, " ").trim();
+  const company = foldVietnameseClient(job.company || "").replace(/\s+/g, " ").trim();
+  if (!title || !company) return job.id;
+  return `${plat}|${title}|${company}`;
+}
+
 function isHCMOrRemoteClient(job) {
-  const hay = `${job.location || ""} ${job.workMode || ""} ${job.title || ""}`.toLowerCase();
+  const hay = foldVietnameseClient(`${job.location || ""} ${job.workMode || ""} ${job.title || ""}`);
+  if (["remote", "work from home", "wfh", "tu xa"].some((m) => hay.includes(m))) return true;
+
+  const locFolded = foldVietnameseClient(job.location || "");
+  if (["tinh tay ninh", "xa duc hoa", "tinh long an", "tinh dong nai"].some((o) => locFolded.includes(o))) {
+    return false;
+  }
+
   const markers = [
-    "ho chi minh", "hồ chí minh", "hcm", "tphcm", "tp.hcm",
-    "sài gòn", "saigon", "thủ đức", "thu duc",
-    "tân bình", "tan binh", "bình thạnh", "binh thanh", "phú nhuận", "phu nhuan",
-    "quận 1", "quận 2", "quận 3", "quận 4", "quận 5", "quận 7", "quận 10",
+    "ho chi minh", "hcm", "tphcm", "tp.hcm",
+    "sai gon", "saigon", "thu duc",
+    "tan binh", "binh thanh", "phu nhuan",
+    "quan 1", "quan 2", "quan 3", "quan 4", "quan 5", "quan 7", "quan 10",
     "district 1", "district 3", "district 7",
-    "remote", "work from home", "wfh", "từ xa",
   ];
   return markers.some((m) => hay.includes(m));
 }
@@ -456,11 +604,11 @@ function buildRadarMatrixClient(keyword, location, days) {
       platform: "topdev",
       name: "Saramin (TopDev)",
       badge: "Quét tự động (Live + Full JD)",
-      tip: "TopDev đã chuyển sang Saramin Vietnam (saramin.vn). Hệ thống tự động quét TP.HCM (region_ids=79) kèm Full JD.",
+      tip: "TopDev đã chuyển sang Saramin Vietnam (saramin.vn). Hệ thống tự động quét ngành IT Phần mềm tại TP.HCM (region_ids=79) kèm Full JD.",
       links: [
-        { label: `Saramin TP.HCM: ${kw}`, description: "Tìm trực tiếp tại TP.HCM trên Saramin.vn", url: `https://saramin.vn/jobs/search?keyword=${enc(kw)}&region_ids=79` },
-        { label: "Saramin AI & Software Engineering TP.HCM", description: "Xem các vị trí AI / Software Engineer tại TP.HCM trên Saramin", url: "https://saramin.vn/jobs/search?keyword=AI&region_ids=79" },
-        { label: "Trang chủ Việc làm IT Saramin", description: "Khám phá danh mục việc làm công nghệ mới nhất trên saramin.vn", url: "https://saramin.vn/viec-lam-it" },
+        { label: `Saramin IT Software TP.HCM: ${kw}`, description: "Tìm trực tiếp ngành IT Phần mềm tại TP.HCM trên Saramin.vn", url: `https://saramin.vn/jobs/search?job_categories_ids=2,3,4,5,6,7,8&keyword=${enc(kw)}&region_ids=79` },
+        { label: "Saramin AI & Software Engineering TP.HCM", description: "Xem các vị trí AI / Software Engineer tại TP.HCM trên Saramin", url: "https://saramin.vn/jobs/search?job_categories_ids=2,3,4,5,6,7,8&region_ids=79" },
+        { label: "Trang chủ Việc làm IT Saramin", description: "Khám phá danh mục việc làm công nghệ mới nhất trên saramin.vn", url: "https://saramin.vn/jobs/search?job_categories_ids=2,3,4,5,6,7,8&region_ids=79" },
       ],
     },
     {
@@ -503,7 +651,27 @@ async function ensureCloudData(forceReload = false) {
         if (ov.notes !== undefined) cur.notes = ov.notes;
       }
     }
-    state.cloudJobs = Array.from(map.values()).map((j) => evaluateJobClient({ ...j }, state.cloudProfile));
+    const isManualTracked = (j) =>
+      ["zalo", "facebook", "threads"].includes(j.platform) && j.status && j.status !== "new";
+    const dedupByKey = new Map();
+    for (const rawJob of map.values()) {
+      const evaluated = evaluateJobClient({ ...rawJob }, state.cloudProfile);
+      if (!isManualTracked(evaluated) && (!isHCMOrRemoteClient(evaluated) || !isITSoftwareJobClient(evaluated))) {
+        continue;
+      }
+      const key = jobDedupKeyClient(evaluated);
+      const prev = dedupByKey.get(key);
+      if (!prev) {
+        dedupByKey.set(key, evaluated);
+      } else {
+        const prevTracked = (prev.status && prev.status !== "new") || Boolean(prev.notes);
+        const curTracked = (evaluated.status && evaluated.status !== "new") || Boolean(evaluated.notes);
+        if ((!prevTracked && curTracked) || (prevTracked === curTracked && ((evaluated.description || "").length > (prev.description || "").length || evaluated.matchScore > prev.matchScore))) {
+          dedupByKey.set(key, evaluated);
+        }
+      }
+    }
+    state.cloudJobs = Array.from(dedupByKey.values());
   }
 }
 
@@ -557,16 +725,17 @@ async function cloudApi(path, opts = {}) {
   if (u.pathname === "/api/jobs/import-batch") {
     const customJobs = JSON.parse(localStorage.getItem(CLOUD_KEYS.customJobs) || "[]");
     const customMap = new Map(customJobs.map((x) => [x.id, x]));
-    let imported = 0, skippedNonHCM = 0;
+    let imported = 0, skippedNonHCM = 0, skippedNonIT = 0;
     for (const item of (body?.jobs || [])) {
       const parsed = parseRawJobPostClient({ ...item, platform: item.platform || body.platform || "auto", status: item.status || "new" }, state.cloudProfile);
       if (!isHCMOrRemoteClient(parsed)) { skippedNonHCM++; continue; }
+      if (!isITSoftwareJobClient(parsed)) { skippedNonIT++; continue; }
       customMap.set(parsed.id, parsed);
       state.cloudJobs = [parsed, ...state.cloudJobs.filter((x) => x.id !== parsed.id)];
       imported++;
     }
     localStorage.setItem(CLOUD_KEYS.customJobs, JSON.stringify(Array.from(customMap.values())));
-    return { received: (body?.jobs || []).length, imported, skippedNonHCM, totalStored: state.cloudJobs.length };
+    return { received: (body?.jobs || []).length, imported, skippedNonHCM, skippedNonIT, totalStored: state.cloudJobs.length };
   }
 
   if (u.pathname.startsWith("/api/jobs/")) {

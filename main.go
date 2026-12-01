@@ -91,6 +91,34 @@ func (s *Store) saveProfileLocked() error {
 	return os.WriteFile(s.profileFile, b, 0o644)
 }
 
+func isAllowedStoredJob(j models.Job) bool {
+	// Always keep manually imported social posts that the user explicitly saved/tracked
+	if (j.Platform == "zalo" || j.Platform == "facebook" || j.Platform == "threads") && j.Status != "" && j.Status != "new" {
+		return true
+	}
+	return matcher.IsHCMOrRemote(j) && matcher.IsITSoftwareJob(j)
+}
+
+func isUserTracked(j models.Job) bool {
+	return (j.Status != "" && j.Status != "new") || strings.TrimSpace(j.Notes) != ""
+}
+
+func shouldReplaceDuplicate(existing, candidate models.Job) bool {
+	if isUserTracked(existing) && !isUserTracked(candidate) {
+		return false
+	}
+	if !isUserTracked(existing) && isUserTracked(candidate) {
+		return true
+	}
+	if len(candidate.Description) != len(existing.Description) {
+		return len(candidate.Description) > len(existing.Description)
+	}
+	if candidate.MatchScore != existing.MatchScore {
+		return candidate.MatchScore > existing.MatchScore
+	}
+	return candidate.FetchedAt.After(existing.FetchedAt)
+}
+
 func (s *Store) loadJobs() error {
 	b, err := os.ReadFile(s.jobsFile)
 	if err != nil {
@@ -104,13 +132,26 @@ func (s *Store) loadJobs() error {
 		return nil
 	}
 	pruned := false
+	keyToID := make(map[string]string)
 	for _, j := range list {
 		matcher.EvaluateJob(&j, s.profile)
-		if !matcher.IsHCMOrRemote(j) {
+		if !isAllowedStoredJob(j) {
 			pruned = true
 			continue
 		}
+		key := matcher.JobDedupKey(j)
+		if prevID, dup := keyToID[key]; dup {
+			prev := s.jobs[prevID]
+			pruned = true
+			if shouldReplaceDuplicate(prev, j) {
+				delete(s.jobs, prevID)
+				s.jobs[j.ID] = j
+				keyToID[key] = j.ID
+			}
+			continue
+		}
 		s.jobs[j.ID] = j
+		keyToID[key] = j.ID
 	}
 	if pruned {
 		return s.saveJobsLocked()
@@ -155,35 +196,72 @@ func (s *Store) RunAndMergeScan(req models.ScanRequest) models.ScanResult {
 	s.mu.Lock()
 	defer s.mu.Unlock()
 
-	scannedSaramin := false
-	for _, st := range summary.Stats {
-		if st.Platform == "topdev" && st.Error == "" && st.Fetched > 0 {
-			scannedSaramin = true
+	refreshThresholds := map[string]int{
+		"topdev":     1,
+		"vieclam24h": 5,
+		"linkedin":   15,
+		"itviec":     10,
+	}
+	validByPlat := make(map[string]int)
+	for _, j := range scannedJobs {
+		validByPlat[j.Platform]++
+	}
+	isDefaultScan := len(req.Keywords) == 0 && len(req.Platforms) == 0
+	refreshPlatform := make(map[string]bool)
+	if isDefaultScan {
+		for _, st := range summary.Stats {
+			if minCount, ok := refreshThresholds[st.Platform]; ok && st.Error == "" && validByPlat[st.Platform] >= minCount {
+				refreshPlatform[st.Platform] = true
+			}
 		}
 	}
 
-	preservedTopDev := make(map[string]models.Job)
+	preserved := make(map[string]models.Job)
+	preservedByKey := make(map[string]models.Job)
 	for id, existing := range s.jobs {
-		if !matcher.IsHCMOrRemote(existing) {
+		if !isAllowedStoredJob(existing) {
 			delete(s.jobs, id)
 			continue
 		}
-		if scannedSaramin && existing.Platform == "topdev" {
-			preservedTopDev[id] = existing
+		if refreshPlatform[existing.Platform] && !isUserTracked(existing) {
+			preserved[id] = existing
+			preservedByKey[matcher.JobDedupKey(existing)] = existing
 			delete(s.jobs, id)
 		}
+	}
+
+	// Build semantic dedup index for remaining stored jobs
+	storedKeyToID := make(map[string]string, len(s.jobs))
+	for id, existing := range s.jobs {
+		storedKeyToID[matcher.JobDedupKey(existing)] = id
 	}
 
 	addedByPlat := make(map[string]int)
 	updatedByPlat := make(map[string]int)
 
 	for _, incoming := range scannedJobs {
-		if !matcher.IsHCMOrRemote(incoming) {
+		if !matcher.IsHCMOrRemote(incoming) || !matcher.IsITSoftwareJob(incoming) {
 			continue
 		}
+		key := matcher.JobDedupKey(incoming)
 		existing, ok := s.jobs[incoming.ID]
 		if !ok {
-			existing, ok = preservedTopDev[incoming.ID]
+			if dupID, hasDup := storedKeyToID[key]; hasDup {
+				existing = s.jobs[dupID]
+				ok = true
+				if dupID != incoming.ID && !isUserTracked(existing) {
+					delete(s.jobs, dupID)
+				} else if dupID != incoming.ID {
+					// Keep tracked existing job's ID to avoid breaking user status/notes
+					incoming.ID = dupID
+				}
+			}
+		}
+		if !ok {
+			existing, ok = preserved[incoming.ID]
+		}
+		if !ok {
+			existing, ok = preservedByKey[key]
 		}
 		if ok {
 			// Preserve user workflow fields and richer fetched JD description
@@ -201,10 +279,12 @@ func (s *Store) RunAndMergeScan(req models.ScanRequest) models.ScanResult {
 			}
 			matcher.EvaluateJob(&incoming, s.profile)
 			s.jobs[incoming.ID] = incoming
+			storedKeyToID[key] = incoming.ID
 			summary.UpdatedJobs++
 			updatedByPlat[incoming.Platform]++
 		} else {
 			s.jobs[incoming.ID] = incoming
+			storedKeyToID[key] = incoming.ID
 			summary.NewJobs++
 			addedByPlat[incoming.Platform]++
 		}
@@ -552,6 +632,7 @@ func main() {
 		store.mu.Lock()
 		imported := 0
 		skippedNonHCM := 0
+		skippedNonIT := 0
 		for _, item := range req.Jobs {
 			if strings.TrimSpace(item.RawText) == "" && strings.TrimSpace(item.Title) == "" {
 				continue
@@ -569,6 +650,10 @@ func main() {
 			job := matcher.ParseRawJobPost(item, store.profile)
 			if !matcher.IsHCMOrRemote(job) {
 				skippedNonHCM++
+				continue
+			}
+			if !matcher.IsITSoftwareJob(job) {
+				skippedNonIT++
 				continue
 			}
 			if existing, ok := store.jobs[job.ID]; ok {
@@ -592,6 +677,7 @@ func main() {
 			"received":      len(req.Jobs),
 			"imported":      imported,
 			"skippedNonHCM": skippedNonHCM,
+			"skippedNonIT":  skippedNonIT,
 			"totalStored":   totalStored,
 		})
 	})

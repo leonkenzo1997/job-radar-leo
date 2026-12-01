@@ -57,21 +57,39 @@ func ScrapeLinkedIn(client *http.Client, query, location string) ([]models.Job, 
 	if strings.TrimSpace(location) == "" {
 		location = "Vietnam"
 	}
+	// LinkedIn fuzzy-matches bare "NestJS" to "Nestlé" (Management Trainee / Marketing),
+	// so qualify it with "Developer" to stay strictly in IT Software.
+	effectiveQuery := strings.TrimSpace(query)
+	if strings.EqualFold(effectiveQuery, "nestjs") {
+		effectiveQuery = "NestJS Developer"
+	}
 	u := fmt.Sprintf(
 		"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%s&location=%s&start=0",
-		url.QueryEscape(query),
+		url.QueryEscape(effectiveQuery),
 		url.QueryEscape(location),
 	)
-	req, err := http.NewRequest(http.MethodGet, u, nil)
-	if err != nil {
-		return nil, err
-	}
-	req.Header.Set("User-Agent", defaultUA)
-	req.Header.Set("Accept-Language", "en-US,en;q=0.9,vi;q=0.8")
 
-	resp, err := client.Do(req)
-	if err != nil {
-		return nil, err
+	var resp *http.Response
+	var err error
+	for attempt := 0; attempt < 2; attempt++ {
+		req, reqErr := http.NewRequest(http.MethodGet, u, nil)
+		if reqErr != nil {
+			return nil, reqErr
+		}
+		req.Header.Set("User-Agent", defaultUA)
+		req.Header.Set("Accept-Language", "en-US,en;q=0.9,vi;q=0.8")
+
+		resp, err = client.Do(req)
+		if err != nil {
+			return nil, err
+		}
+		if resp.StatusCode == http.StatusTooManyRequests && attempt == 0 {
+			_, _ = io.Copy(io.Discard, resp.Body)
+			_ = resp.Body.Close()
+			time.Sleep(1500 * time.Millisecond)
+			continue
+		}
+		break
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode >= 400 {

@@ -35,19 +35,20 @@ type vl24hPlace struct {
 }
 
 type vl24hItem struct {
-	ID               int             `json:"id"`
-	Title            string          `json:"title"`
-	TitleSlug        string          `json:"title_slug"`
-	ProvinceIDs      []int           `json:"province_ids"`
-	EmployerInfo     *vl24hEmployer  `json:"employer_info"`
-	SalaryMin        int64           `json:"salary_min"`
-	SalaryMax        int64           `json:"salary_max"`
-	JobRequirement   string          `json:"job_requirement"`
-	OtherRequirement string          `json:"other_requirement"`
-	Places           string          `json:"places"`
-	SmartTags        []vl24hSmartTag `json:"smart_tags"`
-	UpdatedAt        int64           `json:"updated_at"`
-	RefreshAt        int64           `json:"refresh_at"`
+	ID                int             `json:"id"`
+	Title             string          `json:"title"`
+	TitleSlug         string          `json:"title_slug"`
+	ProvinceIDs       []int           `json:"province_ids"`
+	OccupationIDsMain []int           `json:"occupation_ids_main"`
+	EmployerInfo      *vl24hEmployer  `json:"employer_info"`
+	SalaryMin         int64           `json:"salary_min"`
+	SalaryMax         int64           `json:"salary_max"`
+	JobRequirement    string          `json:"job_requirement"`
+	OtherRequirement  string          `json:"other_requirement"`
+	Places            string          `json:"places"`
+	SmartTags         []vl24hSmartTag `json:"smart_tags"`
+	UpdatedAt         int64           `json:"updated_at"`
+	RefreshAt         int64           `json:"refresh_at"`
 }
 
 type vl24hNextData struct {
@@ -56,6 +57,7 @@ type vl24hNextData struct {
 			PageProps struct {
 				JobsResponse struct {
 					Items      []vl24hItem `json:"items"`
+					TotalItems int         `json:"total_items"`
 					TotalPages int         `json:"total_pages"`
 				} `json:"jobsResponse"`
 			} `json:"pageProps"`
@@ -122,6 +124,9 @@ func scrape24hPage(client *http.Client, query string, page int) ([]models.Job, i
 		return nil, 1, err
 	}
 	jr := nd.Props.InitialProps.PageProps.JobsResponse
+	if jr.TotalItems == 0 || len(jr.Items) == 0 {
+		return nil, 0, nil
+	}
 
 	// Extract actual detail URLs rendered on page keyed by job ID
 	linkByID := make(map[int]string)
@@ -140,6 +145,18 @@ func scrape24hPage(client *http.Client, query string, page int) ([]models.Job, i
 		if it.ID == 0 || strings.TrimSpace(it.Title) == "" {
 			continue
 		}
+		if len(it.ProvinceIDs) > 0 {
+			hasHCMProv := false
+			for _, pid := range it.ProvinceIDs {
+				if pid == 210000187 {
+					hasHCMProv = true
+					break
+				}
+			}
+			if !hasHCMProv {
+				continue
+			}
+		}
 
 		company := "Việc Làm 24h Employer"
 		logo := ""
@@ -154,8 +171,37 @@ func scrape24hPage(client *http.Client, query string, page int) ([]models.Job, i
 		if strings.TrimSpace(it.Places) != "" {
 			var places []vl24hPlace
 			if err := json.Unmarshal([]byte(it.Places), &places); err == nil && len(places) > 0 {
-				if addr := strings.TrimSpace(places[0].Address); addr != "" && !strings.Contains(strings.ToLower(addr), "hồ chí minh") {
-					location = addr + ", Hồ Chí Minh"
+				chosenAddr := ""
+				// Prefer the office address whose province_id is TP.HCM (210000187)
+				for _, pl := range places {
+					if pl.ProvinceID == 210000187 && strings.TrimSpace(pl.Address) != "" {
+						chosenAddr = strings.TrimSpace(pl.Address)
+						break
+					}
+				}
+				if chosenAddr == "" {
+					chosenAddr = strings.TrimSpace(places[0].Address)
+				}
+				if chosenAddr != "" {
+					lowAddr := strings.ToLower(chosenAddr)
+					isOutsideProvince := strings.Contains(lowAddr, "tây ninh") ||
+						strings.Contains(lowAddr, "đức hòa") ||
+						strings.Contains(lowAddr, "long an") ||
+						strings.Contains(lowAddr, "đồng nai") ||
+						strings.Contains(lowAddr, "hà nội") ||
+						strings.Contains(lowAddr, "đà nẵng")
+					hasHCMText := strings.Contains(lowAddr, "hồ chí minh") ||
+						strings.Contains(lowAddr, "ho chi minh") ||
+						strings.Contains(lowAddr, "tp.hcm") ||
+						strings.Contains(lowAddr, "tphcm") ||
+						strings.Contains(lowAddr, "hcm")
+					if isOutsideProvince && !hasHCMText {
+						location = chosenAddr
+					} else if hasHCMText {
+						location = chosenAddr
+					} else {
+						location = chosenAddr + ", Hồ Chí Minh"
+					}
 				}
 			}
 		}

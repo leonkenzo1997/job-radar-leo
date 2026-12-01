@@ -1,0 +1,155 @@
+package matcher
+
+import (
+	"testing"
+
+	"job-radar-leo/internal/models"
+)
+
+func TestIsITSoftwareJob_RejectsNonITAndNonSoftware(t *testing.T) {
+	rejected := []models.Job{
+		{Platform: "linkedin", Title: "Nestlé Vietnam Management Trainee", Company: "Nestlé"},
+		{Platform: "linkedin", Title: "Influencer Marketing Manager", Company: "Nestlé"},
+		{Platform: "topdev", Title: "NHÂN VIÊN KINH DOANH KÊNH SIÊU THỊ", Company: "DAELUX"},
+		{Platform: "topdev", Title: "Korean Accounting and Finance Manager", Company: "CHEIL"},
+		{Platform: "topdev", Title: "Mechanical Engineer", Company: "Dat Bike"},
+		{Platform: "topdev", Title: "Site Engineer", Company: "Global Door"},
+		{Platform: "topdev", Title: "Production Engineer Bộ Phận Khuôn Đúc (Tiếng Nhật)", Company: "Global Door"},
+		{Platform: "topdev", Title: "Application Engineer (Analytical Instruments)", Company: "DKSH"},
+		{Platform: "topdev", Title: "Manufacturing Quality Engineer", Company: "Dat Bike"},
+		{Platform: "topdev", Title: "Service Engineer in Technology Solutions", Company: "DKSH"},
+		{Platform: "topdev", Title: "Pre-sale Engineer – HCM", Company: "Mi Mi"},
+		{Platform: "topdev", Title: "KỸ SƯ KINH DOANH (SALES ENGINEER)", Company: "An Tuong"},
+		{Platform: "topdev", Title: "[HCM] Chief Marketing Officer", Company: "MindX"},
+		{Platform: "topdev", Title: "Nhân Viên Hành Chính: Gán Nhãn Dữ Liệu Hình Anh AI - Không Yêu Cầu Kinh Nghiệm", Company: "Alchera"},
+		{Platform: "topdev", Title: "Nhân Viên Livestream Operation", Company: "BeyondK"},
+		{Platform: "topdev", Title: "HR Specialist (Talent Acquisition cum Operation)", Company: "Cathay Life"},
+		{Platform: "topdev", Title: "Commercial Operation Manager", Company: "Huu Toan"},
+		{Platform: "topdev", Title: "Sale Executive B2B", Company: "AnnaLink"},
+		{Platform: "topdev", Title: "IT Senior Staff", Company: "Seah"},
+		{Platform: "topdev", Title: "Senior Operations Manager (Engineering & Delivery)", Company: "Merlot"},
+		{Platform: "vieclam24h", Title: "Nhân Viên Lập Trình Gia Công Máy Phay Mài CNC", Description: "Thành thạo phần mềm Mastercam và lập trình phay CNC"},
+		{Platform: "vieclam24h", Title: "Kỹ Sư Lập Trình Plc - Đi Làm Ngay"},
+		{Platform: "vieclam24h", Title: "Kỹ Sư MEP (Điện, Cấp Thoát Nước, HVAC)"},
+		{Platform: "vieclam24h", Title: "Hardware Engineer"},
+		{Platform: "vieclam24h", Title: "Kỹ Thuật Viên Sửa Chữa Iphone - Thu Nhập Đến 25 Triệu"},
+		{Platform: "vieclam24h", Title: "Nhân Viên Sales B2C - Viettel"},
+		{Platform: "vieclam24h", Title: "Nhân Viên Kinh Doanh Phần Mềm (B2B)"},
+		{Platform: "vieclam24h", Title: "Sales Executive (Technology & Agency Solutions)"},
+		{Platform: "vieclam24h", Title: "Chuyên Viên Digital Marketing & Quản Lý Sàn Tmđt"},
+		{Platform: "vieclam24h", Title: "Nhân Viên IT SEO Website"},
+		{Platform: "vieclam24h", Title: "Creative Designer (Ai & Motion)"},
+		{Platform: "vieclam24h", Title: "Ui / Ux Designer"},
+		{Platform: "vieclam24h", Title: "Nhân Viên Thiết Kế Website"},
+		{Platform: "vieclam24h", Title: "Trợ Lý Giám Đốc Điều Hành – Quản Lý Dự Án"},
+		{Platform: "vieclam24h", Title: "Chuyên Viên Phát Triển Đối Tác & Vận Hành"},
+		{Platform: "vieclam24h", Title: "Nhân Viên Kiểm Duyệt Tài Khoản -Biết Tiếng Anh"},
+		{Platform: "vieclam24h", Title: "Nhân Viên CSKH Tiếng Anh – Được Đào Tạo Khi Nhận Việc"},
+		{Platform: "vieclam24h", Title: "Giáo Viên Tin Học - Khu Vực Hồ Chí Minh"},
+		{Platform: "vieclam24h", Title: "Nhân Viên IT Helpdesk - Tiếng Anh Tốt"},
+		{Platform: "vieclam24h", Title: "IT Systems Administrator – Quản Trị Hệ Thống CNTT"},
+		{Platform: "vieclam24h", Title: "Chuyên Viên Quản Trị Hệ Thống"},
+		{Platform: "vieclam24h", Title: "Trưởng Nhóm IT Làm Việc Tại Nhà Máy"},
+		{Platform: "vieclam24h", Title: "Nhân Viên Triển Khai Phần Mềm Erp (Thứ 2 - Thứ 6)"},
+		{Platform: "vieclam24h", Title: "Chuyên Viên Tư Vấn Phần Mềm (B2B, Saas)"},
+		{Platform: "vieclam24h", Title: "Senior Business Analyst (Erp & Ai Solutions)"},
+		{Platform: "vieclam24h", Title: "Project Manager (PM) – Khối Công Nghệ"},
+		{Platform: "vieclam24h", Title: "Chuyên Viên Phân Tích Dữ Liệu", Company: "Mua Bán Nợ"},
+		{Platform: "vieclam24h", Title: "Nhân Viên Kỹ Thuật Gis"},
+		{Platform: "vieclam24h", Title: "[ Hồ Chí Minh - Hà Nội ] Nhân Viên Phân Tích Kỹ Thuật Mảng Hàng Hóa Phái Sinh - Đi Làm Ngay"},
+		// NFD Vietnamese test (decomposed diacritics)
+		{Platform: "vieclam24h", Title: "Full Stack Engineer (Kỹ Sư Vận Hành Hệ Thống - Mạng) - Đi Làm Ngay"},
+		{Platform: "vieclam24h", Title: "Nhân Viên Bảo Trì Viễn Thông - Không Yêu Cầu Kinh Nghiệm"},
+		{Platform: "vieclam24h", Title: "Kỹ Thuật Viên Lắp Đặt - Bảo Trì Tại Bà Rịa Vũng Tàu"},
+		{Platform: "itviec", Title: "Senior Product Manager (m/f/d) AI Products"},
+		{Platform: "itviec", Title: "AI Quantitative Researcher Intern"},
+	}
+
+	for _, job := range rejected {
+		if IsITSoftwareJob(job) {
+			t.Errorf("expected IsITSoftwareJob=false for %q (%s), got true", job.Title, job.Platform)
+		}
+	}
+}
+
+func TestIsITSoftwareJob_AcceptsGenuineITSoftware(t *testing.T) {
+	accepted := []models.Job{
+		{Platform: "linkedin", Title: "Senior Golang Developer (Backend, AWS, MySQL)"},
+		{Platform: "linkedin", Title: "Senior Backend Engineer (Nodejs/Typescript - JTL Shop 6.0)"},
+		{Platform: "linkedin", Title: "AI-Native Software Engineer (Back-end, Go)"},
+		{Platform: "linkedin", Title: "Director, Engineering – Software Engineering and AI Inferencing Platforms"},
+		{Platform: "linkedin", Title: "Cloud App Engineer"},
+		{Platform: "linkedin", Title: "Founding Software Engineer"},
+		{Platform: "itviec", Title: "Expert Backend Engineer (Golang, Microservices)"},
+		{Platform: "itviec", Title: "Product Engineer", Skills: []string{"Golang"}},
+		{Platform: "itviec", Title: "Bridge Software Engineer (N2 JLPT)"},
+		{Platform: "topdev", Title: "AI Engineer"},
+		{Platform: "topdev", Title: "DevOps Engineer (Middle/Senior)"},
+		{Platform: "topdev", Title: "Android Developer (Kotlin / Jetpack Compose)"},
+		{Platform: "topdev", Title: "Data Engineer at DATATYK CO., LTD"},
+		{Platform: "topdev", Title: "Associate Quality Engineer (Automation)"},
+		{Platform: "vieclam24h", Title: "Nhân Viên IT Lập Trình Web"},
+		{Platform: "vieclam24h", Title: "Fullstack Software Engineer"},
+		{Platform: "vieclam24h", Title: "Senior Full - Stack Developer"},
+		{Platform: "vieclam24h", Title: "Lập Trình Viên Backend (PHP, Node.Js)"},
+		{Platform: "vieclam24h", Title: "Salesforce Developer (Từ 3 Năm Kn)"},
+		{Platform: "vieclam24h", Title: "Chuyên Viên Kỹ Thuật Trí Tuệ Nhân Tạo (Ai Engineer)"},
+		{Platform: "vieclam24h", Title: "Robotics Software Engineer"},
+		{Platform: "vieclam24h", Title: "Embedded Software Engineer"},
+		{Platform: "vieclam24h", Title: "Senior IT Infrastructure, Security & Ai Engineer"},
+		{Platform: "topcv", Title: "AI & Automation Engineer"},
+		{Platform: "topcv", Title: "System Engineer - Upto 45M"},
+		{Platform: "topcv", Title: "Trưởng Nhóm Java"},
+	}
+
+	for _, job := range accepted {
+		if !IsITSoftwareJob(job) {
+			t.Errorf("expected IsITSoftwareJob=true for %q (%s), got false", job.Title, job.Platform)
+		}
+	}
+}
+
+func TestEvaluateJob_VietnameseAIAndNodeMatching(t *testing.T) {
+	prof := models.DefaultLeoProfile()
+
+	// Vietnamese pronoun "ai" ("không ai", "ai cũng") must NOT match Tier2 skill "AI"
+	jNonAI := models.Job{
+		Title:       "Backend Developer",
+		Location:    "Hồ Chí Minh",
+		Description: "Môi trường cởi mở, không ai bị bỏ lại phía sau và ai cũng được lắng nghe.",
+	}
+	EvaluateJob(&jNonAI, prof)
+	for _, ms := range jNonAI.MatchedSkills {
+		if ms == "AI" {
+			t.Fatalf("unexpected false-positive AI match on Vietnamese pronoun 'ai': %v", jNonAI.MatchedSkills)
+		}
+	}
+
+	// Shorthand "Node/React" and "FULLSTACK NODE & C# .NET" must match Node.js
+	jNode := models.Job{
+		Title:    "Senior Full Stack Engineer (Node/React) - Remote",
+		Location: "Ho Chi Minh City, Vietnam",
+	}
+	EvaluateJob(&jNode, prof)
+	hasNode := false
+	for _, ms := range jNode.MatchedSkills {
+		if ms == "Node.js" {
+			hasNode = true
+		}
+	}
+	if !hasNode {
+		t.Fatalf("expected Node.js to match title %q, got %v", jNode.Title, jNode.MatchedSkills)
+	}
+}
+
+func TestIsHCMOrRemote(t *testing.T) {
+	if IsHCMOrRemote(models.Job{Location: "A18 đường Tân Đô Hải Sơn, Xã Đức Hòa, Tỉnh Tây Ninh, Việt Nam, Hồ Chí Minh"}) {
+		t.Error("expected Tay Ninh address not to pass IsHCMOrRemote")
+	}
+	if !IsHCMOrRemote(models.Job{Location: "Hồ Chí Minh"}) { // NFD
+		t.Error("expected NFD Ho Chi Minh to pass IsHCMOrRemote")
+	}
+	if !IsHCMOrRemote(models.Job{Title: "Senior Backend - Fully Remote", Location: "Hanoi, Vietnam"}) {
+		t.Error("expected Fully Remote job to pass IsHCMOrRemote")
+	}
+}
