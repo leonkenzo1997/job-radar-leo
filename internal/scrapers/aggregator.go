@@ -147,6 +147,7 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 		statMap[p] = &models.PlatformScanStat{Platform: p}
 	}
 
+	scanNow := time.Now()
 	dedup := make(map[string]models.Job)
 	for res := range resultsCh {
 		st, ok := statMap[res.platform]
@@ -161,7 +162,7 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 			continue
 		}
 		for _, j := range res.jobs {
-			if !matcher.IsHCMOrRemote(j) || !matcher.IsITSoftwareJob(j) || matcher.IsInternOrFresher(j) {
+			if !matcher.IsHCMOrRemote(j) || !matcher.IsITSoftwareJob(j) || matcher.IsInternOrFresher(j) || matcher.IsExpiredJob(j, scanNow) {
 				continue
 			}
 			st.Fetched++
@@ -170,6 +171,9 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 				existing.Skills = mergeUniqueStrings(existing.Skills, j.Skills)
 				if len(j.Description) > len(existing.Description) {
 					existing.Description = j.Description
+				}
+				if existing.ExpiresAt == "" && j.ExpiresAt != "" {
+					existing.ExpiresAt = j.ExpiresAt
 				}
 				dedup[j.ID] = existing
 			} else {

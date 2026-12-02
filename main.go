@@ -91,12 +91,22 @@ func (s *Store) saveProfileLocked() error {
 	return os.WriteFile(s.profileFile, b, 0o644)
 }
 
+func isAppliedStage(status string) bool {
+	s := strings.ToLower(strings.TrimSpace(status))
+	return s == "applied" || s == "interviewing" || s == "offer"
+}
+
 func isAllowedStoredJob(j models.Job) bool {
+	// Always keep jobs the user already applied to / is interviewing for / got an offer from,
+	// so their application history is never lost even after a job posting closes.
+	if isAppliedStage(j.Status) {
+		return true
+	}
 	// Always keep manually imported social posts that the user explicitly saved/tracked
 	if (j.Platform == "zalo" || j.Platform == "facebook" || j.Platform == "threads") && j.Status != "" && j.Status != "new" {
 		return true
 	}
-	return matcher.IsHCMOrRemote(j) && matcher.IsITSoftwareJob(j) && !matcher.IsInternOrFresher(j)
+	return matcher.IsHCMOrRemote(j) && matcher.IsITSoftwareJob(j) && !matcher.IsInternOrFresher(j) && !matcher.IsExpiredJob(j, time.Now())
 }
 
 func isUserTracked(j models.Job) bool {
@@ -239,8 +249,9 @@ func (s *Store) RunAndMergeScan(req models.ScanRequest) models.ScanResult {
 	addedByPlat := make(map[string]int)
 	updatedByPlat := make(map[string]int)
 
+	now := time.Now()
 	for _, incoming := range scannedJobs {
-		if !matcher.IsHCMOrRemote(incoming) || !matcher.IsITSoftwareJob(incoming) || matcher.IsInternOrFresher(incoming) {
+		if !matcher.IsHCMOrRemote(incoming) || !matcher.IsITSoftwareJob(incoming) || matcher.IsInternOrFresher(incoming) || matcher.IsExpiredJob(incoming, now) {
 			continue
 		}
 		key := matcher.JobDedupKey(incoming)
@@ -268,11 +279,17 @@ func (s *Store) RunAndMergeScan(req models.ScanRequest) models.ScanResult {
 			if existing.Status != "" {
 				incoming.Status = existing.Status
 			}
+			if existing.AppliedAt != "" {
+				incoming.AppliedAt = existing.AppliedAt
+			}
 			if existing.Notes != "" {
 				incoming.Notes = existing.Notes
 			}
 			if len(existing.Description) > len(incoming.Description) {
 				incoming.Description = existing.Description
+			}
+			if existing.ExpiresAt != "" && incoming.ExpiresAt == "" {
+				incoming.ExpiresAt = existing.ExpiresAt
 			}
 			if existing.Salary != "" && (incoming.Salary == "" || incoming.Salary == "Sign in on ITviec") {
 				incoming.Salary = existing.Salary
@@ -499,6 +516,7 @@ func main() {
 		searchQuery := strings.ToLower(strings.TrimSpace(q.Get("q")))
 		minScore, _ := strconv.Atoi(q.Get("minScore"))
 
+		now := time.Now()
 		store.mu.RLock()
 		all := make([]models.Job, 0, len(store.jobs))
 		platformCounts := map[string]int{
@@ -507,11 +525,30 @@ func main() {
 		}
 		statusCounts := map[string]int{}
 		highMatchCount := 0
+		appliedCount := 0
+		unappliedCount := 0
+		activeCount := 0
 		for _, j := range store.jobs {
-			platformCounts[j.Platform]++
+			expired := matcher.IsExpiredJob(j, now)
+			appliedStage := isAppliedStage(j.Status)
+			if expired && !appliedStage {
+				continue
+			}
 			statusCounts[j.Status]++
-			if j.MatchScore >= 75 && j.Status != "ignored" {
-				highMatchCount++
+			if appliedStage {
+				appliedCount++
+			}
+			if !expired {
+				platformCounts[j.Platform]++
+				if j.Status != "ignored" {
+					activeCount++
+					if !appliedStage {
+						unappliedCount++
+					}
+					if j.MatchScore >= 75 {
+						highMatchCount++
+					}
+				}
 			}
 			all = append(all, j)
 		}
@@ -522,12 +559,32 @@ func main() {
 
 		var filtered []models.Job
 		for _, j := range all {
-			if statusFilter == "" {
-				if j.Status == "ignored" {
+			expired := matcher.IsExpiredJob(j, now)
+			appliedStage := isAppliedStage(j.Status)
+			switch statusFilter {
+			case "":
+				if j.Status == "ignored" || expired {
 					continue
 				}
-			} else if statusFilter != "all" && strings.ToLower(j.Status) != statusFilter {
-				continue
+			case "unapplied":
+				if j.Status == "ignored" || appliedStage || expired {
+					continue
+				}
+			case "applied_all":
+				if !appliedStage {
+					continue
+				}
+			case "all":
+				if expired && !appliedStage {
+					continue
+				}
+			default:
+				if strings.ToLower(j.Status) != statusFilter {
+					continue
+				}
+				if expired && !appliedStage {
+					continue
+				}
 			}
 			if platformFilter != "" && platformFilter != "all" && strings.ToLower(j.Platform) != platformFilter {
 				continue
@@ -559,8 +616,11 @@ func main() {
 
 		writeJSON(w, http.StatusOK, map[string]any{
 			"jobs":           filtered,
-			"totalStored":    len(all),
+			"totalStored":    activeCount,
 			"highMatchCount": highMatchCount,
+			"appliedCount":   appliedCount,
+			"unappliedCount": unappliedCount,
+			"activeCount":    activeCount,
 			"platformCounts": platformCounts,
 			"statusCounts":   statusCounts,
 			"scanning":       scanning,
@@ -652,7 +712,7 @@ func main() {
 				skippedNonHCM++
 				continue
 			}
-			if !matcher.IsITSoftwareJob(job) || matcher.IsInternOrFresher(job) {
+			if !matcher.IsITSoftwareJob(job) || matcher.IsInternOrFresher(job) || matcher.IsExpiredJob(job, time.Now()) {
 				skippedNonIT++
 				continue
 			}
@@ -766,8 +826,9 @@ func main() {
 		switch r.Method {
 		case http.MethodPatch:
 			var body struct {
-				Status *string `json:"status"`
-				Notes  *string `json:"notes"`
+				Status    *string `json:"status"`
+				Notes     *string `json:"notes"`
+				AppliedAt *string `json:"appliedAt"`
 			}
 			if err := json.NewDecoder(r.Body).Decode(&body); err != nil {
 				writeJSON(w, http.StatusBadRequest, map[string]string{"error": "invalid json"})
@@ -781,7 +842,18 @@ func main() {
 				return
 			}
 			if body.Status != nil {
-				job.Status = strings.TrimSpace(*body.Status)
+				newStatus := strings.TrimSpace(*body.Status)
+				job.Status = newStatus
+				if isAppliedStage(newStatus) {
+					if job.AppliedAt == "" {
+						job.AppliedAt = time.Now().Format(time.RFC3339)
+					}
+				} else if newStatus == "new" || newStatus == "saved" {
+					job.AppliedAt = ""
+				}
+			}
+			if body.AppliedAt != nil {
+				job.AppliedAt = strings.TrimSpace(*body.AppliedAt)
 			}
 			if body.Notes != nil {
 				job.Notes = *body.Notes

@@ -374,6 +374,55 @@ a {
   font-size: 11px;
 }
 
+.apply-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(167, 139, 250, 0.12);
+}
+
+.apply-filter-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-right: 2px;
+}
+
+.pill-status.pill-applied.active {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #04130d;
+}
+
+.pill-status.pill-applied.active .pill-count {
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+.pill-status.pill-unapplied.active {
+  background: #2563eb;
+  border-color: #3b82f6;
+  color: #fff;
+}
+
+.backup-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.backup-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .filters-row {
   display: flex;
   flex-wrap: wrap;
@@ -507,6 +556,126 @@ a {
 .job-card:hover {
   background: var(--bg-card-hover);
   border-color: var(--border-strong);
+}
+
+.job-card-applied {
+  border-left: 4px solid var(--emerald);
+  border-color: rgba(16, 185, 129, 0.34);
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), var(--bg-card) 58%);
+}
+
+.job-card-applied:hover {
+  border-color: rgba(16, 185, 129, 0.6);
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), var(--bg-card-hover) 58%);
+}
+
+.job-card-interviewing {
+  border-left: 4px solid var(--sky);
+  border-color: rgba(56, 189, 248, 0.38);
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.09), var(--bg-card) 58%);
+}
+
+.job-card-offer {
+  border-left: 4px solid var(--amber);
+  border-color: rgba(245, 158, 11, 0.45);
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.11), var(--bg-card) 58%);
+}
+
+.job-card-saved {
+  border-left: 4px solid var(--violet);
+}
+
+.job-card-status-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.status-ribbon {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.status-ribbon-applied {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.48);
+}
+
+.status-ribbon-interviewing {
+  background: rgba(56, 189, 248, 0.2);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+}
+
+.status-ribbon-offer {
+  background: rgba(245, 158, 11, 0.22);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.5);
+}
+
+.status-ribbon-saved {
+  background: rgba(167, 139, 250, 0.16);
+  color: #c4b5fd;
+  border: 1px solid rgba(167, 139, 250, 0.4);
+}
+
+.deadline-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  background: rgba(167, 139, 250, 0.12);
+  color: var(--text-secondary);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+}
+
+.deadline-badge.deadline-soon {
+  background: var(--amber-soft);
+  color: #fcd34d;
+  border-color: rgba(245, 158, 11, 0.42);
+}
+
+.deadline-badge.deadline-expired {
+  background: rgba(244, 63, 94, 0.16);
+  color: #fda4af;
+  border-color: rgba(244, 63, 94, 0.4);
+}
+
+.btn-apply {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.38);
+  color: #6ee7b7;
+}
+
+.btn-apply:hover {
+  background: rgba(16, 185, 129, 0.22);
+  border-color: rgba(16, 185, 129, 0.65);
+  color: #fff;
+}
+
+.btn-apply.is-applied {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #04130d;
+  font-weight: 700;
+}
+
+.btn-apply.is-applied:hover {
+  background: #059669;
+  border-color: #059669;
+  color: #fff;
 }
 
 .job-card-top {

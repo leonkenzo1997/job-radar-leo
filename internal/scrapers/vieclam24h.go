@@ -46,9 +46,11 @@ type vl24hItem struct {
 	JobRequirement    string          `json:"job_requirement"`
 	OtherRequirement  string          `json:"other_requirement"`
 	Places            string          `json:"places"`
-	SmartTags         []vl24hSmartTag `json:"smart_tags"`
-	UpdatedAt         int64           `json:"updated_at"`
-	RefreshAt         int64           `json:"refresh_at"`
+	SmartTags          []vl24hSmartTag `json:"smart_tags"`
+	UpdatedAt          int64           `json:"updated_at"`
+	RefreshAt          int64           `json:"refresh_at"`
+	ResumeApplyExpired int64           `json:"resume_apply_expired"`
+	RemainingApplyDay  int             `json:"remaining_apply_day"`
 }
 
 type vl24hNextData struct {
@@ -239,6 +241,17 @@ func scrape24hPage(client *http.Client, query string, page int) ([]models.Job, i
 			posted = time.Unix(ts, 0).Format("02/01/2006")
 		}
 
+		expiresAt := ""
+		if it.ResumeApplyExpired > 0 {
+			expTime := time.Unix(it.ResumeApplyExpired, 0)
+			if expTime.Before(now) || it.RemainingApplyDay < 0 {
+				continue
+			}
+			expiresAt = expTime.Format("2006-01-02")
+		} else if it.RemainingApplyDay < 0 {
+			continue
+		}
+
 		jobs = append(jobs, models.Job{
 			ID:          "vieclam24h-" + strconv.Itoa(it.ID),
 			ExternalID:  strconv.Itoa(it.ID),
@@ -250,6 +263,7 @@ func scrape24hPage(client *http.Client, query string, page int) ([]models.Job, i
 			WorkMode:    "Unknown",
 			Salary:      format24hSalary(it.SalaryMin, it.SalaryMax),
 			PostedAt:    posted,
+			ExpiresAt:   expiresAt,
 			URL:         jobURL,
 			Description: strings.Join(descParts, "\n\n"),
 			Skills:      skills,

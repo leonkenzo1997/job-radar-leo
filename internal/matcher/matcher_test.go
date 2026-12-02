@@ -2,6 +2,7 @@ package matcher
 
 import (
 	"testing"
+	"time"
 
 	"job-radar-leo/internal/models"
 )
@@ -189,6 +190,41 @@ func TestIsInternOrFresher(t *testing.T) {
 	for _, j := range mustKeep {
 		if IsInternOrFresher(j) {
 			t.Errorf("expected IsInternOrFresher=false for %q (%s), got true", j.Title, j.Platform)
+		}
+	}
+}
+
+func TestIsExpiredJob(t *testing.T) {
+	now := time.Date(2026, 12, 2, 14, 0, 0, 0, time.UTC)
+
+	expired := []models.Job{
+		{Title: "Past deadline", ExpiresAt: "2026-12-01", FetchedAt: now},
+		{Title: "LinkedIn 2 years", PostedAt: "2 years ago", FetchedAt: now},
+		{Title: "LinkedIn 5 months", PostedAt: "5 months ago", FetchedAt: now},
+		{Title: "LinkedIn 1 month", PostedAt: "1 month ago", FetchedAt: now},
+		{Title: "ITviec 34 days", PostedAt: "Posted 34 days ago", FetchedAt: now},
+		{Title: "Stale 3-week job fetched 12 days ago", PostedAt: "3 weeks ago", FetchedAt: now.AddDate(0, 0, -12)},
+		{Title: "Explicit expired marker", PostedAt: "Đã hết hạn", FetchedAt: now},
+		{Title: "Old absolute date without expiresAt", PostedAt: "20/10/2026", FetchedAt: now},
+		{Title: "Stale TopCV snapshot > 30d", PostedAt: "Vừa nhập (01/11 10:00)", FetchedAt: now.AddDate(0, 0, -32)},
+	}
+	for _, j := range expired {
+		if !IsExpiredJob(j, now) {
+			t.Errorf("expected IsExpiredJob=true for %q (expires=%q, posted=%q)", j.Title, j.ExpiresAt, j.PostedAt)
+		}
+	}
+
+	active := []models.Job{
+		{Title: "Deadline today", ExpiresAt: "2026-12-02", FetchedAt: now},
+		{Title: "Future deadline overrides old postedAt", ExpiresAt: "2026-12-20", PostedAt: "01/11/2026", FetchedAt: now},
+		{Title: "LinkedIn 2 weeks ago", PostedAt: "2 weeks ago", FetchedAt: now},
+		{Title: "ITviec 14 days ago", PostedAt: "Posted 14 days ago", FetchedAt: now},
+		{Title: "ViecLam24h recent", PostedAt: "20/11/2026", FetchedAt: now},
+		{Title: "TopCV fetched 15 days ago", PostedAt: "Vừa nhập (17/11 18:20)", FetchedAt: now.AddDate(0, 0, -15)},
+	}
+	for _, j := range active {
+		if IsExpiredJob(j, now) {
+			t.Errorf("expected IsExpiredJob=false for %q (expires=%q, posted=%q)", j.Title, j.ExpiresAt, j.PostedAt)
 		}
 	}
 }

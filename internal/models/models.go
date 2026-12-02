@@ -14,6 +14,7 @@ type Job struct {
 	WorkMode            string    `json:"workMode"` // Remote, Hybrid, On-site, Unknown
 	Salary              string    `json:"salary,omitempty"`
 	PostedAt            string    `json:"postedAt,omitempty"`
+	ExpiresAt           string    `json:"expiresAt,omitempty"` // YYYY-MM-DD application deadline when known
 	URL                 string    `json:"url"`
 	Description         string    `json:"description,omitempty"`
 	Skills              []string  `json:"skills,omitempty"`
@@ -26,6 +27,7 @@ type Job struct {
 	MatchReasons        []string  `json:"matchReasons,omitempty"`
 	ContactInfo         string    `json:"contactInfo,omitempty"`
 	Status              string    `json:"status"` // new, saved, applied, interviewing, offer, ignored
+	AppliedAt           string    `json:"appliedAt,omitempty"`
 	Notes               string    `json:"notes,omitempty"`
 	QueryUsed           string    `json:"queryUsed,omitempty"`
 	FetchedAt           time.Time `json:"fetchedAt"`

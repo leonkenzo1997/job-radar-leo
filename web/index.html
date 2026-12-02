@@ -59,9 +59,9 @@
         <div class="kpi-meta" id="kpiAutoBreakdown">LI: 0 • ITviec: 0 • Saramin: 0 • 24h: 0</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Pipeline Ứng Tuyển</div>
+        <div class="kpi-label">Đã Apply &amp; Pipeline</div>
         <div class="kpi-val text-violet" id="kpiPipeline">0</div>
-        <div class="kpi-meta" id="kpiPipelineMeta">Lưu: 0 • Đã nộp: 0 • PV: 0</div>
+        <div class="kpi-meta" id="kpiPipelineMeta">Đã apply: 0 • Lưu: 0 • PV: 0</div>
       </div>
     </section>
 
@@ -96,6 +96,14 @@
           <button type="button" class="pill" data-platform="zalo">Zalo <span class="pill-count" id="cnt-zalo">0</span></button>
         </div>
 
+        <div class="apply-filter-row" id="applyStatusPills" role="group" aria-label="Lọc nhanh theo trạng thái apply">
+          <span class="apply-filter-label">Trạng thái Apply:</span>
+          <button type="button" class="pill pill-status active" data-status="">Tất cả còn hạn <span class="pill-count" id="cnt-app-active">0</span></button>
+          <button type="button" class="pill pill-status pill-unapplied" data-status="unapplied">🆕 Chưa apply <span class="pill-count" id="cnt-app-unapplied">0</span></button>
+          <button type="button" class="pill pill-status pill-applied" data-status="applied_all">✅ Đã apply <span class="pill-count" id="cnt-app-applied">0</span></button>
+          <button type="button" class="pill pill-status" data-status="saved">⭐ Đã lưu <span class="pill-count" id="cnt-app-saved">0</span></button>
+        </div>
+
         <div class="filters-row">
           <select id="filterTrack" class="select-ctrl" aria-label="Lọc theo hướng CV">
             <option value="all">Mọi hướng CV</option>
@@ -121,7 +129,9 @@
           </select>
 
           <select id="filterStatus" class="select-ctrl" aria-label="Lọc trạng thái">
-            <option value="">Đang hiển thị (trừ Ẩn)</option>
+            <option value="">Đang mở (trừ Ẩn &amp; Quá hạn)</option>
+            <option value="unapplied">🆕 Chưa apply (ẩn job đã nộp)</option>
+            <option value="applied_all">✅ Đã apply (gồm PV &amp; Offer)</option>
             <option value="new">Mới tìm thấy</option>
             <option value="saved">⭐ Đã lưu</option>
             <option value="applied">📨 Đã ứng tuyển</option>
@@ -305,6 +315,18 @@
 
     <!-- TAB 4: PIPELINE & CV PROFILE -->
     <section id="tab-pipeline" class="tab-panel">
+      <div class="card backup-bar">
+        <div>
+          <strong>💾 Sao lưu / Khôi phục danh sách Job đã Apply</strong>
+          <div class="muted">Trạng thái đã apply &amp; ghi chú được tự động lưu ngay trên trình duyệt (và đồng bộ file khi chạy local). Xuất file JSON nếu bạn muốn chuyển sang máy khác.</div>
+        </div>
+        <div class="backup-actions">
+          <button type="button" id="btnExportTracking" class="btn btn-sm btn-secondary">⬇️ Xuất danh sách đã apply (.json)</button>
+          <button type="button" id="btnImportTracking" class="btn btn-sm btn-secondary">⬆️ Nhập lại file sao lưu</button>
+          <input type="file" id="inputImportTracking" accept="application/json" class="hidden" />
+        </div>
+      </div>
+
       <div class="kanban-board" id="kanbanBoard">
         <div class="kanban-col">
           <div class="kanban-col-head">⭐ Đã Lưu (<span id="kcnt-saved">0</span>)</div>

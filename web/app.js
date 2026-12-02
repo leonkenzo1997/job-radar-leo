@@ -461,6 +461,107 @@ function isHCMOrRemoteClient(job) {
   return markers.some((m) => hay.includes(m));
 }
 
+const MAX_JOB_AGE_DAYS = 30;
+
+function isAppliedStageClient(status) {
+  const s = String(status || "").trim().toLowerCase();
+  return s === "applied" || s === "interviewing" || s === "offer";
+}
+
+function parseFlexibleDateClient(raw) {
+  const s = String(raw || "").trim();
+  if (!s) return null;
+  const iso = s.match(/\b(20\d{2})-(\d{1,2})-(\d{1,2})\b/);
+  if (iso) {
+    const y = Number(iso[1]), m = Number(iso[2]), d = Number(iso[3]);
+    if (m >= 1 && m <= 12 && d >= 1 && d <= 31) return new Date(y, m - 1, d);
+  }
+  const dmy = s.match(/\b(\d{1,2})[/-](\d{1,2})[/-](20\d{2})\b/);
+  if (dmy) {
+    const d = Number(dmy[1]), m = Number(dmy[2]), y = Number(dmy[3]);
+    if (m >= 1 && m <= 12 && d >= 1 && d <= 31) return new Date(y, m - 1, d);
+  }
+  const parsed = new Date(s);
+  if (!Number.isNaN(parsed.getTime()) && /T\d{2}:\d{2}/.test(s)) {
+    return new Date(parsed.getFullYear(), parsed.getMonth(), parsed.getDate());
+  }
+  return null;
+}
+
+function extractDeadlineHintClient(raw, now = new Date()) {
+  const folded = foldVietnameseClient(raw || "");
+  const mDate = folded.match(/(?:han nop|deadline|het han)[^\n\d]{0,24}(\d{1,2}[/-]\d{1,2}[/-]20\d{2}|20\d{2}-\d{1,2}-\d{1,2})/);
+  if (mDate) {
+    const dt = parseFlexibleDateClient(mDate[1]);
+    if (dt) {
+      return `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, "0")}-${String(dt.getDate()).padStart(2, "0")}`;
+    }
+  }
+  const mRem = folded.match(/con\s+(\d{1,3})\s+ngay/);
+  if (mRem) {
+    const days = Number(mRem[1]);
+    if (days >= 0 && days <= 180) {
+      const dt = new Date(now.getFullYear(), now.getMonth(), now.getDate() + days);
+      return `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, "0")}-${String(dt.getDate()).padStart(2, "0")}`;
+    }
+  }
+  return "";
+}
+
+function isExpiredJobClient(job, now = new Date()) {
+  const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+  // 1. Explicit deadline (authoritative when present)
+  if (job.expiresAt && String(job.expiresAt).trim()) {
+    const expDate = parseFlexibleDateClient(job.expiresAt);
+    if (expDate) return expDate < todayStart;
+  }
+
+  // 2. Explicit expired/closed markers in postedAt
+  const postedFolded = foldVietnameseClient((job.postedAt || "").trim());
+  if (["het han", "expired", "closed", "da dong", "ngung tuyen"].some((mk) => postedFolded.includes(mk))) {
+    return true;
+  }
+
+  // 3. Relative age in postedAt (e.g. "2 years ago", "1 month ago", "Posted 34 days ago")
+  const mRel = postedFolded.match(/(\d+)\+?\s*(years?|nam|months?|thang|weeks?|tuan|days?|ngay)\s*(?:ago|truoc)/);
+  if (mRel) {
+    const n = Number(mRel[1]);
+    const unit = mRel[2];
+    let ageDays = 0;
+    if (unit.startsWith("year") || unit === "nam") ageDays = n * 365;
+    else if (unit.startsWith("month") || unit === "thang") ageDays = n * 31;
+    else if (unit.startsWith("week") || unit === "tuan") ageDays = n * 7;
+    else if (unit.startsWith("day") || unit === "ngay") ageDays = n;
+
+    let elapsed = 0;
+    if (job.fetchedAt) {
+      const fdt = new Date(job.fetchedAt);
+      if (!Number.isNaN(fdt.getTime()) && now > fdt) {
+        elapsed = Math.floor((now.getTime() - fdt.getTime()) / (24 * 3600 * 1000));
+      }
+    }
+    if (ageDays + elapsed > MAX_JOB_AGE_DAYS) return true;
+  }
+
+  // 4. Absolute date in postedAt (when expiresAt is absent)
+  const postedDate = parseFlexibleDateClient(job.postedAt);
+  if (postedDate) {
+    const diffDays = Math.floor((todayStart.getTime() - postedDate.getTime()) / (24 * 3600 * 1000));
+    if (diffDays > MAX_JOB_AGE_DAYS) return true;
+  }
+
+  // 5. Fallback staleness check on fetchedAt
+  if (job.fetchedAt) {
+    const fdt = new Date(job.fetchedAt);
+    if (!Number.isNaN(fdt.getTime()) && (now.getTime() - fdt.getTime()) > MAX_JOB_AGE_DAYS * 24 * 3600 * 1000) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
 function generatePitchClient(job, profile) {
   const skillsStr = (job.matchedSkills && job.matchedSkills.length)
     ? job.matchedSkills.slice(0, 6).join(", ")
@@ -570,6 +671,7 @@ function parseRawJobPostClient(req, profile) {
   for (let i = 0; i < seed.length; i++) hash = ((hash << 5) - hash + seed.charCodeAt(i)) | 0;
   const id = `${platform}-${Math.abs(hash).toString(16)}`;
 
+  const now = new Date();
   const job = {
     id,
     platform,
@@ -579,11 +681,12 @@ function parseRawJobPostClient(req, profile) {
     workMode: req.workMode || "Unknown",
     salary,
     postedAt: "Vừa nhập",
+    expiresAt: extractDeadlineHintClient(raw, now),
     url: (req.url || "").trim(),
     description: raw,
     contactInfo: contact,
     status: req.status || "saved",
-    fetchedAt: new Date().toISOString(),
+    fetchedAt: now.toISOString(),
   };
   return evaluateJobClient(job, profile);
 }
@@ -712,19 +815,27 @@ async function ensureCloudData(forceReload = false) {
     for (const cj of customJobs) map.set(cj.id, cj);
     for (const [id, ov] of Object.entries(overrides)) {
       if (ov.deleted) { map.delete(id); continue; }
+      if (!map.has(id) && ov.snapshot && (isAppliedStageClient(ov.status) || ov.status === "saved")) {
+        map.set(id, { ...ov.snapshot });
+      }
       if (map.has(id)) {
         const cur = map.get(id);
         if (ov.status !== undefined) cur.status = ov.status;
         if (ov.notes !== undefined) cur.notes = ov.notes;
+        if (ov.appliedAt !== undefined) cur.appliedAt = ov.appliedAt;
       }
     }
+    const now = new Date();
     const isManualTracked = (j) =>
       ["zalo", "facebook", "threads"].includes(j.platform) && j.status && j.status !== "new";
     const dedupByKey = new Map();
     for (const rawJob of map.values()) {
       const evaluated = evaluateJobClient({ ...rawJob }, state.cloudProfile);
-      if (!isManualTracked(evaluated) && (!isHCMOrRemoteClient(evaluated) || !isITSoftwareJobClient(evaluated) || isInternOrFresherClient(evaluated))) {
-        continue;
+      const appliedStage = isAppliedStageClient(evaluated.status);
+      if (!appliedStage && !isManualTracked(evaluated)) {
+        if (!isHCMOrRemoteClient(evaluated) || !isITSoftwareJobClient(evaluated) || isInternOrFresherClient(evaluated) || isExpiredJobClient(evaluated, now)) {
+          continue;
+        }
       }
       const key = jobDedupKeyClient(evaluated);
       const prev = dedupByKey.get(key);
@@ -796,7 +907,7 @@ async function cloudApi(path, opts = {}) {
     for (const item of (body?.jobs || [])) {
       const parsed = parseRawJobPostClient({ ...item, platform: item.platform || body.platform || "auto", status: item.status || "new" }, state.cloudProfile);
       if (!isHCMOrRemoteClient(parsed)) { skippedNonHCM++; continue; }
-      if (!isITSoftwareJobClient(parsed) || isInternOrFresherClient(parsed)) { skippedNonIT++; continue; }
+      if (!isITSoftwareJobClient(parsed) || isInternOrFresherClient(parsed) || isExpiredJobClient(parsed)) { skippedNonIT++; continue; }
       customMap.set(parsed.id, parsed);
       state.cloudJobs = [parsed, ...state.cloudJobs.filter((x) => x.id !== parsed.id)];
       imported++;
@@ -816,13 +927,47 @@ async function cloudApi(path, opts = {}) {
     const id = decodeURIComponent(rest);
     const overrides = JSON.parse(localStorage.getItem(CLOUD_KEYS.overrides) || "{}");
     if (method === "PATCH") {
-      overrides[id] = { ...(overrides[id] || {}), ...(body || {}) };
-      localStorage.setItem(CLOUD_KEYS.overrides, JSON.stringify(overrides));
       const job = state.cloudJobs.find((j) => j.id === id);
-      if (job) {
-        if (body?.status !== undefined) job.status = body.status;
-        if (body?.notes !== undefined) job.notes = body.notes;
+      const prevOv = overrides[id] || {};
+      const nextOv = { ...prevOv, ...(body || {}) };
+      if (body?.status !== undefined) {
+        const nextStatus = String(body.status || "").trim();
+        nextOv.status = nextStatus;
+        if (isAppliedStageClient(nextStatus)) {
+          if (!nextOv.appliedAt && !(job && job.appliedAt)) {
+            nextOv.appliedAt = new Date().toISOString();
+          } else if (job && job.appliedAt && !nextOv.appliedAt) {
+            nextOv.appliedAt = job.appliedAt;
+          }
+        } else if (nextStatus === "new" || nextStatus === "saved") {
+          nextOv.appliedAt = "";
+        }
       }
+      if (job) {
+        if (nextOv.status !== undefined) job.status = nextOv.status;
+        if (nextOv.notes !== undefined) job.notes = nextOv.notes;
+        if (nextOv.appliedAt !== undefined) job.appliedAt = nextOv.appliedAt;
+        if (isAppliedStageClient(job.status) || job.status === "saved") {
+          nextOv.snapshot = {
+            id: job.id,
+            platform: job.platform,
+            title: job.title,
+            company: job.company,
+            companyLogo: job.companyLogo || "",
+            location: job.location,
+            workMode: job.workMode,
+            salary: job.salary || "",
+            postedAt: job.postedAt || "",
+            expiresAt: job.expiresAt || "",
+            url: job.url || "",
+            skills: job.skills || [],
+            description: (job.description || "").slice(0, 1200),
+            fetchedAt: job.fetchedAt,
+          };
+        }
+      }
+      overrides[id] = nextOv;
+      localStorage.setItem(CLOUD_KEYS.overrides, JSON.stringify(overrides));
       return job || { id };
     }
     if (method === "DELETE") {
@@ -840,20 +985,46 @@ async function cloudApi(path, opts = {}) {
     const wFilter = (u.searchParams.get("workMode") || "").toLowerCase();
     const qFilter = (u.searchParams.get("q") || "").toLowerCase();
     const minScore = Number(u.searchParams.get("minScore") || 0);
+    const now = new Date();
 
     const platformCounts = { linkedin: 0, itviec: 0, topdev: 0, vieclam24h: 0, topcv: 0, threads: 0, facebook: 0, zalo: 0 };
     const statusCounts = {};
     let highMatchCount = 0;
+    let appliedCount = 0;
+    let unappliedCount = 0;
+    let activeCount = 0;
 
     for (const j of state.cloudJobs) {
-      platformCounts[j.platform] = (platformCounts[j.platform] || 0) + 1;
+      const expired = isExpiredJobClient(j, now);
+      const appliedStage = isAppliedStageClient(j.status);
+      if (expired && !appliedStage) continue;
       statusCounts[j.status] = (statusCounts[j.status] || 0) + 1;
-      if (j.matchScore >= 75 && j.status !== "ignored") highMatchCount++;
+      if (appliedStage) appliedCount++;
+      if (!expired) {
+        platformCounts[j.platform] = (platformCounts[j.platform] || 0) + 1;
+        if (j.status !== "ignored") {
+          activeCount++;
+          if (!appliedStage) unappliedCount++;
+          if (j.matchScore >= 75) highMatchCount++;
+        }
+      }
     }
 
     const filtered = state.cloudJobs.filter((j) => {
-      if (!sFilter) { if (j.status === "ignored") return false; }
-      else if (sFilter !== "all" && (j.status || "").toLowerCase() !== sFilter) return false;
+      const expired = isExpiredJobClient(j, now);
+      const appliedStage = isAppliedStageClient(j.status);
+      if (!sFilter) {
+        if (j.status === "ignored" || expired) return false;
+      } else if (sFilter === "unapplied") {
+        if (j.status === "ignored" || appliedStage || expired) return false;
+      } else if (sFilter === "applied_all") {
+        if (!appliedStage) return false;
+      } else if (sFilter === "all") {
+        if (expired && !appliedStage) return false;
+      } else {
+        if ((j.status || "").toLowerCase() !== sFilter) return false;
+        if (expired && !appliedStage) return false;
+      }
       if (pFilter && pFilter !== "all" && (j.platform || "").toLowerCase() !== pFilter) return false;
       if (tFilter && tFilter !== "all" && !(j.recommendedTrack || "").toLowerCase().includes(tFilter)) return false;
       if (wFilter && wFilter !== "all" && (j.workMode || "").toLowerCase() !== wFilter) return false;
@@ -867,8 +1038,11 @@ async function cloudApi(path, opts = {}) {
 
     return {
       jobs: filtered,
-      totalStored: state.cloudJobs.length,
+      totalStored: activeCount,
       highMatchCount,
+      appliedCount,
+      unappliedCount,
+      activeCount,
       platformCounts,
       statusCounts,
       scanning: false,
@@ -995,6 +1169,7 @@ async function loadJobs() {
     }
     renderKPIs(data);
     renderPlatformCounts();
+    renderApplyStatusCounts(data);
     renderJobsFeed();
     renderKanban(data);
 
@@ -1072,6 +1247,56 @@ async function updateAutoScanConfig(payload) {
   }
 }
 
+function formatShortDate(isoOrDate) {
+  if (!isoOrDate) return "";
+  const dt = parseFlexibleDateClient(isoOrDate) || new Date(isoOrDate);
+  if (!dt || Number.isNaN(dt.getTime())) return "";
+  return `${String(dt.getDate()).padStart(2, "0")}/${String(dt.getMonth() + 1).padStart(2, "0")}`;
+}
+
+function formatDeadlineBadgeHtml(job) {
+  if (!job.expiresAt) {
+    if (isExpiredJobClient(job)) {
+      return `<span class="deadline-badge deadline-expired">⏰ Tin đã quá hạn</span>`;
+    }
+    return "";
+  }
+  const expDate = parseFlexibleDateClient(job.expiresAt);
+  if (!expDate) return "";
+  const now = new Date();
+  const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const daysLeft = Math.round((expDate.getTime() - todayStart.getTime()) / (24 * 3600 * 1000));
+  const label = `${String(expDate.getDate()).padStart(2, "0")}/${String(expDate.getMonth() + 1).padStart(2, "0")}`;
+  if (daysLeft < 0) {
+    return `<span class="deadline-badge deadline-expired">⏰ Đã hết hạn (${label})</span>`;
+  }
+  if (daysLeft === 0) {
+    return `<span class="deadline-badge deadline-soon">⏳ Hạn chót hôm nay (${label})</span>`;
+  }
+  if (daysLeft <= 5) {
+    return `<span class="deadline-badge deadline-soon">⏳ Hạn nộp: ${label} (còn ${daysLeft} ngày)</span>`;
+  }
+  return `<span class="deadline-badge">⏳ Hạn nộp: ${label} (còn ${daysLeft} ngày)</span>`;
+}
+
+function renderStatusRibbonHtml(job) {
+  const st = (job.status || "new").toLowerCase();
+  const appliedDate = formatShortDate(job.appliedAt);
+  if (st === "applied") {
+    return `<span class="status-ribbon status-ribbon-applied">✅ ĐÃ APPLY${appliedDate ? " • " + appliedDate : ""}</span>`;
+  }
+  if (st === "interviewing") {
+    return `<span class="status-ribbon status-ribbon-interviewing">🎤 ĐANG PHỎNG VẤN${appliedDate ? " • Nộp " + appliedDate : ""}</span>`;
+  }
+  if (st === "offer") {
+    return `<span class="status-ribbon status-ribbon-offer">🎉 ĐÃ CÓ OFFER${appliedDate ? " • Nộp " + appliedDate : ""}</span>`;
+  }
+  if (st === "saved") {
+    return `<span class="status-ribbon status-ribbon-saved">⭐ ĐÃ LƯU</span>`;
+  }
+  return "";
+}
+
 function renderKPIs(data) {
   const pc = data.platformCounts || {};
   const sc = data.statusCounts || {};
@@ -1086,13 +1311,32 @@ function renderKPIs(data) {
   const applied = sc.applied || 0;
   const iv = sc.interviewing || 0;
   const offer = sc.offer || 0;
-  $("kpiPipeline").textContent = saved + applied + iv + offer;
-  $("kpiPipelineMeta").textContent = `Lưu: ${saved} • Đã nộp: ${applied} • PV: ${iv}`;
+  const appliedTotal = data.appliedCount !== undefined ? data.appliedCount : applied + iv + offer;
+  $("kpiPipeline").textContent = appliedTotal;
+  $("kpiPipelineMeta").textContent = `Đã apply: ${appliedTotal} • Lưu: ${saved} • PV: ${iv}`;
 
   if (data.lastScan && data.lastScan.scannedAt) {
     const dt = new Date(data.lastScan.scannedAt);
     $("kpiLastScan").textContent = `Quét gần nhất: ${dt.toLocaleTimeString("vi-VN")} (${data.lastScan.totalFound} job)`;
   }
+}
+
+function renderApplyStatusCounts(data) {
+  const sc = data.statusCounts || {};
+  const activeCount = data.activeCount !== undefined ? data.activeCount : (data.totalStored || 0);
+  const appliedCount = data.appliedCount !== undefined ? data.appliedCount : ((sc.applied || 0) + (sc.interviewing || 0) + (sc.offer || 0));
+  const unappliedCount = data.unappliedCount !== undefined ? data.unappliedCount : Math.max(0, activeCount - appliedCount);
+  const savedCount = sc.saved || 0;
+
+  if ($("cnt-app-active")) $("cnt-app-active").textContent = activeCount;
+  if ($("cnt-app-unapplied")) $("cnt-app-unapplied").textContent = unappliedCount;
+  if ($("cnt-app-applied")) $("cnt-app-applied").textContent = appliedCount;
+  if ($("cnt-app-saved")) $("cnt-app-saved").textContent = savedCount;
+
+  const currentStatus = $("filterStatus") ? $("filterStatus").value : "";
+  document.querySelectorAll("#applyStatusPills .pill-status").forEach((p) => {
+    p.classList.toggle("active", p.dataset.status === currentStatus);
+  });
 }
 
 function renderPlatformCounts() {
@@ -1111,10 +1355,11 @@ function renderPlatformCounts() {
 function renderJobsFeed() {
   const container = $("jobsList");
   if (!state.jobs.length) {
-    container.innerHTML = `
-      <div class="empty-state" style="grid-column: 1 / -1;">
-        Chưa có job nào khớp bộ lọc hiện tại. Hãy bấm <strong>"🔄 Quét Job Tự Động"</strong> ở góc trên hoặc nới lỏng bộ lọc!
-      </div>`;
+    const statusVal = $("filterStatus")?.value || "";
+    const emptyMsg = statusVal === "applied_all" || statusVal === "applied"
+      ? `Bạn chưa đánh dấu job nào là <strong>Đã apply</strong>. Bấm nút <strong>"📨 Đánh dấu đã apply"</strong> trên từng job để theo dõi!`
+      : `Chưa có job nào khớp bộ lọc hiện tại. Hãy bấm <strong>"🔄 Quét Job Tự Động"</strong> ở góc trên hoặc nới lỏng bộ lọc!`;
+    container.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">${emptyMsg}</div>`;
     return;
   }
 
@@ -1158,8 +1403,30 @@ function renderJobsFeed() {
         ? `<a href="${escapeHtml(job.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">Mở bài gốc ↗</a>`
         : "";
 
+      const st = (job.status || "new").toLowerCase();
+      const appliedStage = isAppliedStageClient(st);
+      const cardStatusClass =
+        st === "applied" ? "job-card-applied" :
+        st === "interviewing" ? "job-card-interviewing" :
+        st === "offer" ? "job-card-offer" :
+        st === "saved" ? "job-card-saved" : "";
+
+      const statusRibbon = renderStatusRibbonHtml(job);
+      const deadlineHtml = formatDeadlineBadgeHtml(job);
+      const appliedDate = formatShortDate(job.appliedAt);
+
+      const applyToggleLabel =
+        st === "interviewing" ? "🎤 Đang PV" :
+        st === "offer" ? "🎉 Có Offer" :
+        st === "applied" ? `✅ Đã apply${appliedDate ? " (" + appliedDate + ")" : ""}` :
+        "📨 Đánh dấu đã apply";
+      const applyToggleTitle = appliedStage
+        ? "Bấm để bỏ đánh dấu đã apply (chuyển về Mới)"
+        : "Đánh dấu bạn đã nộp CV vào job này";
+
       return `
-        <article class="job-card" data-id="${escapeHtml(job.id)}">
+        <article class="job-card ${cardStatusClass}" data-id="${escapeHtml(job.id)}">
+          ${statusRibbon ? `<div class="job-card-status-strip">${statusRibbon}${job.notes ? `<span class="muted">📝 ${escapeHtml(job.notes.slice(0, 48))}${job.notes.length > 48 ? "…" : ""}</span>` : ""}</div>` : ""}
           <div class="job-card-top">
             <div class="job-main-head">
               ${logoHtml}
@@ -1182,6 +1449,7 @@ function renderJobsFeed() {
             <span class="track-badge">${escapeHtml(job.recommendedTrack)}</span>
             ${job.salary ? `<span>💰 ${escapeHtml(job.salary)}</span>` : ""}
             ${job.postedAt ? `<span>🕒 ${escapeHtml(job.postedAt)}</span>` : ""}
+            ${deadlineHtml}
             ${job.contactInfo ? `<span>📞 ${escapeHtml(job.contactInfo)}</span>` : ""}
           </div>
 
@@ -1195,6 +1463,9 @@ function renderJobsFeed() {
 
           <div class="job-actions">
             <div class="job-actions-left">
+              <button type="button" class="btn btn-sm btn-apply ${appliedStage ? "is-applied" : ""}" data-id="${escapeHtml(job.id)}" data-applied="${appliedStage ? "1" : "0"}" title="${escapeHtml(applyToggleTitle)}">
+                ${applyToggleLabel}
+              </button>
               <button type="button" class="btn btn-sm btn-primary btn-inspect" data-id="${escapeHtml(job.id)}">
                 🔍 Phân tích sâu &amp; Tin nhắn HR
               </button>
@@ -1258,12 +1529,19 @@ async function openJobModal(jobId) {
     const job = data.job;
     const pitch = data.pitch;
 
+    const modalStatusRibbon = renderStatusRibbonHtml(job);
+    const modalDeadlineHtml = formatDeadlineBadgeHtml(job);
+    const modalAppliedStage = isAppliedStageClient(job.status);
+    const modalAppliedDate = formatShortDate(job.appliedAt);
+
     $("modalTitle").textContent = job.title;
     $("modalSub").textContent = `${job.company} • ${job.location} ${job.salary ? "• " + job.salary : ""} ${job.postedAt ? "• " + job.postedAt : ""}`;
     $("modalBadges").innerHTML = `
       <span class="plat-badge plat-${escapeHtml(job.platform)}">${escapeHtml(PLATFORM_LABELS[job.platform] || job.platform)}</span>
       <span class="track-badge">${escapeHtml(job.recommendedTrack)}</span>
       <span class="score-pill ${job.matchLevel === "high" ? "score-high" : job.matchLevel === "medium" ? "score-medium" : "score-low"}">${job.matchScore}% Khớp CV</span>
+      ${modalStatusRibbon}
+      ${modalDeadlineHtml}
     `;
 
     const reasonsHtml = (job.matchReasons || []).map((r) => `<li>${escapeHtml(r)}</li>`).join("");
@@ -1296,7 +1574,9 @@ async function openJobModal(jobId) {
 
       <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap;">
         ${job.url ? `<a href="${escapeHtml(job.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Mở trang ứng tuyển gốc ↗</a>` : ""}
-        <button type="button" class="btn btn-secondary" onclick="updateJobStatus('${escapeHtml(job.id)}', 'applied')">Đánh dấu 📨 Đã ứng tuyển</button>
+        <button type="button" class="btn btn-apply ${modalAppliedStage ? "is-applied" : ""}" onclick="toggleAppliedStatus('${escapeHtml(job.id)}', ${modalAppliedStage ? "false" : "true"}, true)">
+          ${modalAppliedStage ? `✅ Đã apply${modalAppliedDate ? " (" + modalAppliedDate + ")" : ""} • Bỏ đánh dấu` : "📨 Đánh dấu đã apply"}
+        </button>
       </div>
     `;
 
@@ -1313,10 +1593,25 @@ async function updateJobStatus(id, status) {
       method: "PATCH",
       body: JSON.stringify({ status }),
     });
-    showToast("Đã cập nhật trạng thái job");
+    const labels = {
+      new: "↩️ Đã chuyển về Mới (chưa apply)",
+      saved: "⭐ Đã lưu job",
+      applied: "✅ Đã đánh dấu ĐÃ APPLY!",
+      interviewing: "🎤 Đã chuyển sang Đang phỏng vấn!",
+      offer: "🎉 Chúc mừng — Đã đánh dấu Offer!",
+      ignored: "🚫 Đã ẩn job này",
+    };
+    showToast(labels[status] || "Đã cập nhật trạng thái job");
     await loadJobs();
   } catch (e) {
     showToast("Lỗi cập nhật trạng thái: " + e.message);
+  }
+}
+
+async function toggleAppliedStatus(id, markApplied, reopenModal = false) {
+  await updateJobStatus(id, markApplied ? "applied" : "new");
+  if (reopenModal) {
+    await openJobModal(id);
   }
 }
 
@@ -1559,7 +1854,8 @@ async function renderKanban(currentData) {
           <span class="score-pill ${j.matchLevel === "high" ? "score-high" : "score-medium"}" style="padding:2px 6px;font-size:11px;">${j.matchScore}%</span>
         </div>
         <a href="${escapeHtml(j.url || "#")}" target="_blank" rel="noopener noreferrer" style="font-weight:700;font-size:13px;">${escapeHtml(j.title)}</a>
-        <div class="muted" style="font-size:12px;">${escapeHtml(j.company)}</div>
+        <div class="muted" style="font-size:12px;">${escapeHtml(j.company)}${j.appliedAt ? ` • Nộp ${escapeHtml(formatShortDate(j.appliedAt))}` : ""}</div>
+        ${isExpiredJobClient(j) ? `<div><span class="deadline-badge deadline-expired">⏰ Tin đã đóng tuyển</span></div>` : ""}
         <textarea class="textarea-ctrl kanban-note" rows="2" placeholder="Ghi chú (ngày PV, tên HR, deal lương)..." data-id="${escapeHtml(j.id)}">${escapeHtml(j.notes || "")}</textarea>
         <div style="display:flex;justify-content:space-between;gap:6px;">
           <button type="button" class="btn btn-sm btn-secondary btn-inspect" data-id="${escapeHtml(j.id)}">Chi tiết</button>
@@ -1570,6 +1866,90 @@ async function renderKanban(currentData) {
       </div>`
       )
       .join("");
+  }
+}
+
+async function exportTrackingData() {
+  try {
+    const full = await api("/api/jobs?status=all");
+    const tracked = (full.jobs || []).filter((j) => (j.status && j.status !== "new") || Boolean(j.notes));
+    const payload = {
+      exportedAt: new Date().toISOString(),
+      version: 1,
+      overrides: JSON.parse(localStorage.getItem(CLOUD_KEYS.overrides) || "{}"),
+      trackedJobs: tracked.map((j) => ({
+        id: j.id,
+        status: j.status,
+        appliedAt: j.appliedAt || "",
+        notes: j.notes || "",
+        snapshot: {
+          id: j.id,
+          platform: j.platform,
+          title: j.title,
+          company: j.company,
+          location: j.location,
+          workMode: j.workMode,
+          salary: j.salary || "",
+          postedAt: j.postedAt || "",
+          expiresAt: j.expiresAt || "",
+          url: j.url || "",
+          skills: j.skills || [],
+          fetchedAt: j.fetchedAt,
+        },
+      })),
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `leo-job-radar-applied-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+    showToast(`Đã xuất ${tracked.length} job đã theo dõi/apply!`);
+  } catch (e) {
+    showToast("Lỗi xuất file sao lưu: " + e.message);
+  }
+}
+
+async function importTrackingData(file) {
+  if (!file) return;
+  try {
+    const text = await file.text();
+    const parsed = JSON.parse(text);
+    const items = Array.isArray(parsed.trackedJobs) ? parsed.trackedJobs : [];
+    if (state.cloudMode) {
+      const overrides = JSON.parse(localStorage.getItem(CLOUD_KEYS.overrides) || "{}");
+      if (parsed.overrides && typeof parsed.overrides === "object") {
+        Object.assign(overrides, parsed.overrides);
+      }
+      for (const item of items) {
+        if (!item.id) continue;
+        overrides[item.id] = {
+          ...(overrides[item.id] || {}),
+          status: item.status,
+          appliedAt: item.appliedAt || "",
+          notes: item.notes || "",
+          snapshot: item.snapshot || overrides[item.id]?.snapshot,
+        };
+      }
+      localStorage.setItem(CLOUD_KEYS.overrides, JSON.stringify(overrides));
+      await ensureCloudData(true);
+    } else {
+      for (const item of items) {
+        if (!item.id) continue;
+        await api(`/api/jobs/${encodeURIComponent(item.id)}`, {
+          method: "PATCH",
+          body: JSON.stringify({
+            status: item.status,
+            appliedAt: item.appliedAt || "",
+            notes: item.notes || "",
+          }),
+        }).catch(() => {});
+      }
+    }
+    showToast(`Đã khôi phục ${items.length} trạng thái job!`);
+    await loadJobs();
+  } catch (e) {
+    showToast("Lỗi nhập file sao lưu: " + e.message);
   }
 }
 
@@ -1627,10 +2007,35 @@ function wireEvents() {
     loadJobs();
   });
 
+  // Quick Application Status pills (Tất cả / Chưa apply / Đã apply / Đã lưu)
+  if ($("applyStatusPills")) {
+    $("applyStatusPills").addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill-status");
+      if (!pill) return;
+      const nextStatus = pill.dataset.status ?? "";
+      $("filterStatus").value = nextStatus;
+      document.querySelectorAll("#applyStatusPills .pill-status").forEach((p) => p.classList.toggle("active", p === pill));
+      loadJobs();
+    });
+  }
+
   // Dropdown filters + search
   ["filterTrack", "filterWorkMode", "filterMinScore", "filterStatus"].forEach((id) => {
     $(id).addEventListener("change", loadJobs);
   });
+
+  // Tracking export / import backup
+  if ($("btnExportTracking")) {
+    $("btnExportTracking").addEventListener("click", exportTrackingData);
+  }
+  if ($("btnImportTracking") && $("inputImportTracking")) {
+    $("btnImportTracking").addEventListener("click", () => $("inputImportTracking").click());
+    $("inputImportTracking").addEventListener("change", (e) => {
+      const f = e.target.files && e.target.files[0];
+      if (f) importTrackingData(f);
+      e.target.value = "";
+    });
+  }
 
   $("globalSearch").addEventListener("input", () => {
     clearTimeout(state.searchDebounce);
@@ -1648,8 +2053,14 @@ function wireEvents() {
     }
   });
 
-  // Delegate clicks inside main (Inspect / Copy / Status / Notes)
+  // Delegate clicks inside main (Apply Toggle / Inspect / Copy / Status / Notes)
   document.addEventListener("click", async (e) => {
+    const applyBtn = e.target.closest(".btn-apply[data-id]");
+    if (applyBtn) {
+      const isCurrentlyApplied = applyBtn.dataset.applied === "1";
+      toggleAppliedStatus(applyBtn.dataset.id, !isCurrentlyApplied, false);
+      return;
+    }
     const inspectBtn = e.target.closest(".btn-inspect");
     if (inspectBtn) {
       openJobModal(inspectBtn.dataset.id);
@@ -1736,6 +2147,7 @@ Liên hệ gửi CV trực tiếp qua Zalo: 0901234567 hoặc email hr@fintech-a
 }
 
 window.updateJobStatus = updateJobStatus;
+window.toggleAppliedStatus = toggleAppliedStatus;
 
 async function boot() {
   await resolveBackendBase();

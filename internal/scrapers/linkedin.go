@@ -64,7 +64,7 @@ func ScrapeLinkedIn(client *http.Client, query, location string) ([]models.Job, 
 		effectiveQuery = "NestJS Developer"
 	}
 	u := fmt.Sprintf(
-		"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%s&location=%s&start=0",
+		"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%s&location=%s&f_TPR=r2592000&start=0",
 		url.QueryEscape(effectiveQuery),
 		url.QueryEscape(location),
 	)

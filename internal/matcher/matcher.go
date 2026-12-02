@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"regexp"
 	"sort"
+	"strconv"
 	"strings"
 	"time"
 	"unicode"
@@ -13,6 +14,8 @@ import (
 
 	"job-radar-leo/internal/models"
 )
+
+const MaxJobAgeDays = 30
 
 var (
 	reEmail       = regexp.MustCompile(`(?i)[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}`)
@@ -22,6 +25,11 @@ var (
 	reGoWord      = regexp.MustCompile(`(?i)(?:^|[^\p{L}\p{N}_])(golang|go)(?:$|[^\p{L}\p{N}_])`)
 	reSpacedDash  = regexp.MustCompile(`\s*[-–—]\s*`)
 	reSpacedSlash = regexp.MustCompile(`\s*/\s*`)
+	reRelAge      = regexp.MustCompile(`(\d+)\+?\s*(years?|nam|months?|thang|weeks?|tuan|days?|ngay)\s*(?:ago|truoc)`)
+	reDateDMY     = regexp.MustCompile(`\b(\d{1,2})[/-](\d{1,2})[/-](20\d{2})\b`)
+	reDateYMD     = regexp.MustCompile(`\b(20\d{2})-(\d{1,2})-(\d{1,2})\b`)
+	reDeadlineDay = regexp.MustCompile(`(?:han nop|deadline|het han)[^\n\d]{0,24}(\d{1,2}[/-]\d{1,2}[/-]20\d{2}|20\d{2}-\d{1,2}-\d{1,2})`)
+	reRemainDays  = regexp.MustCompile(`con\s+(\d{1,3})\s+ngay`)
 )
 
 // foldVietnamese lowercases text and removes Vietnamese/Unicode diacritics (handles both NFC and NFD).
@@ -558,6 +566,9 @@ func ParseRawJobPost(req models.ImportJobRequest, profile models.CVProfile) mode
 	sum := sha1.Sum([]byte(idSeed))
 	id := platform + "-" + hex.EncodeToString(sum[:6])
 
+	now := time.Now()
+	expiresAt := extractDeadlineHint(raw, now)
+
 	job := models.Job{
 		ID:          id,
 		Platform:    platform,
@@ -566,12 +577,13 @@ func ParseRawJobPost(req models.ImportJobRequest, profile models.CVProfile) mode
 		Location:    location,
 		WorkMode:    req.WorkMode,
 		Salary:      salary,
-		PostedAt:    "Vừa nhập (" + time.Now().Format("02/01 15:04") + ")",
+		PostedAt:    "Vừa nhập (" + now.Format("02/01 15:04") + ")",
+		ExpiresAt:   expiresAt,
 		URL:         strings.TrimSpace(req.URL),
 		Description: raw,
 		ContactInfo: contact,
 		Status:      status,
-		FetchedAt:   time.Now(),
+		FetchedAt:   now,
 	}
 
 	EvaluateJob(&job, profile)
@@ -973,5 +985,112 @@ func IsHCMOrRemote(job models.Job) bool {
 			return true
 		}
 	}
+	return false
+}
+
+// ParseFlexibleDate parses YYYY-MM-DD, DD/MM/YYYY, DD-MM-YYYY, or RFC3339 into a calendar date.
+func ParseFlexibleDate(raw string, loc *time.Location) (time.Time, bool) {
+	s := strings.TrimSpace(raw)
+	if s == "" {
+		return time.Time{}, false
+	}
+	if loc == nil {
+		loc = time.Local
+	}
+	if t, err := time.Parse(time.RFC3339, s); err == nil {
+		t = t.In(loc)
+		return time.Date(t.Year(), t.Month(), t.Day(), 0, 0, 0, 0, loc), true
+	}
+	if m := reDateYMD.FindStringSubmatch(s); len(m) == 4 {
+		y, _ := strconv.Atoi(m[1])
+		mo, _ := strconv.Atoi(m[2])
+		d, _ := strconv.Atoi(m[3])
+		if mo >= 1 && mo <= 12 && d >= 1 && d <= 31 {
+			return time.Date(y, time.Month(mo), d, 0, 0, 0, 0, loc), true
+		}
+	}
+	if m := reDateDMY.FindStringSubmatch(s); len(m) == 4 {
+		d, _ := strconv.Atoi(m[1])
+		mo, _ := strconv.Atoi(m[2])
+		y, _ := strconv.Atoi(m[3])
+		if mo >= 1 && mo <= 12 && d >= 1 && d <= 31 {
+			return time.Date(y, time.Month(mo), d, 0, 0, 0, 0, loc), true
+		}
+	}
+	return time.Time{}, false
+}
+
+func extractDeadlineHint(raw string, now time.Time) string {
+	folded := foldVietnamese(raw)
+	if m := reDeadlineDay.FindStringSubmatch(folded); len(m) >= 2 {
+		if dt, ok := ParseFlexibleDate(m[1], now.Location()); ok {
+			return dt.Format("2006-01-02")
+		}
+	}
+	if m := reRemainDays.FindStringSubmatch(folded); len(m) >= 2 {
+		if days, err := strconv.Atoi(m[1]); err == nil && days >= 0 && days <= 180 {
+			return now.AddDate(0, 0, days).Format("2006-01-02")
+		}
+	}
+	return ""
+}
+
+// IsExpiredJob returns true if a job has passed its explicit deadline, is explicitly marked closed/expired,
+// or was posted/fetched more than MaxJobAgeDays (30 days) ago.
+func IsExpiredJob(job models.Job, now time.Time) bool {
+	loc := now.Location()
+	todayStart := time.Date(now.Year(), now.Month(), now.Day(), 0, 0, 0, 0, loc)
+
+	// 1. Explicit deadline (authoritative when present: Saramin expires.date, ViecLam24h resume_apply_expired, or parsed JD deadline)
+	if strings.TrimSpace(job.ExpiresAt) != "" {
+		if expDate, ok := ParseFlexibleDate(job.ExpiresAt, loc); ok {
+			return expDate.Before(todayStart)
+		}
+	}
+
+	// 2. Explicit closed/expired markers in PostedAt
+	postedFolded := foldVietnamese(strings.TrimSpace(job.PostedAt))
+	for _, marker := range []string{"het han", "expired", "closed", "da dong", "ngung tuyen"} {
+		if strings.Contains(postedFolded, marker) {
+			return true
+		}
+	}
+
+	// 3. Relative age in PostedAt (e.g. LinkedIn "2 years ago", "1 month ago"; ITviec "Posted 34 days ago")
+	if m := reRelAge.FindStringSubmatch(postedFolded); len(m) == 3 {
+		n, _ := strconv.Atoi(m[1])
+		unit := m[2]
+		ageDays := 0
+		switch {
+		case strings.HasPrefix(unit, "year") || unit == "nam":
+			ageDays = n * 365
+		case strings.HasPrefix(unit, "month") || unit == "thang":
+			ageDays = n * 31
+		case strings.HasPrefix(unit, "week") || unit == "tuan":
+			ageDays = n * 7
+		case strings.HasPrefix(unit, "day") || unit == "ngay":
+			ageDays = n
+		}
+		elapsed := 0
+		if !job.FetchedAt.IsZero() && now.After(job.FetchedAt) {
+			elapsed = int(now.Sub(job.FetchedAt).Hours() / 24)
+		}
+		if ageDays+elapsed > MaxJobAgeDays {
+			return true
+		}
+	}
+
+	// 4. Absolute date in PostedAt (e.g. ViecLam24h "05/11/2026" when ExpiresAt is absent)
+	if postedDate, ok := ParseFlexibleDate(job.PostedAt, loc); ok {
+		if int(todayStart.Sub(postedDate).Hours()/24) > MaxJobAgeDays {
+			return true
+		}
+	}
+
+	// 5. Fallback staleness check on FetchedAt when no explicit ExpiresAt exists
+	if !job.FetchedAt.IsZero() && now.Sub(job.FetchedAt) > time.Duration(MaxJobAgeDays)*24*time.Hour {
+		return true
+	}
+
 	return false
 }

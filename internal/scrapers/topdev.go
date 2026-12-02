@@ -11,6 +11,7 @@ import (
 	"strings"
 	"time"
 
+	"job-radar-leo/internal/matcher"
 	"job-radar-leo/internal/models"
 )
 
@@ -60,6 +61,9 @@ type topDevRawJob struct {
 	Addresses                *topDevAddresses `json:"addresses"`
 	Published                *topDevDate      `json:"published"`
 	Refreshed                *topDevDate      `json:"refreshed"`
+	Expires                  *topDevDate      `json:"expires"`
+	RecalledAt               *string          `json:"recalled_at"`
+	StatusDisplay            string           `json:"status_display"`
 	ResponsibilitiesOriginal string           `json:"responsibilities_original"`
 	RequirementsOriginal     string           `json:"requirements_original"`
 }
@@ -290,11 +294,29 @@ func scrapeSaraminPage(client *http.Client, query string, page int) ([]models.Jo
 			}
 		}
 
+		if rj.RecalledAt != nil && strings.TrimSpace(*rj.RecalledAt) != "" {
+			continue
+		}
+		if stLow := strings.ToLower(strings.TrimSpace(rj.StatusDisplay)); strings.Contains(stLow, "close") || strings.Contains(stLow, "expired") || strings.Contains(stLow, "hết hạn") {
+			continue
+		}
+
 		posted := ""
 		if rj.Refreshed != nil && rj.Refreshed.Since != "" {
 			posted = rj.Refreshed.Since
 		} else if rj.Published != nil && rj.Published.Since != "" {
 			posted = rj.Published.Since
+		}
+
+		expiresAt := ""
+		if rj.Expires != nil && strings.TrimSpace(rj.Expires.Date) != "" {
+			if expDate, ok := matcher.ParseFlexibleDate(rj.Expires.Date, now.Location()); ok {
+				todayStart := time.Date(now.Year(), now.Month(), now.Day(), 0, 0, 0, 0, now.Location())
+				if expDate.Before(todayStart) {
+					continue
+				}
+				expiresAt = expDate.Format("2006-01-02")
+			}
 		}
 
 		workMode := "Unknown"
@@ -340,6 +362,7 @@ func scrapeSaraminPage(client *http.Client, query string, page int) ([]models.Jo
 			WorkMode:    workMode,
 			Salary:      salary,
 			PostedAt:    posted,
+			ExpiresAt:   expiresAt,
 			URL:         normalizeSaraminURL(rj.DetailURL),
 			Description: strings.Join(descParts, "\n\n"),
 			Skills:      skills,
