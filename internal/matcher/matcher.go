@@ -753,7 +753,110 @@ var (
 		"react", "kubernetes", "docker", "microservices", "machine learning", "llm",
 		"restful", "graphql", "postgresql", "mongodb", "redis", "kafka",
 	}
+
+	internFresherTitlePhrases = []string{
+		"thuc tap", "sinh vien", "moi ra truong", "moi tot nghiep",
+		"fresh grad", "fresh graduate", "new grad", "new graduate",
+		"recent graduate", "graduate program", "entry-level", "entry level",
+		"early career", "campus hire", "co-op",
+	}
+
+	internFresherTitleWords = []string{
+		"intern", "internship", "fresher", "fresh", "trainee", "tts",
+	}
+
+	internFresherTagSet = map[string]bool{
+		"thuc tap":       true,
+		"thuc tap sinh":  true,
+		"intern":         true,
+		"internship":     true,
+		"fresher":        true,
+		"sinh vien":      true,
+		"moi tot nghiep": true,
+		"moi ra truong":  true,
+		"trainee":        true,
+	}
+
+	midSeniorOverrideWords = []string{
+		"middle", "senior", "lead", "staff", "principal", "architect", "manager",
+	}
 )
+
+// IsInternOrFresher returns true when a job targets Intern, Fresher, Student, or Fresh Graduate roles
+// (we only keep Junior level and above).
+func IsInternOrFresher(job models.Job) bool {
+	titleFolded := foldVietnamese(strings.TrimSpace(job.Title))
+	if titleFolded != "" {
+		titleNorm := reSpacedDash.ReplaceAllString(titleFolded, "-")
+		titleNorm = reSpacedSlash.ReplaceAllString(titleNorm, "/")
+		titleNorm = strings.Join(strings.Fields(titleNorm), " ")
+
+		hasInternOrFresherTitle := false
+		for _, p := range internFresherTitlePhrases {
+			if strings.Contains(titleNorm, p) || strings.Contains(titleFolded, p) {
+				hasInternOrFresherTitle = true
+				break
+			}
+		}
+		if !hasInternOrFresherTitle {
+			for _, w := range internFresherTitleWords {
+				if containsUnicodeWord(titleNorm, w) {
+					hasInternOrFresherTitle = true
+					break
+				}
+			}
+		}
+		if hasInternOrFresherTitle {
+			// Only keep if title explicitly spans into Middle/Senior+ (e.g. "Fresher/Middle/Senior"),
+			// NOT "Fresher/Junior" or pure Intern/Fresher postings.
+			for _, up := range midSeniorOverrideWords {
+				if containsUnicodeWord(titleNorm, up) {
+					return false
+				}
+			}
+			return true
+		}
+	}
+
+	// Check explicit platform skill/level tags (e.g. ViecLam24h smart_tags "Thực tập")
+	for _, sk := range job.Skills {
+		tag := strings.Join(strings.Fields(foldVietnamese(sk)), " ")
+		if internFresherTagSet[tag] {
+			return true
+		}
+	}
+
+	// Check Saramin structured "Level: ..." header line (first line of Description)
+	descTrim := strings.TrimSpace(job.Description)
+	if strings.HasPrefix(strings.ToLower(descTrim), "level:") {
+		firstLine := descTrim
+		if idx := strings.IndexByte(firstLine, '\n'); idx != -1 {
+			firstLine = firstLine[:idx]
+		}
+		levelPart := firstLine
+		if pipeIdx := strings.IndexByte(levelPart, '|'); pipeIdx != -1 {
+			levelPart = levelPart[:pipeIdx]
+		}
+		levelFolded := foldVietnamese(levelPart)
+		hasEntryLevel := strings.Contains(levelFolded, "moi tot nghiep") ||
+			strings.Contains(levelFolded, "thuc tap") ||
+			containsUnicodeWord(levelFolded, "intern") ||
+			containsUnicodeWord(levelFolded, "fresher") ||
+			strings.Contains(levelFolded, "sinh vien")
+		hasExperiencedLevel := strings.Contains(levelFolded, "nhan vien") ||
+			strings.Contains(levelFolded, "chuyen vien") ||
+			strings.Contains(levelFolded, "truong nhom") ||
+			strings.Contains(levelFolded, "quan ly") ||
+			containsUnicodeWord(levelFolded, "junior") ||
+			containsUnicodeWord(levelFolded, "middle") ||
+			containsUnicodeWord(levelFolded, "senior")
+		if hasEntryLevel && !hasExperiencedLevel {
+			return true
+		}
+	}
+
+	return false
+}
 
 // IsITSoftwareJob returns true only when a job is a genuine IT Software Engineering role
 // (excluding Sales, Marketing, HR, Admin, Finance, CSKH, Mechanical/CNC/PLC, IT Helpdesk/Hardware, PM/BA/Design).

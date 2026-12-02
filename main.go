@@ -96,7 +96,7 @@ func isAllowedStoredJob(j models.Job) bool {
 	if (j.Platform == "zalo" || j.Platform == "facebook" || j.Platform == "threads") && j.Status != "" && j.Status != "new" {
 		return true
 	}
-	return matcher.IsHCMOrRemote(j) && matcher.IsITSoftwareJob(j)
+	return matcher.IsHCMOrRemote(j) && matcher.IsITSoftwareJob(j) && !matcher.IsInternOrFresher(j)
 }
 
 func isUserTracked(j models.Job) bool {
@@ -240,7 +240,7 @@ func (s *Store) RunAndMergeScan(req models.ScanRequest) models.ScanResult {
 	updatedByPlat := make(map[string]int)
 
 	for _, incoming := range scannedJobs {
-		if !matcher.IsHCMOrRemote(incoming) || !matcher.IsITSoftwareJob(incoming) {
+		if !matcher.IsHCMOrRemote(incoming) || !matcher.IsITSoftwareJob(incoming) || matcher.IsInternOrFresher(incoming) {
 			continue
 		}
 		key := matcher.JobDedupKey(incoming)
@@ -652,7 +652,7 @@ func main() {
 				skippedNonHCM++
 				continue
 			}
-			if !matcher.IsITSoftwareJob(job) {
+			if !matcher.IsITSoftwareJob(job) || matcher.IsInternOrFresher(job) {
 				skippedNonIT++
 				continue
 			}

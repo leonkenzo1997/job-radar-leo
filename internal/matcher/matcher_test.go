@@ -153,3 +153,42 @@ func TestIsHCMOrRemote(t *testing.T) {
 		t.Error("expected Fully Remote job to pass IsHCMOrRemote")
 	}
 }
+
+func TestIsInternOrFresher(t *testing.T) {
+	mustReject := []models.Job{
+		{Platform: "itviec", Title: "Software Engineer Intern (Infrastructure & Platform)"},
+		{Platform: "itviec", Title: "AI Engineer Intern"},
+		{Platform: "itviec", Title: "Fresher Software Developer (Japanese N3+)"},
+		{Platform: "topdev", Title: "Fresher/Junior PHP Developer", Description: "Level: Nhân viên, Mới tốt nghiệp | Kinh nghiệm: 2 years"},
+		{Platform: "topdev", Title: "Android Developer (Kotlin / Jetpack Compose)", Description: "Level: Mới tốt nghiệp | Kinh nghiệm: Not required\n\nMô tả công việc:"},
+		{Platform: "vieclam24h", Title: "Thực Tập Sinh Lập Trình Nhúng - Ai", Skills: []string{"Lập trình & phát triển phần mềm", "Thực tập"}},
+		{Platform: "vieclam24h", Title: "Thực Tập Sinh Kỹ Sư Phần Mềm PHP Laravel - Nhận Việc Ngay"},
+		{Platform: "vieclam24h", Title: "Intern Ai - Erp - Software Developer"},
+		{Platform: "topcv", Title: "Thực Tập Sinh .Net Developer ( ASP.NET , C#)"},
+		{Platform: "vieclam24h", Title: "Thực Tập Sinh Backend Golang"}, // NFD Vietnamese
+		{Platform: "linkedin", Title: "Backend Software Engineer Trainee"},
+		{Platform: "linkedin", Title: "Software Developer (Fresh Graduate)"},
+		{Platform: "vieclam24h", Title: "TTS Backend NodeJS"},
+	}
+	for _, j := range mustReject {
+		if !IsInternOrFresher(j) {
+			t.Errorf("expected IsInternOrFresher=true for %q (%s), got false", j.Title, j.Platform)
+		}
+	}
+
+	mustKeep := []models.Job{
+		{Platform: "itviec", Title: "Junior Web Developer (Ruby on Rails, ReactJS, VueJS)"},
+		{Platform: "topdev", Title: "Junior/Senior Software Backend (.NET, dotnet, netcore)", Description: "Level: Nhân viên, Chuyên viên | Kinh nghiệm: 1 year, 2 years"},
+		{Platform: "vieclam24h", Title: "Junior Fullstack Developer"},
+		{Platform: "linkedin", Title: "Senior Golang Developer (Backend, AWS, MySQL)"},
+		{Platform: "itviec", Title: "Fullstack Software Engineer–All Levels (Cloud & CI/CD)"},
+		{Platform: "linkedin", Title: "Internal Tools Software Engineer"},
+		{Platform: "linkedin", Title: "International Backend Software Engineer"},
+		{Platform: "vieclam24h", Title: "Chuyên Viên Kỹ Thuật Trí Tuệ Nhân Tạo (Ai Engineer)", Description: "Yêu cầu ứng viên:\n- Có ít nhất 1 năm kinh nghiệm làm việc với AI/ML (có thể qua công việc chính thức, dự án cá nhân, hoặc thực tập dài hạn)."},
+	}
+	for _, j := range mustKeep {
+		if IsInternOrFresher(j) {
+			t.Errorf("expected IsInternOrFresher=false for %q (%s), got true", j.Title, j.Platform)
+		}
+	}
+}

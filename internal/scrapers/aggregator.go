@@ -161,7 +161,7 @@ func RunScan(req models.ScanRequest, profile models.CVProfile) ([]models.Job, mo
 			continue
 		}
 		for _, j := range res.jobs {
-			if !matcher.IsHCMOrRemote(j) || !matcher.IsITSoftwareJob(j) {
+			if !matcher.IsHCMOrRemote(j) || !matcher.IsITSoftwareJob(j) || matcher.IsInternOrFresher(j) {
 				continue
 			}
 			st.Fetched++

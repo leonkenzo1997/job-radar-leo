@@ -338,6 +338,73 @@ const SOFTWARE_STACK_EVIDENCE = [
   "restful", "graphql", "postgresql", "mongodb", "redis", "kafka",
 ];
 
+const INTERN_FRESHER_TITLE_PHRASES = [
+  "thuc tap", "sinh vien", "moi ra truong", "moi tot nghiep",
+  "fresh grad", "fresh graduate", "new grad", "new graduate",
+  "recent graduate", "graduate program", "entry-level", "entry level",
+  "early career", "campus hire", "co-op",
+];
+
+const INTERN_FRESHER_TITLE_WORDS = ["intern", "internship", "fresher", "fresh", "trainee", "tts"];
+
+const INTERN_FRESHER_TAG_SET = new Set([
+  "thuc tap", "thuc tap sinh", "intern", "internship", "fresher",
+  "sinh vien", "moi tot nghiep", "moi ra truong", "trainee",
+]);
+
+const MID_SENIOR_OVERRIDE_WORDS = ["middle", "senior", "lead", "staff", "principal", "architect", "manager"];
+
+function isInternOrFresherClient(job) {
+  const titleFolded = foldVietnameseClient((job.title || "").trim());
+  if (titleFolded) {
+    const titleNorm = titleFolded
+      .replace(/\s*[-–—]\s*/g, "-")
+      .replace(/\s*\/\s*/g, "/")
+      .replace(/\s+/g, " ")
+      .trim();
+
+    const hasTitleMatch =
+      INTERN_FRESHER_TITLE_PHRASES.some((p) => titleNorm.includes(p) || titleFolded.includes(p)) ||
+      INTERN_FRESHER_TITLE_WORDS.some((w) => containsWordBoundary(titleNorm, w));
+
+    if (hasTitleMatch) {
+      if (MID_SENIOR_OVERRIDE_WORDS.some((up) => containsWordBoundary(titleNorm, up))) {
+        return false;
+      }
+      return true;
+    }
+  }
+
+  for (const sk of job.skills || []) {
+    const tag = foldVietnameseClient(sk).replace(/\s+/g, " ").trim();
+    if (INTERN_FRESHER_TAG_SET.has(tag)) return true;
+  }
+
+  const descTrim = String(job.description || "").trim();
+  if (descTrim.toLowerCase().startsWith("level:")) {
+    const firstLine = descTrim.split("\n")[0];
+    const levelPart = firstLine.split("|")[0];
+    const levelFolded = foldVietnameseClient(levelPart);
+    const hasEntry =
+      levelFolded.includes("moi tot nghiep") ||
+      levelFolded.includes("thuc tap") ||
+      containsWordBoundary(levelFolded, "intern") ||
+      containsWordBoundary(levelFolded, "fresher") ||
+      levelFolded.includes("sinh vien");
+    const hasExp =
+      levelFolded.includes("nhan vien") ||
+      levelFolded.includes("chuyen vien") ||
+      levelFolded.includes("truong nhom") ||
+      levelFolded.includes("quan ly") ||
+      containsWordBoundary(levelFolded, "junior") ||
+      containsWordBoundary(levelFolded, "middle") ||
+      containsWordBoundary(levelFolded, "senior");
+    if (hasEntry && !hasExp) return true;
+  }
+
+  return false;
+}
+
 function isITSoftwareJobClient(job) {
   const titleFolded = foldVietnameseClient((job.title || "").trim());
   if (!titleFolded) return false;
@@ -656,7 +723,7 @@ async function ensureCloudData(forceReload = false) {
     const dedupByKey = new Map();
     for (const rawJob of map.values()) {
       const evaluated = evaluateJobClient({ ...rawJob }, state.cloudProfile);
-      if (!isManualTracked(evaluated) && (!isHCMOrRemoteClient(evaluated) || !isITSoftwareJobClient(evaluated))) {
+      if (!isManualTracked(evaluated) && (!isHCMOrRemoteClient(evaluated) || !isITSoftwareJobClient(evaluated) || isInternOrFresherClient(evaluated))) {
         continue;
       }
       const key = jobDedupKeyClient(evaluated);
@@ -729,7 +796,7 @@ async function cloudApi(path, opts = {}) {
     for (const item of (body?.jobs || [])) {
       const parsed = parseRawJobPostClient({ ...item, platform: item.platform || body.platform || "auto", status: item.status || "new" }, state.cloudProfile);
       if (!isHCMOrRemoteClient(parsed)) { skippedNonHCM++; continue; }
-      if (!isITSoftwareJobClient(parsed)) { skippedNonIT++; continue; }
+      if (!isITSoftwareJobClient(parsed) || isInternOrFresherClient(parsed)) { skippedNonIT++; continue; }
       customMap.set(parsed.id, parsed);
       state.cloudJobs = [parsed, ...state.cloudJobs.filter((x) => x.id !== parsed.id)];
       imported++;
