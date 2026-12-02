@@ -1,5 +1,55 @@
 [
   {
+    "id": "topdev-2149151",
+    "externalId": "2149151",
+    "platform": "topdev",
+    "title": "Senior Software Engineer",
+    "company": "CLOUD TECHNOLOGY VN",
+    "companyLogo": "https://assets.saramin.vn/images/2023/05/31/TopDev-Logo-Cloud-Technology_002_cr---Ray-Reichardt-(1)-1685528770.jpg",
+    "location": "Quận Bình Thạnh, Hồ Chí Minh",
+    "workMode": "On-site",
+    "salary": "Negotiable",
+    "postedAt": "23 hours ago",
+    "url": "https://saramin.vn/detail-jobs/senior-software-engineer-cloud-technology-vn-2149151",
+    "description": "Level: Chuyên viên cấp cao | Kinh nghiệm: 8 years, 9 years | Kỹ năng: Java, NodeJS, React\n\nMô tả công việc:\nYou’ll guide features from initial idea all the way to users’ hands\nFigure things out when requirements aren’t crystal clear and make smart architectural decisions\nWork closely with our U.S. leadership to turn business needs into technical solutions\nHelp us build great engineering habits for CI/CD, monitoring, security, and performance\nShare your knowledge with teammates and make technical decisions that think long-term\nRoll with changing priorities while keeping our code quality high\n\nYêu cầu ứng viên:\nYou’re Someone Who:\nThrives with autonomy while maintaining strong accountability\nTakes extreme ownership of your work\nAdapts quickly when priorities shift\nMakes pragmatic decisions that balance quality with getting things done\nThinks about the bigger picture and how your code impacts real users\nCommunicates fluently in English (written and spoken)\nExcels at cross-time zone collaboration\nCan occasionally be available during morning hours for U.S. Pacific time zone overlap\nHere’s What Would Set You Up for Success:\n8-9+ years software engineering experience\nProven experience building production SaaS platforms\nExpertise in Java (17/21+) or Node.js (TypeScript preferred) for backend development\nFrontend experience with React, Redux, and ES6+ JavaScript\nExperience with microservices architecture and API design\nCloud-native development experience (AWS, GCP, or Azure)\nStrong database design skills for distributed systems\nDevOps experience with Docker, Kubernetes, CI/CD pipelines\nSecurity-first approach to development\nBonus points for: Healthcare or regulated industry background\nBonus points for: Startup or high-growth company experience\nBonus points for: Opensource contributions",
+    "skills": [
+      "Java",
+      "NodeJS",
+      "React"
+    ],
+    "matchedSkills": [
+      "AWS",
+      "Azure",
+      "CI/CD",
+      "Docker",
+      "JavaScript",
+      "Kubernetes",
+      "Microservices",
+      "Node.js",
+      "ReactJS",
+      "TypeScript"
+    ],
+    "missingSkills": [
+      "Java",
+      "GCP"
+    ],
+    "matchScore": 99,
+    "matchLevel": "high",
+    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
+    "recommendedProjects": [
+      "Busk 3PL Logistics \u0026 Kumho Electric BEMS IoT",
+      "COSMO8 — In-Store AI Skin Curator Platform"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
+  },
+  {
     "id": "linkedin-4408656418",
     "externalId": "4408656418",
     "platform": "linkedin",
@@ -45,60 +95,7 @@
     ],
     "status": "new",
     "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
-  },
-  {
-    "id": "vieclam24h-200990313",
-    "externalId": "200990313",
-    "platform": "vieclam24h",
-    "title": "Nhân Viên IT Lập Trình Web",
-    "company": "Công Ty TNHH Thầy Giáp English",
-    "companyLogo": "https://cdn1.vieclam24h.vn/images/employer_avatar/2026/11/20/1795161843930_2012506792555578556_594417696610665838_df3295f49cc1b59bb520b2adbda84c1d_179516185720.jpg?v=220513",
-    "location": "47 đường 447, Hồ Chí Minh",
-    "workMode": "Unknown",
-    "salary": "25 - 40 triệu",
-    "postedAt": "12/11/2026",
-    "url": "https://vieclam24h.vn/it-phan-mem/nhan-vien-it-lap-trinh-web-c8p210000187id200990313.html",
-    "description": "Yêu cầu ứng viên:\n• Từ 4 năm kinh nghiệm Fullstack Developer.\n• Thành thạo JavaScript/ TypeScript và React/ Next.js hoặc tương đương.\n• Thành thạo một Backend: Node.js/Java/Python/.NET.\n• Có kinh nghiệm REST API, Database.\n• Có kinh nghiệm hoặc kiến thức về AI/ML, LLM, Generative AI.\n• Có kinh nghiệm Cloud, Docker, CI/CD là lợi thế.",
-    "skills": [
-      "Lập trình \u0026 phát triển phần mềm",
-      "DevOps \u0026 Cloud",
-      "Cơ sở dữ liệu",
-      "4 năm kinh nghiệm",
-      "Giáo dục/Đào tạo"
-    ],
-    "matchedSkills": [
-      "AI",
-      "CI/CD",
-      "Docker",
-      "JavaScript",
-      "LLM",
-      "Next.js",
-      "Node.js",
-      "RESTful API",
-      "ReactJS",
-      "TypeScript"
-    ],
-    "missingSkills": [
-      "Java",
-      "Python",
-      ".NET"
-    ],
-    "matchScore": 99,
-    "matchLevel": "high",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "GiaPhuoc-Express — Express Freight \u0026 Debt Reconciliation",
-      "Busk 3PL Logistics \u0026 Kumho Electric BEMS IoT"
-    ],
-    "matchReasons": [
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Frontend",
-    "fetchedAt": "2026-12-01T15:49:17.453077+07:00"
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
   },
   {
     "id": "vieclam24h-201000892",
@@ -156,128 +153,57 @@
     "fetchedAt": "2026-12-01T15:49:17.453077+07:00"
   },
   {
-    "id": "topdev-2149151",
-    "externalId": "2149151",
-    "platform": "topdev",
-    "title": "Senior Software Engineer",
-    "company": "CLOUD TECHNOLOGY VN",
-    "companyLogo": "https://assets.saramin.vn/images/2023/05/31/TopDev-Logo-Cloud-Technology_002_cr---Ray-Reichardt-(1)-1685528770.jpg",
-    "location": "Quận Bình Thạnh, Hồ Chí Minh",
-    "workMode": "On-site",
-    "salary": "Negotiable",
-    "postedAt": "6 hours ago",
-    "url": "https://saramin.vn/detail-jobs/senior-software-engineer-cloud-technology-vn-2149151",
-    "description": "Level: Chuyên viên cấp cao | Kinh nghiệm: 8 years, 9 years | Kỹ năng: Java, NodeJS, React\n\nMô tả công việc:\nYou’ll guide features from initial idea all the way to users’ hands\nFigure things out when requirements aren’t crystal clear and make smart architectural decisions\nWork closely with our U.S. leadership to turn business needs into technical solutions\nHelp us build great engineering habits for CI/CD, monitoring, security, and performance\nShare your knowledge with teammates and make technical decisions that think long-term\nRoll with changing priorities while keeping our code quality high\n\nYêu cầu ứng viên:\nYou’re Someone Who:\nThrives with autonomy while maintaining strong accountability\nTakes extreme ownership of your work\nAdapts quickly when priorities shift\nMakes pragmatic decisions that balance quality with getting things done\nThinks about the bigger picture and how your code impacts real users\nCommunicates fluently in English (written and spoken)\nExcels at cross-time zone collaboration\nCan occasionally be available during morning hours for U.S. Pacific time zone overlap\nHere’s What Would Set You Up for Success:\n8-9+ years software engineering experience\nProven experience building production SaaS platforms\nExpertise in Java (17/21+) or Node.js (TypeScript preferred) for backend development\nFrontend experience with React, Redux, and ES6+ JavaScript\nExperience with microservices architecture and API design\nCloud-native development experience (AWS, GCP, or Azure)\nStrong database design skills for distributed systems\nDevOps experience with Docker, Kubernetes, CI/CD pipelines\nSecurity-first approach to development\nBonus points for: Healthcare or regulated industry background\nBonus points for: Startup or high-growth company experience\nBonus points for: Opensource contributions",
+    "id": "vieclam24h-200990313",
+    "externalId": "200990313",
+    "platform": "vieclam24h",
+    "title": "Nhân Viên IT Lập Trình Web",
+    "company": "Công Ty TNHH Thầy Giáp English",
+    "companyLogo": "https://cdn1.vieclam24h.vn/images/employer_avatar/2026/11/20/1795161843930_2012506792555578556_594417696610665838_df3295f49cc1b59bb520b2adbda84c1d_179516185720.jpg?v=220513",
+    "location": "47 đường 447, Hồ Chí Minh",
+    "workMode": "Unknown",
+    "salary": "25 - 40 triệu",
+    "postedAt": "12/11/2026",
+    "url": "https://vieclam24h.vn/it-phan-mem/nhan-vien-it-lap-trinh-web-c8p210000187id200990313.html",
+    "description": "Yêu cầu ứng viên:\n• Từ 4 năm kinh nghiệm Fullstack Developer.\n• Thành thạo JavaScript/ TypeScript và React/ Next.js hoặc tương đương.\n• Thành thạo một Backend: Node.js/Java/Python/.NET.\n• Có kinh nghiệm REST API, Database.\n• Có kinh nghiệm hoặc kiến thức về AI/ML, LLM, Generative AI.\n• Có kinh nghiệm Cloud, Docker, CI/CD là lợi thế.",
     "skills": [
-      "Java",
-      "NodeJS",
-      "React"
+      "Lập trình \u0026 phát triển phần mềm",
+      "DevOps \u0026 Cloud",
+      "Cơ sở dữ liệu",
+      "4 năm kinh nghiệm",
+      "Giáo dục/Đào tạo"
     ],
     "matchedSkills": [
-      "AWS",
-      "Azure",
+      "AI",
       "CI/CD",
       "Docker",
       "JavaScript",
-      "Kubernetes",
-      "Microservices",
+      "LLM",
+      "Next.js",
       "Node.js",
+      "RESTful API",
       "ReactJS",
       "TypeScript"
     ],
     "missingSkills": [
       "Java",
-      "GCP"
-    ],
-    "matchScore": 99,
-    "matchLevel": "high",
-    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
-    "recommendedProjects": [
-      "Busk 3PL Logistics \u0026 Kumho Electric BEMS IoT",
-      "COSMO8 — In-Store AI Skin Curator Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Software",
-    "fetchedAt": "2026-12-01T15:49:17.38328+07:00"
-  },
-  {
-    "id": "topdev-2140149",
-    "externalId": "2140149",
-    "platform": "topdev",
-    "title": "[Vũng Tàu] AI Full Stack Engineer (Agentic AI Platform)",
-    "company": "CÔNG TY CỔ PHẦN ĐẦU TƯ PHÁT TRIỂN CÔNG NGHỆ 360",
-    "companyLogo": "https://assets.saramin.vn/files/2026/10/22/Saramin-0u5KHnuNm73lKIo9n7iTifVZxMRXDgqX_1758166106____0382cdd003ef38b174dc2c4c4e429057-1792661866.webp",
-    "location": "Hồ Chí Minh",
-    "workMode": "On-site",
-    "salary": "Up to 20.000.000 VND",
-    "postedAt": "13 hours ago",
-    "url": "https://saramin.vn/detail-jobs/vung-tau-ai-full-stack-engineer-agentic-ai-platform-cong-ty-co-phan-dau-tu-phat-trien-cong-nghe-360-2140149",
-    "description": "Level: Chuyên viên | Kinh nghiệm: 2 years, 5 years | Kỹ năng: Python, NodeJS, Golang, ReactJS, VueJS\n\nMô tả công việc:\nPhát triển Nền tảng AI\nThiết kế và phát triển các hệ thống Web Application, SaaS, Cloud Platform, Agentic AI, AI Workflow, AI Automation và AI Assistant phục vụ quy mô lớn.\nThiết kế Kiến trúc\nXây dựng hệ thống Microservices, REST API, WebSocket, Event-driven Architecture, RAG, MCP và Workflow Engine.\nTối ưu \u0026 Nghiên cứu\nTối ưu hóa hiệu năng, bảo mật và khả năng mở rộng. Nghiên cứu, đánh giá và ứng dụng các công nghệ AI mới nhất vào sản phẩm thực tế.\nTRÁCH NHIỆM CHÍNH\nChất lượng sản phẩm\nChịu trách nhiệm trực tiếp với Ban Giám đốc về độ ổn định, tính bảo mật, hiệu năng và chất lượng tổng thể của các module/sản phẩm được phân công.\nTiến độ \u0026 Quy trình\nHoàn thành đúng tiến độ theo kế hoạch, lộ trình công việc. Tham gia code review, tối ưu kiến trúc và tuân thủ chuẩn coding standards.\nPhối hợp liên phòng ban\nChủ động đóng góp ý kiến cải tiến sản phẩm dựa trên phản hồi thực tế; có tinh thần làm việc đội nhóm cao, hỗ trợ đồng nghiệp hoàn thành mục tiêu chung.\n\nYêu cầu ứng viên:\nYêu Cầu Chuyên Môn \u0026 Kỹ Năng Lập Trình\nBackend \u0026 Database\nBackend: Node.js, Python, Golang.\nDatabase: PostgreSQL, MSSQL, MySQL, MongoDB, Redis và các hệ NoSQL.\nFrontend \u0026 UX\nFrontend: React.js, Vue.js, TypeScript / JavaScript, HTML5, CSS3.\nCó tư duy sản phẩm và cảm quan UI/UX tốt là một lợi thế lớn.\nDevOps \u0026 Cloud\nDocker, Kubernetes, CI/CD (GitLab CI / GitHub Actions), Linux, Nginx, Reverse Proxy, Cloud Infrastructure, Monitoring \u0026 Logging.\nAI \u0026 Machine Learning\nƯu tiên kinh nghiệm thực tế với: Agentic AI, AI Agent, Multi-Agent System, LLM, Prompt Engineering, RAG, MCP (Model Context Protocol), Vector Database và AI Workflow Automation.\nChuyên môn \u0026 Tư duy:\n• Tốt nghiệp Đại học trở lên chuyên ngành CNTT; có từ 02 - 05 năm kinh nghiệm thực tế. Nắm vững OOP, Design Pattern, RESTful, JWT, OAuth, Microservices, Event-driven và Message Queue (RabbitMQ, Kafka).\nChúng tôi tìm kiếm\nĐam mê công nghệ, thích nghiên cứu và chinh phục công nghệ mới.\nMuốn tạo ra sản phẩm AI thực tế. Không ngại thử thách.\nCó tinh thần trách nhiệm, chủ động, gắn bó lâu dài cùng công ty.\nQuy trình tuyển dụng\nVòng 1: Đánh giá kỹ thuật — Trao đổi về kinh nghiệm, công nghệ và định hướng phát triển.\nVòng 2: Phỏng vấn — Phỏng vấn trực tiếp với Tech Lead và Ban Giám Đốc. Nhận kết quả nhanh chóng.",
-    "skills": [
       "Python",
-      "NodeJS",
-      "Golang",
-      "ReactJS",
-      "VueJS"
-    ],
-    "matchedSkills": [
-      "AI",
-      "Agentic",
-      "CI/CD",
-      "Docker",
-      "Event-Driven",
-      "Golang",
-      "JWT",
-      "JavaScript",
-      "Kafka",
-      "Kubernetes",
-      "LLM",
-      "Linux",
-      "MCP",
-      "Microservices",
-      "MongoDB",
-      "Multi-Agent",
-      "MySQL",
-      "Nginx",
-      "Node.js",
-      "PostgreSQL",
-      "Prompt Engineering",
-      "RAG",
-      "RESTful API",
-      "RabbitMQ",
-      "ReactJS",
-      "Redis",
-      "TypeScript",
-      "WebSocket"
-    ],
-    "missingSkills": [
-      "Python",
-      "VueJS",
-      "Vue.js"
+      ".NET"
     ],
     "matchScore": 99,
     "matchLevel": "high",
     "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
     "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "RMN — Retail Media Network Platform"
+      "GiaPhuoc-Express — Express Freight \u0026 Debt Reconciliation",
+      "Busk 3PL Logistics \u0026 Kumho Electric BEMS IoT"
     ],
     "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "status": "new",
-    "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.953765+07:00"
+    "queryUsed": "Frontend",
+    "fetchedAt": "2026-12-01T15:49:17.453077+07:00"
   },
   {
     "id": "topdev-2146166",
@@ -289,7 +215,7 @@
     "location": "Quận Phú Nhuận, Hồ Chí Minh",
     "workMode": "On-site",
     "salary": "Negotiable",
-    "postedAt": "1 week ago",
+    "postedAt": "6 hours ago",
     "url": "https://saramin.vn/detail-jobs/ai-engineer-globaltech-2146166",
     "description": "Level: Nhân viên | Kinh nghiệm: 2 years | Kỹ năng: Python, NLP, AI\n\nMô tả công việc:\nModel serving and LLM gateway\nServe open-source LLMs, embedding and reranking models on GPUs with vLLM and SGLang, behind OpenAI-compatible endpoints.\nBuild the LLM gateway: one API across self-hosted and external models, with routing, fallback, rate limits, quotas, API keys and per-team cost tracking.\nTune throughput and latency: batching, quantization, KV and prompt caching, autoscaling, GPU capacity planning.\nAgent runtime and harness\nOffer the agent harness as a platform service: sandboxed execution, session storage, permissions, headless runs in CI/CD and scheduled jobs.\nExtend harnesses with plugins, model adapters and tool registries so teams can run any platform model in them.\nMaintain a shared catalog of tools, MCP servers and skills that teams can reuse, with access control per team.\nProvide templates and an SDK for common agent patterns: single-agent, multi-agent, subagents, human-in-the-loop.\nShared NLP and RAG services\nBuild retrieval as a service: ingestion, chunking, embedding, hybrid search, reranking, per-tenant indexes.\nProvide reusable NLP components: classification, information extraction, summarization, Vietnamese document processing.\nEvaluation, observability and governance\nBuild the eval platform: benchmark task sets, automated scoring, LLM-as-judge, regression gates before model or prompt releases.\nProvide tracing, logging and session replay for every model call and agent run.\nEnforce guardrails: prompt injection defenses, PII handling, tool permissions, audit logs.\n\nYêu cầu ứng viên:\nBachelor's degree in Computer Science, Artificial Intelligence, Applied Mathematics or equivalent.\n2+ years of NLP/LLM experience, including at least one LLM or agent system running in production.\nExperience building shared services or internal platforms used by other teams: API design, multi-tenancy, versioning, SLAs.\nExperience serving LLMs with vLLM or SGLang: deploying OpenAI-compatible endpoints on GPUs, tuning batching, quantization and KV cache, and benchmarking throughput and latency.\nStrong Python and backend skills (FastAPI or similar, async, queues); reading and writing TypeScript/Node.js is a big advantage, since many harnesses are written in TypeScript.\nSolid understanding of how agents work: agent loop, tool calling, context window management, prompt caching, structured output.\nHands-on with at least one agent harness or coding agent (DeepSeek Harness, Codex or similar) at the customization level, not only as an end user.\nExperience building RAG and working with vector databases.\nStrong NLP fundamentals: Transformers, tokenization, embeddings, evaluation metrics.\nSolid infrastructure skills: Docker, Kubernetes, Linux, CI/CD, monitoring.\nNice to have\nYou have built or operated an internal ML/AI platform or LLM gateway serving several product teams.\nYou have written a plugin, MCP server or skill for an agent harness and have a public repo to show.\nGPU cluster operations: scheduling, autoscaling, multi-GPU and multi-node inference.\nKnowledge of agent safety: prompt injection, sandboxing, tool permissions.",
     "skills": [
@@ -330,8 +256,7 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "status": "new",
-    "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:17.059391+07:00"
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
   },
   {
     "id": "vieclam24h-200805114",
@@ -574,6 +499,52 @@
     "fetchedAt": "2026-12-01T15:49:16.580889+07:00"
   },
   {
+    "id": "topdev-2147000",
+    "externalId": "2147000",
+    "platform": "topdev",
+    "title": "Junior/Senior Software Backend (.NET, dotnet, netcore)",
+    "company": "Globaltech",
+    "companyLogo": "https://assets.saramin.vn/images/2022/03/11/TopDev-GlobalTech-Logo-1646984495.png",
+    "location": "Quận Phú Nhuận, Hồ Chí Minh",
+    "workMode": "On-site",
+    "salary": "Negotiable",
+    "postedAt": "5 days ago",
+    "url": "https://saramin.vn/detail-jobs/junior-senior-software-backend-net-dotnet-netcore-globaltech-2147000",
+    "description": "Level: Nhân viên, Chuyên viên | Kinh nghiệm: 1 year, 2 years | Kỹ năng: C#, .NET, .NET Core\n\nMô tả công việc:\nTham gia xây dựng hệ thống phần mềm do công ty phát triển.\nTham gia phối hợp với đội lập trình frontend tích hợp, làm việc nhóm để hoàn thành công việc đúng quy trình và kế hoạch.\nChủ động ước lượng và kiểm soát công việc, báo cáo công việc cho cấp trên.\nTham gia nghiên cứu góp ý và chia sẻ giúp cải thiện chất lượng sản phẩm.\nChủ động nghiên cứu, phát triển, áp dụng các công cụ, công nghệ vào hệ thống nội bộ.\n\nYêu cầu ứng viên:\nTốt nghiệp Đại học, chuyên ngành công nghệ phần mềm.\nÍt nhất 1-2 năm kinh nghiệm lập trình C#, .NET, NetCore, Node JS, ...\nCó kinh nghiệm trong thiết kế phần mềm, kiến trúc, tích hợp hệ thống.\nCó kinh nghiệm làm việc với các dịch vụ web, API, gRPC, GraphQL, Background Job, MongoDB, Redis, MessageQueue, …\nCó kiến thức về cơ sở dữ liệu.\nSử dụng thành thạo các công cụ Gitlab, Jira, Confluence, Postman, …\nCó hiểu biết về lập trình hướng đối tượng.\nCó kinh nghiệm và hiểu biết về bảo mật, an toàn thông tin, an toàn mạng.\nKhả năng nắm bắt, nghiên cứu công nghệ mới, khả năng tự học, tự nghiên cứu.\nChủ động, đam mê công việc, sẵn sàng chấp nhận thách thức, luôn chú ý phát triển bản thân lên tầm cao mới.\nKỹ năng giao tiếp tốt, cởi mở, thân thiện.\nKỹ năng làm việc nhóm hiệu quả.\nCó tinh thần trách nhiệm trong công việc, tinh thần tập thể cao.\nCó tư duy logic và khả năng nghiên cứu tự giải quyết vấn đề.\nChịu được áp lực cao trong công việc.",
+    "skills": [
+      "C#",
+      ".NET",
+      ".NET Core"
+    ],
+    "matchedSkills": [
+      "MongoDB",
+      "Node.js",
+      "Redis",
+      "gRPC"
+    ],
+    "missingSkills": [
+      "C#",
+      ".NET",
+      ".NET Core",
+      "GraphQL"
+    ],
+    "matchScore": 75,
+    "matchLevel": "high",
+    "recommendedTrack": "Node.js / NestJS Backend",
+    "recommendedProjects": [
+      "RMN — Retail Media Network Platform",
+      "COSMO8 — In-Store AI Skin Curator Platform"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
+  },
+  {
     "id": "itviec-senior-backend-engineer-remote-vietnam-employment-hero-1300",
     "externalId": "senior-backend-engineer-remote-vietnam-employment-hero-1300",
     "platform": "itviec",
@@ -745,53 +716,6 @@
     "status": "new",
     "queryUsed": "NodeJS",
     "fetchedAt": "2026-12-01T15:49:16.580889+07:00"
-  },
-  {
-    "id": "topdev-2147000",
-    "externalId": "2147000",
-    "platform": "topdev",
-    "title": "Junior/Senior Software Backend (.NET, dotnet, netcore)",
-    "company": "Globaltech",
-    "companyLogo": "https://assets.saramin.vn/images/2022/03/11/TopDev-GlobalTech-Logo-1646984495.png",
-    "location": "Quận Phú Nhuận, Hồ Chí Minh",
-    "workMode": "On-site",
-    "salary": "Negotiable",
-    "postedAt": "4 days ago",
-    "url": "https://saramin.vn/detail-jobs/junior-senior-software-backend-net-dotnet-netcore-globaltech-2147000",
-    "description": "Level: Nhân viên, Chuyên viên | Kinh nghiệm: 1 year, 2 years | Kỹ năng: C#, .NET, .NET Core\n\nMô tả công việc:\nTham gia xây dựng hệ thống phần mềm do công ty phát triển.\nTham gia phối hợp với đội lập trình frontend tích hợp, làm việc nhóm để hoàn thành công việc đúng quy trình và kế hoạch.\nChủ động ước lượng và kiểm soát công việc, báo cáo công việc cho cấp trên.\nTham gia nghiên cứu góp ý và chia sẻ giúp cải thiện chất lượng sản phẩm.\nChủ động nghiên cứu, phát triển, áp dụng các công cụ, công nghệ vào hệ thống nội bộ.\n\nYêu cầu ứng viên:\nTốt nghiệp Đại học, chuyên ngành công nghệ phần mềm.\nÍt nhất 1-2 năm kinh nghiệm lập trình C#, .NET, NetCore, Node JS, ...\nCó kinh nghiệm trong thiết kế phần mềm, kiến trúc, tích hợp hệ thống.\nCó kinh nghiệm làm việc với các dịch vụ web, API, gRPC, GraphQL, Background Job, MongoDB, Redis, MessageQueue, …\nCó kiến thức về cơ sở dữ liệu.\nSử dụng thành thạo các công cụ Gitlab, Jira, Confluence, Postman, …\nCó hiểu biết về lập trình hướng đối tượng.\nCó kinh nghiệm và hiểu biết về bảo mật, an toàn thông tin, an toàn mạng.\nKhả năng nắm bắt, nghiên cứu công nghệ mới, khả năng tự học, tự nghiên cứu.\nChủ động, đam mê công việc, sẵn sàng chấp nhận thách thức, luôn chú ý phát triển bản thân lên tầm cao mới.\nKỹ năng giao tiếp tốt, cởi mở, thân thiện.\nKỹ năng làm việc nhóm hiệu quả.\nCó tinh thần trách nhiệm trong công việc, tinh thần tập thể cao.\nCó tư duy logic và khả năng nghiên cứu tự giải quyết vấn đề.\nChịu được áp lực cao trong công việc.",
-    "skills": [
-      "C#",
-      ".NET",
-      ".NET Core"
-    ],
-    "matchedSkills": [
-      "MongoDB",
-      "Node.js",
-      "Redis",
-      "gRPC"
-    ],
-    "missingSkills": [
-      "C#",
-      ".NET",
-      ".NET Core",
-      "GraphQL"
-    ],
-    "matchScore": 75,
-    "matchLevel": "high",
-    "recommendedTrack": "Node.js / NestJS Backend",
-    "recommendedProjects": [
-      "RMN — Retail Media Network Platform",
-      "COSMO8 — In-Store AI Skin Curator Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Backend",
-    "fetchedAt": "2026-12-01T15:49:16.576438+07:00"
   },
   {
     "id": "itviec-senior-golang-engineer-backend-aws-mysql-andpad-vietnam-co-ltd-3524",
@@ -1294,16 +1218,16 @@
     "fetchedAt": "2026-12-01T15:49:22.870072+07:00"
   },
   {
-    "id": "linkedin-4493961824",
-    "externalId": "4493961824",
+    "id": "linkedin-4491369474",
+    "externalId": "4491369474",
     "platform": "linkedin",
     "title": "Fullstack Nodejs/Golang Developer (Middle/Senior)",
     "company": "Amaris Consulting | Part of Mantu",
     "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQHsB8-V6fxAMA/company-logo_100_100/company-logo_100_100/0/1729584227309/amaris_logo?e=2147483647\u0026v=beta\u0026t=Gas7jHUA97blxh3l23UWbQ8ly62Bj0PZgTYzH66bTzo",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "location": "Ho Chi Minh City, Vietnam",
     "workMode": "Unknown",
     "postedAt": "1 week ago",
-    "url": "https://vn.linkedin.com/jobs/view/fullstack-nodejs-golang-developer-middle-senior-at-amaris-consulting-part-of-mantu-4493961824",
+    "url": "https://vn.linkedin.com/jobs/view/fullstack-nodejs-golang-developer-middle-senior-at-amaris-consulting-part-of-mantu-4491369474",
     "matchedSkills": [
       "Golang",
       "Node.js"
@@ -1323,7 +1247,7 @@
     ],
     "status": "new",
     "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-01T15:49:24.829561+07:00"
+    "fetchedAt": "2026-12-02T01:45:54.056823848Z"
   },
   {
     "id": "linkedin-4461121198",
@@ -1355,7 +1279,7 @@
     ],
     "status": "new",
     "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
   },
   {
     "id": "itviec-senior-fullstack-software-engineer-backend-ios-vietlink-3616",
@@ -1494,17 +1418,87 @@
     "fetchedAt": "2026-12-01T15:49:17.512953+07:00"
   },
   {
-    "id": "itviec-intermediate-backend-engineer-remote-vietnam-employment-hero-3132",
-    "externalId": "intermediate-backend-engineer-remote-vietnam-employment-hero-3132",
+    "id": "linkedin-4496255371",
+    "externalId": "4496255371",
+    "platform": "linkedin",
+    "title": "Senior Java Software Engineer (Spring Boot, Microservices, AI integration)",
+    "company": "EPOS Vietnam",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQG8cYnt1Pfcsw/company-logo_100_100/B56ZxGfhuJKIAQ-/0/1770709196328/epos_vietnam_logo?e=2147483647\u0026v=beta\u0026t=_ohif4hC7QLmHl0CBo98HGj_O5v8F8zfTcWRLJ9vTDQ",
+    "location": "District 1, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "13 hours ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-java-software-engineer-spring-boot-microservices-ai-integration-at-epos-vietnam-4496255371",
+    "matchedSkills": [
+      "AI",
+      "Microservices"
+    ],
+    "missingSkills": [
+      "Java",
+      "Spring Boot"
+    ],
+    "matchScore": 65,
+    "matchLevel": "medium",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Senior Backend",
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
+  },
+  {
+    "id": "linkedin-4496069942",
+    "externalId": "4496069942",
+    "platform": "linkedin",
+    "title": "AI-Native Software Engineer (Back-end, Go)",
+    "company": "OPSWAT",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGrzoZ-_b6rNw/company-logo_100_100/B56Z880LM4HcAM-/0/1783431738372/opswat_logo?e=2147483647\u0026v=beta\u0026t=MMnDo2aTGcWiTifyaaWEJuYgs8TVGjQtt3DW1QJTK6Y",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "2 days ago",
+    "url": "https://vn.linkedin.com/jobs/view/ai-native-software-engineer-back-end-go-at-opswat-4496069942",
+    "matchedSkills": [
+      "AI",
+      "AI-Native",
+      "Golang"
+    ],
+    "matchScore": 65,
+    "matchLevel": "medium",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
+  },
+  {
+    "id": "itviec-fullstack-engineer-remote-vietnam-employment-hero-3906",
+    "externalId": "fullstack-engineer-remote-vietnam-employment-hero-3906",
     "platform": "itviec",
-    "title": "Intermediate Backend Engineer (Remote, Vietnam)",
+    "title": "FullStack Engineer (Remote, Vietnam)",
     "company": "Employment Hero",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mzc4MjIyNiwicHVyIjoiYmxvYl9pZCJ9fQ==--ddb508d19c9ac68eea313056fa20d0d3e7156d4c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2ZpdCI6WzEwMCwxMDBdfSwicHVyIjoidmFyaWF0aW9uIn19--dfd952f8c4b42af5fe179fc2418bed6692ee2704/335385996_464661639125967_8574768170172808158_n.jpeg",
     "location": "Ho Chi Minh",
     "workMode": "Remote",
     "salary": "Sign in on ITviec",
     "postedAt": "Posted 5 days ago",
-    "url": "https://itviec.com/it-jobs/intermediate-backend-engineer-remote-vietnam-employment-hero-3132",
+    "url": "https://itviec.com/it-jobs/fullstack-engineer-remote-vietnam-employment-hero-3906",
     "skills": [
       "English",
       "Agentic AI",
@@ -1534,17 +1528,17 @@
     "fetchedAt": "2026-12-01T15:49:23.5297+07:00"
   },
   {
-    "id": "itviec-fullstack-engineer-remote-vietnam-employment-hero-3906",
-    "externalId": "fullstack-engineer-remote-vietnam-employment-hero-3906",
+    "id": "itviec-intermediate-backend-engineer-remote-vietnam-employment-hero-3132",
+    "externalId": "intermediate-backend-engineer-remote-vietnam-employment-hero-3132",
     "platform": "itviec",
-    "title": "FullStack Engineer (Remote, Vietnam)",
+    "title": "Intermediate Backend Engineer (Remote, Vietnam)",
     "company": "Employment Hero",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mzc4MjIyNiwicHVyIjoiYmxvYl9pZCJ9fQ==--ddb508d19c9ac68eea313056fa20d0d3e7156d4c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2ZpdCI6WzEwMCwxMDBdfSwicHVyIjoidmFyaWF0aW9uIn19--dfd952f8c4b42af5fe179fc2418bed6692ee2704/335385996_464661639125967_8574768170172808158_n.jpeg",
     "location": "Ho Chi Minh",
     "workMode": "Remote",
     "salary": "Sign in on ITviec",
     "postedAt": "Posted 5 days ago",
-    "url": "https://itviec.com/it-jobs/fullstack-engineer-remote-vietnam-employment-hero-3906",
+    "url": "https://itviec.com/it-jobs/intermediate-backend-engineer-remote-vietnam-employment-hero-3132",
     "skills": [
       "English",
       "Agentic AI",
@@ -1618,39 +1612,6 @@
     "status": "new",
     "queryUsed": "Fullstack",
     "fetchedAt": "2026-12-01T15:49:20.745842+07:00"
-  },
-  {
-    "id": "linkedin-4496069942",
-    "externalId": "4496069942",
-    "platform": "linkedin",
-    "title": "AI-Native Software Engineer (Back-end, Go)",
-    "company": "OPSWAT",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGrzoZ-_b6rNw/company-logo_100_100/B56Z880LM4HcAM-/0/1783431738372/opswat_logo?e=2147483647\u0026v=beta\u0026t=MMnDo2aTGcWiTifyaaWEJuYgs8TVGjQtt3DW1QJTK6Y",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 day ago",
-    "url": "https://vn.linkedin.com/jobs/view/ai-native-software-engineer-back-end-go-at-opswat-4496069942",
-    "matchedSkills": [
-      "AI",
-      "AI-Native",
-      "Golang"
-    ],
-    "matchScore": 65,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
   },
   {
     "id": "itviec-golang-backend-engineer-firegroup-3244",
@@ -1822,6 +1783,38 @@
     "fetchedAt": "2026-12-01T15:49:17.512953+07:00"
   },
   {
+    "id": "linkedin-4491116655",
+    "externalId": "4491116655",
+    "platform": "linkedin",
+    "title": "Senior AI Engineer (Agentic AI/CV/NLP)",
+    "company": "Masan Group",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFd7MSgKPR_BA/company-logo_100_100/company-logo_100_100/0/1722052905501/masan_group_official_logo?e=2147483647\u0026v=beta\u0026t=prGfKRFgBjCkLHCEBsKQMc8zqD67KhQu_w9yfo6s-iM",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "2 weeks ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-ai-engineer-agentic-ai-cv-nlp-at-masan-group-4491116655",
+    "matchedSkills": [
+      "AI",
+      "Agentic"
+    ],
+    "matchScore": 63,
+    "matchLevel": "medium",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "AI Engineer",
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
+  },
+  {
     "id": "itviec-middle-senior-lead-software-engineer-java-m",
     "externalId": "middle-senior-lead-software-engineer-java-m",
     "platform": "itviec",
@@ -1898,7 +1891,7 @@
     ],
     "status": "new",
     "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-01T15:49:24.829561+07:00"
+    "fetchedAt": "2026-12-02T01:45:54.056823848Z"
   },
   {
     "id": "linkedin-4462755858",
@@ -1909,7 +1902,7 @@
     "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQF90D4kGLUUUg/company-logo_100_100/B4EZ67zjUgHoAI-/0/1781267314187?e=2147483647\u0026v=beta\u0026t=ISXLgs05xon0unJpr1JLXLG5oseyo_zwFm8G_5IALwQ",
     "location": "Ho Chi Minh City Metropolitan Area",
     "workMode": "Unknown",
-    "postedAt": "4 days ago",
+    "postedAt": "5 days ago",
     "url": "https://vn.linkedin.com/jobs/view/senior-fullstack-engineer-nodejs-reactjs-at-symbotic-4462755858",
     "matchedSkills": [
       "Node.js",
@@ -1930,7 +1923,7 @@
     ],
     "status": "new",
     "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
   },
   {
     "id": "linkedin-4483478186",
@@ -1941,7 +1934,7 @@
     "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEXgc61_xEcfg/company-logo_100_100/company-logo_100_100/0/1698691340799/kake_logo?e=2147483647\u0026v=beta\u0026t=WrC-GoORmCan05OLbMKiDvnLDGJ76hie_1dYR8qfshs",
     "location": "Ho Chi Minh City, Vietnam",
     "workMode": "Remote",
-    "postedAt": "3 days ago",
+    "postedAt": "4 days ago",
     "url": "https://vn.linkedin.com/jobs/view/senior-full-stack-engineer-node-react-remote-at-kake-4483478186",
     "matchedSkills": [
       "Node.js",
@@ -1962,7 +1955,7 @@
     ],
     "status": "new",
     "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
   },
   {
     "id": "linkedin-4490853653",
@@ -1994,7 +1987,7 @@
     ],
     "status": "new",
     "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
   },
   {
     "id": "itviec-senior-java-software-engineer-itviec-recruitment-consulting-2130",
@@ -2131,6 +2124,48 @@
     "fetchedAt": "2026-12-01T15:49:22.870072+07:00"
   },
   {
+    "id": "itviec-agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
+    "externalId": "agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
+    "platform": "itviec",
+    "title": "Agentic AI Engineer (LLM, Python)",
+    "company": "CÔNG TY TNHH NEXLAB IT SOLUTIONS",
+    "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODA2NjEyMSwicHVyIjoiYmxvYl9pZCJ9fQ==--2daef7638bfe1f6fb7ebdcbd3e75a71e14258485/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--38cf628da18014271cd7a04458be413e21f554ca/nexlab%20IT.jpg",
+    "location": "Ho Chi Minh",
+    "workMode": "At office",
+    "salary": "Sign in on ITviec",
+    "postedAt": "Posted 18 hours ago",
+    "url": "https://itviec.com/it-jobs/agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
+    "skills": [
+      "Agentic AI",
+      "LLM",
+      "AI",
+      "Python"
+    ],
+    "matchedSkills": [
+      "AI",
+      "Agentic",
+      "LLM"
+    ],
+    "missingSkills": [
+      "Python"
+    ],
+    "matchScore": 58,
+    "matchLevel": "medium",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "RMN — Retail Media Network Platform"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "AI Engineer",
+    "fetchedAt": "2026-12-01T15:49:22.870072+07:00"
+  },
+  {
     "id": "itviec-ai-engineer-llm-rag-signing-bonus-up-to-30m-fpt-software-3337",
     "externalId": "ai-engineer-llm-rag-signing-bonus-up-to-30m-fpt-software-3337",
     "platform": "itviec",
@@ -2154,48 +2189,6 @@
       "AI",
       "LLM",
       "RAG"
-    ],
-    "missingSkills": [
-      "Python"
-    ],
-    "matchScore": 58,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "RMN — Retail Media Network Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:22.870072+07:00"
-  },
-  {
-    "id": "itviec-agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
-    "externalId": "agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
-    "platform": "itviec",
-    "title": "Agentic AI Engineer (LLM, Python)",
-    "company": "CÔNG TY TNHH NEXLAB IT SOLUTIONS",
-    "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODA2NjEyMSwicHVyIjoiYmxvYl9pZCJ9fQ==--2daef7638bfe1f6fb7ebdcbd3e75a71e14258485/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--38cf628da18014271cd7a04458be413e21f554ca/nexlab%20IT.jpg",
-    "location": "Ho Chi Minh",
-    "workMode": "At office",
-    "salary": "Sign in on ITviec",
-    "postedAt": "Posted 18 hours ago",
-    "url": "https://itviec.com/it-jobs/agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
-    "skills": [
-      "Agentic AI",
-      "LLM",
-      "AI",
-      "Python"
-    ],
-    "matchedSkills": [
-      "AI",
-      "Agentic",
-      "LLM"
     ],
     "missingSkills": [
       "Python"
@@ -2369,41 +2362,6 @@
     "fetchedAt": "2026-12-01T15:49:16.632996+07:00"
   },
   {
-    "id": "linkedin-4484369381",
-    "externalId": "4484369381",
-    "platform": "linkedin",
-    "title": "Senior Backend Engineer (TypeScript/Python/C#) - Remote",
-    "company": "Kake",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEXgc61_xEcfg/company-logo_100_100/company-logo_100_100/0/1698691340799/kake_logo?e=2147483647\u0026v=beta\u0026t=WrC-GoORmCan05OLbMKiDvnLDGJ76hie_1dYR8qfshs",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Remote",
-    "postedAt": "18 hours ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-backend-engineer-typescript-python-c%23-remote-at-kake-4484369381",
-    "matchedSkills": [
-      "TypeScript"
-    ],
-    "missingSkills": [
-      "Python",
-      "C#"
-    ],
-    "matchScore": 55,
-    "matchLevel": "medium",
-    "recommendedTrack": "Node.js / NestJS Backend",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "GiaPhuoc-Express — Express Freight \u0026 Debt Reconciliation"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
-  },
-  {
     "id": "linkedin-4493812093",
     "externalId": "4493812093",
     "platform": "linkedin",
@@ -2412,7 +2370,7 @@
     "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGNFiyeUGzbag/company-logo_100_100/company-logo_100_100/0/1630633310397/ban_vien_co_logo?e=2147483647\u0026v=beta\u0026t=pIa7Zo80G85iKggA1XFuMe_o-YicaR5Khx4r6wdLuLg",
     "location": "Ho Chi Minh City Metropolitan Area",
     "workMode": "Unknown",
-    "postedAt": "4 days ago",
+    "postedAt": "5 days ago",
     "url": "https://vn.linkedin.com/jobs/view/senior-back-end-engineer-golang-java-scala-at-ban-vien-corporation-4493812093",
     "matchedSkills": [
       "Golang"
@@ -2436,7 +2394,7 @@
     ],
     "status": "new",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
   },
   {
     "id": "linkedin-4465397070",
@@ -2470,7 +2428,134 @@
     ],
     "status": "new",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
+  },
+  {
+    "id": "linkedin-4484369381",
+    "externalId": "4484369381",
+    "platform": "linkedin",
+    "title": "Senior Backend Engineer (TypeScript/Python/C#) - Remote",
+    "company": "Kake",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEXgc61_xEcfg/company-logo_100_100/company-logo_100_100/0/1698691340799/kake_logo?e=2147483647\u0026v=beta\u0026t=WrC-GoORmCan05OLbMKiDvnLDGJ76hie_1dYR8qfshs",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Remote",
+    "postedAt": "1 day ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-backend-engineer-typescript-python-c%23-remote-at-kake-4484369381",
+    "matchedSkills": [
+      "TypeScript"
+    ],
+    "missingSkills": [
+      "Python",
+      "C#"
+    ],
+    "matchScore": 55,
+    "matchLevel": "medium",
+    "recommendedTrack": "Node.js / NestJS Backend",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "GiaPhuoc-Express — Express Freight \u0026 Debt Reconciliation"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Senior Backend",
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
+  },
+  {
+    "id": "linkedin-4486959933",
+    "externalId": "4486959933",
+    "platform": "linkedin",
+    "title": "Senior Software Engineer (Golang, Product)",
+    "company": "LOGIX TECHNOLOGY",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHj5jax27pJSA/company-logo_100_100/company-logo_100_100/0/1676596043742/logixtechnology_logo?e=2147483647\u0026v=beta\u0026t=Bi1a_zSh0HnnDQA7xF4FApmv-V_UsZmBwydN6rbXuxE",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "3 weeks ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-golang-product-at-logix-technology-4486959933",
+    "matchedSkills": [
+      "Golang"
+    ],
+    "matchScore": 55,
+    "matchLevel": "medium",
+    "recommendedTrack": "Backend Golang \u0026 Microservices",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
+  },
+  {
+    "id": "linkedin-4495688356",
+    "externalId": "4495688356",
+    "platform": "linkedin",
+    "title": "Senior Golang Engineer",
+    "company": "Client Company (Game Industry)",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHGfK9gyzWwXQ/company-logo_100_100/B56ZeVdzY9GQAQ-/0/1750559307803/client_company_game_industry_logo?e=2147483647\u0026v=beta\u0026t=Th0KQLy0fzWsX_xUfOPPgxOzewXcxe8YVG9_dqIOp60",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 day ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-golang-engineer-at-client-company-game-industry-4495688356",
+    "matchedSkills": [
+      "Golang"
+    ],
+    "matchScore": 55,
+    "matchLevel": "medium",
+    "recommendedTrack": "Backend Golang \u0026 Microservices",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
+  },
+  {
+    "id": "linkedin-4495594347",
+    "externalId": "4495594347",
+    "platform": "linkedin",
+    "title": "Senior Full Stack Developer (SQL \u0026 OracleDB \u0026 Javascript)",
+    "company": "Luxoft",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGXg4uCDPdcXg/company-logo_100_100/B56ZtGvJgYIEAU-/0/1766418324735/luxoft_logo?e=2147483647\u0026v=beta\u0026t=m36tKBwGTR2jNU6PMP7F-56-I9f2bnqUi8ori4OpFxg",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "4 days ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-full-stack-developer-sql-oracledb-javascript-at-luxoft-4495594347",
+    "matchedSkills": [
+      "JavaScript"
+    ],
+    "matchScore": 55,
+    "matchLevel": "medium",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Fullstack",
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
   },
   {
     "id": "itviec-middle-senior-back-end-developer-java-persol-career-tech-studio-vietnam-0150",
@@ -2599,98 +2684,6 @@
     "fetchedAt": "2026-12-01T15:49:20.745842+07:00"
   },
   {
-    "id": "linkedin-4483554141",
-    "externalId": "4483554141",
-    "platform": "linkedin",
-    "title": "Senior Software Engineer (Golang, Product)",
-    "company": "LOGIX TECHNOLOGY",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHj5jax27pJSA/company-logo_100_100/company-logo_100_100/0/1676596043742/logixtechnology_logo?e=2147483647\u0026v=beta\u0026t=Bi1a_zSh0HnnDQA7xF4FApmv-V_UsZmBwydN6rbXuxE",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 week ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-golang-product-at-logix-technology-4483554141",
-    "matchedSkills": [
-      "Golang"
-    ],
-    "matchScore": 55,
-    "matchLevel": "medium",
-    "recommendedTrack": "Backend Golang \u0026 Microservices",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
-  },
-  {
-    "id": "linkedin-4495688356",
-    "externalId": "4495688356",
-    "platform": "linkedin",
-    "title": "Senior Golang Engineer",
-    "company": "Client Company (Game Industry)",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQHGfK9gyzWwXQ/company-logo_100_100/B56ZeVdzY9GQAQ-/0/1750559307803/client_company_game_industry_logo?e=2147483647\u0026v=beta\u0026t=Th0KQLy0fzWsX_xUfOPPgxOzewXcxe8YVG9_dqIOp60",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 day ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-golang-engineer-at-client-company-game-industry-4495688356",
-    "matchedSkills": [
-      "Golang"
-    ],
-    "matchScore": 55,
-    "matchLevel": "medium",
-    "recommendedTrack": "Backend Golang \u0026 Microservices",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
-  },
-  {
-    "id": "linkedin-4495594347",
-    "externalId": "4495594347",
-    "platform": "linkedin",
-    "title": "Senior Full Stack Developer (SQL \u0026 OracleDB \u0026 Javascript)",
-    "company": "Luxoft",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGXg4uCDPdcXg/company-logo_100_100/B56ZtGvJgYIEAU-/0/1766418324735/luxoft_logo?e=2147483647\u0026v=beta\u0026t=m36tKBwGTR2jNU6PMP7F-56-I9f2bnqUi8ori4OpFxg",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "3 days ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-full-stack-developer-sql-oracledb-javascript-at-luxoft-4495594347",
-    "matchedSkills": [
-      "JavaScript"
-    ],
-    "matchScore": 55,
-    "matchLevel": "medium",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
-  },
-  {
     "id": "itviec-senior-backend-developer-python-english-ivc-isb-vietnam-1015",
     "externalId": "senior-backend-developer-python-english-ivc-isb-vietnam-1015",
     "platform": "itviec",
@@ -2774,7 +2767,7 @@
     "location": "Hồ Chí Minh",
     "workMode": "On-site",
     "salary": "Negotiable",
-    "postedAt": "1 week ago",
+    "postedAt": "2 weeks ago",
     "url": "https://saramin.vn/detail-jobs/senior-verification-engineer-verification-engineer-cong-ty-tnhh-bridgetek-viet-nam-2143258",
     "description": "Level: Chuyên viên cấp cao | Kinh nghiệm: 5 years | Kỹ năng: Python, Automation Tester, CI/CD\n\nMô tả công việc:\nKey responsibilities:\nTest softwares to ensure Bridgetek family of products meet and exceed quality standards.\nUnderstand the project requirements in each stage and work with stakeholders, test lead and team members in test planning, specification, identification, implementation, setup and execution of test cases\nInvolve in test software development related to test automation, test emulation (test driver and stub development) and general test scripting.\nPerform the test activity, report the findings to team lead and project manager and follow up for verification and bug resolution\nMay be called upon to participate in product demonstrations to prospective clients. This may involve product demonstration planning, setup, presentation and actual demonstration\nAny related and reasonable task assigned by management and deemed to be within the individual’s capabilities to ensure smooth running of the business\nAdditional responsibilities:\nExcellence in required technologies essential for the role\nConsistently deliver high-quality work while maintaining high productivity.\nAbility to quickly learn and integrate new technologies into projects, with adaptability to new tasks and assignments.\nSupport and collaborate with team members, fostering a collaborative environment.\nOpen to exploring new approaches, conducting research, and adopting emerging technologies.\nAdherence to company policies, demonstrating responsibility, accountability, leadership by example, and flexibility in adapting to change.\nComfortable working with technical ambiguity, pro-actively seeking clarification, conducting evaluations, and proposing effective technical solutions.\n\nYêu cầu ứng viên:\nKnowledge and skill requirements:\nBachelor’s or Master’s degree in Computer Science, Engineering, Information Systems, or a related field.\nAt least 5 years of experience in software quality assurance and testing, including test strategy, test planning, and test automation.\nProven experience leading test strategy and planning for multiple complex projects involving mobile applications, connected devices, web applications, and cloud services.\nExperience testing IoT/networked embedded systems, including device-to-cloud communication and basic networking protocols such as HTTP/HTTPS, MQTT, and TCP/IP.\nExperience with CI/CD, Jenkins, Git, and GitHub/Gitlab\nHands-on experience using Agentic AI and AI-assisted tools to enhance software testing activities, including test planning, test case/script development, test execution, defect reporting, test automation, analysis, and test metrics.\nExperience with test management tools such as TestRail, Kiwi TCMS, TestLink, or equivalent.\nExperience with project/defect management tools such as Jira, Redmine, or equivalent.\nExperience in a hardware/software product development company, particularly IoT product development, is preferred.\nIf you are applying for an Automation Test Engineer role, you are expected to have:\nStrong programming experience in Python is mandatory; experience with other programming languages is an advantage\nStrong hands-on experience with Robot Framework.\nExperience with Appium or equivalent tools for mobile application testing\nExperience with Selenium, Playwright, or equivalent tools for web application testing.\nExperience with API testing and end-to-end system integration testing.",
     "skills": [
@@ -2803,7 +2796,7 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "status": "new",
-    "fetchedAt": "2026-12-01T15:49:21.246287+07:00"
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
   },
   {
     "id": "linkedin-4491821283",
@@ -2834,100 +2827,7 @@
     ],
     "status": "new",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
-  },
-  {
-    "id": "linkedin-4493821091",
-    "externalId": "4493821091",
-    "platform": "linkedin",
-    "title": "Senior AI Engineer | HCMC Office",
-    "company": "EY",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGpRhkpxp5A9A/company-logo_100_100/company-logo_100_100/0/1630570672166/ernstandyoung_logo?e=2147483647\u0026v=beta\u0026t=b0upZAfAhCLoq3ru166xwEzp681OHwS_p2jRguRs5Fo",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "4 days ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-ai-engineer-hcmc-office-at-ey-4493821091",
-    "matchedSkills": [
-      "AI"
-    ],
-    "matchScore": 53,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
-  },
-  {
-    "id": "linkedin-4493743722",
-    "externalId": "4493743722",
-    "platform": "linkedin",
-    "title": "Senior AI Engineer",
-    "company": "ZALORA Group",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQFfxR5rhSTrPQ/company-logo_100_100/company-logo_100_100/0/1630646428993/zalora_sea_logo?e=2147483647\u0026v=beta\u0026t=2TYJV-wiPtVq3HgqniX8A_5oMn5NarQigij21u1VgA4",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "22 hours ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-ai-engineer-at-zalora-group-4493743722",
-    "matchedSkills": [
-      "AI"
-    ],
-    "matchScore": 53,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
-  },
-  {
-    "id": "linkedin-4495908445",
-    "externalId": "4495908445",
-    "platform": "linkedin",
-    "title": "AI Engineer (Senior/Lead) Good EN",
-    "company": "FPT Software Innovation",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQG4sd5RE89M3Q/company-logo_100_100/B56ZwNqQmdHQAY-/0/1769755709290/fptsoftwareinnovation_logo?e=2147483647\u0026v=beta\u0026t=oT23jzM9fV3VE5JNf3H43WwxhbN9TRp3hLUMONHyXdU",
-    "location": "District 9, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 day ago",
-    "url": "https://vn.linkedin.com/jobs/view/ai-engineer-senior-lead-good-en-at-fpt-software-innovation-4495908445",
-    "matchedSkills": [
-      "AI"
-    ],
-    "matchScore": 53,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
   },
   {
     "id": "linkedin-4495912394",
@@ -2958,7 +2858,69 @@
     ],
     "status": "new",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
+  },
+  {
+    "id": "linkedin-4495908445",
+    "externalId": "4495908445",
+    "platform": "linkedin",
+    "title": "AI Engineer (Senior/Lead) Good EN",
+    "company": "FPT Software Innovation",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQG4sd5RE89M3Q/company-logo_100_100/B56ZwNqQmdHQAY-/0/1769755709290/fptsoftwareinnovation_logo?e=2147483647\u0026v=beta\u0026t=oT23jzM9fV3VE5JNf3H43WwxhbN9TRp3hLUMONHyXdU",
+    "location": "District 9, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 day ago",
+    "url": "https://vn.linkedin.com/jobs/view/ai-engineer-senior-lead-good-en-at-fpt-software-innovation-4495908445",
+    "matchedSkills": [
+      "AI"
+    ],
+    "matchScore": 53,
+    "matchLevel": "medium",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "AI Engineer",
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
+  },
+  {
+    "id": "linkedin-4493821091",
+    "externalId": "4493821091",
+    "platform": "linkedin",
+    "title": "Senior AI Engineer | HCMC Office",
+    "company": "EY",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGpRhkpxp5A9A/company-logo_100_100/company-logo_100_100/0/1630570672166/ernstandyoung_logo?e=2147483647\u0026v=beta\u0026t=b0upZAfAhCLoq3ru166xwEzp681OHwS_p2jRguRs5Fo",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "5 days ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-ai-engineer-hcmc-office-at-ey-4493821091",
+    "matchedSkills": [
+      "AI"
+    ],
+    "matchScore": 53,
+    "matchLevel": "medium",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "AI Engineer",
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
   },
   {
     "id": "linkedin-4487200374",
@@ -2969,7 +2931,7 @@
     "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGKpQTBWOrQpg/company-logo_100_100/B56aCFJJmiGsAI-/0/1788940163725/saigon_technology_logo?e=2147483647\u0026v=beta\u0026t=9-9FE1YImVhpGsOinlmfWOHz2CP830r3HTPb37_8dCU",
     "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
     "workMode": "Unknown",
-    "postedAt": "3 weeks ago",
+    "postedAt": "4 weeks ago",
     "url": "https://vn.linkedin.com/jobs/view/ai-engineer-middle-at-saigon-technology-accelerate-software-development-4487200374",
     "matchedSkills": [
       "AI"
@@ -2989,7 +2951,38 @@
     ],
     "status": "new",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
+  },
+  {
+    "id": "linkedin-4493743722",
+    "externalId": "4493743722",
+    "platform": "linkedin",
+    "title": "Senior AI Engineer",
+    "company": "ZALORA Group",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQFfxR5rhSTrPQ/company-logo_100_100/company-logo_100_100/0/1630646428993/zalora_sea_logo?e=2147483647\u0026v=beta\u0026t=2TYJV-wiPtVq3HgqniX8A_5oMn5NarQigij21u1VgA4",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 day ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-ai-engineer-at-zalora-group-4493743722",
+    "matchedSkills": [
+      "AI"
+    ],
+    "matchScore": 53,
+    "matchLevel": "medium",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "AI Engineer",
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
   },
   {
     "id": "itviec-senior-ai-engineer-kosatec-empowering-global-innovation-2157",
@@ -3316,6 +3309,121 @@
     "fetchedAt": "2026-12-01T15:49:17.512953+07:00"
   },
   {
+    "id": "linkedin-4476804463",
+    "externalId": "4476804463",
+    "platform": "linkedin",
+    "title": "Fullstack Engineer (Golang + ReactJS)",
+    "company": "Vinova",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFLYUGNtDiqtw/company-logo_100_100/B56aG_FwZ9G4AI-/0/1794207319929/vinova_sg_logo?e=2147483647\u0026v=beta\u0026t=2gMu6a474pAiFtsGbQPgCviLAsK1-75h41xWLBhJSbE",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 month ago",
+    "url": "https://vn.linkedin.com/jobs/view/fullstack-engineer-golang-%2B-reactjs-at-vinova-4476804463",
+    "matchedSkills": [
+      "Golang",
+      "ReactJS"
+    ],
+    "matchScore": 50,
+    "matchLevel": "medium",
+    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
+  },
+  {
+    "id": "topdev-2146167",
+    "externalId": "2146167",
+    "platform": "topdev",
+    "title": "DevOps Engineer (Middle/Senior)",
+    "company": "CyberLogitec Vietnam Co., Ltd.",
+    "companyLogo": "https://assets.saramin.vn/images/2026/04/02/TopDev-1753953510621-CLTLogoB-1775120559.png",
+    "location": "Quận Tân Bình, Hồ Chí Minh",
+    "workMode": "On-site",
+    "salary": "Negotiable",
+    "postedAt": "6 hours ago",
+    "url": "https://saramin.vn/detail-jobs/devops-engineer-middle-senior-cyberlogitec-vietnam-co-ltd-2146167",
+    "description": "Level: Chuyên viên cấp cao, Chuyên viên | Kinh nghiệm: 4 years | Kỹ năng: System Admin, Python, DevOps, Cloud, CI/CD\n\nMô tả công việc:\nCloud Infrastructure Management: Design, deploy, and maintain infrastructure across cloud and hybrid environments such as AWS, Azure, OCI, GCP, and on-premise platforms.\nCI/CD Pipeline Management: Build, maintain, and optimize CI/CD pipelines using tools such as GitLab CI/CD, Jenkins, GitHub Actions, or Argo CD to support fast and reliable application delivery.\nInfrastructure as Code: Develop and manage infrastructure using Terraform, Ansible, Helm, CloudFormation, or similar tools to automate provisioning, configuration, and deployment.\nContainerization \u0026 Kubernetes: Deploy and manage containerized applications using Docker and Kubernetes, including Helm charts, ingress controllers, service discovery, autoscaling, and rolling updates.\nMonitoring \u0026 Observability: Implement monitoring, logging, and alerting using tools such as Prometheus, Grafana, ELK/EFK Stack, CloudWatch, Zabbix, or Datadog.\nSystem Reliability \u0026 Performance: Improve system availability, performance, scalability, and resilience through automation, capacity planning, tuning, and proactive incident prevention.\nSecurity \u0026 Compliance: Apply DevSecOps practices including secret management, access control, vulnerability scanning, patching, SSL/TLS certificate management, and audit logging.\nIncident Response \u0026 Troubleshooting: Support production systems, investigate incidents, perform root-cause analysis, and coordinate with application, database, network, and security teams.\nBackup \u0026 Disaster Recovery Support: Assist with implementing backup, recovery, high-availability, and disaster-recovery strategies for infrastructure and application platforms.\nDocumentation \u0026 Knowledge Sharing: Create and maintain technical documentation, runbooks, deployment guides, and operational procedures.\n\nYêu cầu ứng viên:\n4+ years of experience in DevOps, Cloud Operations, System Administration, or Platform Engineering.\nBachelor’s degree in Information Technology. Equivalent practical experience is also acceptable.\nStrong hands-on experience with:\nAt least one major public cloud platform (AWS, Azure, GCP, etc.)\nCI/CD tools (Jenkins, GitLab CI/CD, GitHub Actions, Argo CD, or similar)\nInfrastructure as Code (Terraform preferred)\nDocker and Kubernetes in production environments\nSolid Linux administration skills; Windows Server knowledge is a plus.\nProficiency in scripting (Bash, Python, PowerShell, or similar).\nPractical understanding of networking fundamentals (DNS, SSL/TLS, HTTP/HTTPS, load balancing, firewall rules, VPN, TCP/IP).\nExperience with monitoring and logging platforms (Prometheus, Grafana, ELK/EFK, CloudWatch, Datadog, Zabbix, or similar).\nSoft Skills: Strong troubleshooting mindset, good communication skills, ability to work under pressure during incidents, and capability to explain technical issues clearly to both technical and non-technical stakeholders.\nPreferred Qualifications\nExposure to GitOps workflows and service mesh technologies.\nExperience supporting SQL/NoSQL databases or caching platforms.\nFamiliarity with DevSecOps and security tools (e.g., Vault, SonarQube, vulnerability scanning tools).\nRelevant cloud or Kubernetes certifications.\n(Please be noted that only selected candidates will be contacted via phone)",
+    "skills": [
+      "System Admin",
+      "Python",
+      "DevOps",
+      "Cloud",
+      "CI/CD"
+    ],
+    "matchedSkills": [
+      "AWS",
+      "Azure",
+      "CI/CD",
+      "Docker",
+      "GitOps",
+      "Grafana",
+      "Helm",
+      "Kubernetes",
+      "Linux"
+    ],
+    "missingSkills": [
+      "Python",
+      "Scala",
+      "Terraform",
+      "Ansible",
+      "GCP"
+    ],
+    "matchScore": 50,
+    "matchLevel": "medium",
+    "recommendedTrack": "Cloud / DevOps \u0026 Distributed Systems",
+    "recommendedProjects": [
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging",
+      "COSMO8 — In-Store AI Skin Curator Platform"
+    ],
+    "matchReasons": [
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "DevOps",
+    "fetchedAt": "2026-12-02T01:45:50.235207108Z"
+  },
+  {
+    "id": "linkedin-4477925801",
+    "externalId": "4477925801",
+    "platform": "linkedin",
+    "title": "Fullstack Developer (ReactJS + NodeJS) – Hybrid working",
+    "company": "Vexere",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQHMubSj3lbtng/company-logo_100_100/company-logo_100_100/0/1631389994698?e=2147483647\u0026v=beta\u0026t=3Qei2s7rQpXSmbNUE2eMGBjUxWugETQAuDsK6XnDm1s",
+    "location": "Ho Chi Minh City Metropolitan Area",
+    "workMode": "Hybrid",
+    "postedAt": "1 month ago",
+    "url": "https://vn.linkedin.com/jobs/view/fullstack-developer-reactjs-%2B-nodejs-%E2%80%93-hybrid-working-at-vexere-4477925801",
+    "matchedSkills": [
+      "Node.js",
+      "ReactJS"
+    ],
+    "matchScore": 50,
+    "matchLevel": "medium",
+    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
+    "recommendedProjects": [
+      "RMN — Retail Media Network Platform",
+      "GiaPhuoc-Express — Express Freight \u0026 Debt Reconciliation"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Fullstack",
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
+  },
+  {
     "id": "itviec-new-product-development-engineer-fullstack-english-porters-asia-vietnam-co-ltd-5903",
     "externalId": "new-product-development-engineer-fullstack-english-porters-asia-vietnam-co-ltd-5903",
     "platform": "itviec",
@@ -3356,37 +3464,6 @@
     "status": "new",
     "queryUsed": "Fullstack",
     "fetchedAt": "2026-12-01T15:49:20.745842+07:00"
-  },
-  {
-    "id": "linkedin-4476804463",
-    "externalId": "4476804463",
-    "platform": "linkedin",
-    "title": "Fullstack Engineer (Golang + ReactJS)",
-    "company": "Vinova",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQFLYUGNtDiqtw/company-logo_100_100/B56aG_FwZ9G4AI-/0/1794207319929/vinova_sg_logo?e=2147483647\u0026v=beta\u0026t=2gMu6a474pAiFtsGbQPgCviLAsK1-75h41xWLBhJSbE",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 month ago",
-    "url": "https://vn.linkedin.com/jobs/view/fullstack-engineer-golang-%2B-reactjs-at-vinova-4476804463",
-    "matchedSkills": [
-      "Golang",
-      "ReactJS"
-    ],
-    "matchScore": 50,
-    "matchLevel": "medium",
-    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
   },
   {
     "id": "vieclam24h-200993784",
@@ -3432,90 +3509,6 @@
     "status": "new",
     "queryUsed": "Fullstack",
     "fetchedAt": "2026-12-01T15:49:19.071663+07:00"
-  },
-  {
-    "id": "topdev-2146167",
-    "externalId": "2146167",
-    "platform": "topdev",
-    "title": "DevOps Engineer (Middle/Senior)",
-    "company": "CyberLogitec Vietnam Co., Ltd.",
-    "companyLogo": "https://assets.saramin.vn/images/2026/04/02/TopDev-1753953510621-CLTLogoB-1775120559.png",
-    "location": "Quận Tân Bình, Hồ Chí Minh",
-    "workMode": "On-site",
-    "salary": "Negotiable",
-    "postedAt": "4 days ago",
-    "url": "https://saramin.vn/detail-jobs/devops-engineer-middle-senior-cyberlogitec-vietnam-co-ltd-2146167",
-    "description": "Level: Chuyên viên cấp cao, Chuyên viên | Kinh nghiệm: 4 years | Kỹ năng: System Admin, Python, DevOps, Cloud, CI/CD\n\nMô tả công việc:\nCloud Infrastructure Management: Design, deploy, and maintain infrastructure across cloud and hybrid environments such as AWS, Azure, OCI, GCP, and on-premise platforms.\nCI/CD Pipeline Management: Build, maintain, and optimize CI/CD pipelines using tools such as GitLab CI/CD, Jenkins, GitHub Actions, or Argo CD to support fast and reliable application delivery.\nInfrastructure as Code: Develop and manage infrastructure using Terraform, Ansible, Helm, CloudFormation, or similar tools to automate provisioning, configuration, and deployment.\nContainerization \u0026 Kubernetes: Deploy and manage containerized applications using Docker and Kubernetes, including Helm charts, ingress controllers, service discovery, autoscaling, and rolling updates.\nMonitoring \u0026 Observability: Implement monitoring, logging, and alerting using tools such as Prometheus, Grafana, ELK/EFK Stack, CloudWatch, Zabbix, or Datadog.\nSystem Reliability \u0026 Performance: Improve system availability, performance, scalability, and resilience through automation, capacity planning, tuning, and proactive incident prevention.\nSecurity \u0026 Compliance: Apply DevSecOps practices including secret management, access control, vulnerability scanning, patching, SSL/TLS certificate management, and audit logging.\nIncident Response \u0026 Troubleshooting: Support production systems, investigate incidents, perform root-cause analysis, and coordinate with application, database, network, and security teams.\nBackup \u0026 Disaster Recovery Support: Assist with implementing backup, recovery, high-availability, and disaster-recovery strategies for infrastructure and application platforms.\nDocumentation \u0026 Knowledge Sharing: Create and maintain technical documentation, runbooks, deployment guides, and operational procedures.\n\nYêu cầu ứng viên:\n4+ years of experience in DevOps, Cloud Operations, System Administration, or Platform Engineering.\nBachelor’s degree in Information Technology. Equivalent practical experience is also acceptable.\nStrong hands-on experience with:\nAt least one major public cloud platform (AWS, Azure, GCP, etc.)\nCI/CD tools (Jenkins, GitLab CI/CD, GitHub Actions, Argo CD, or similar)\nInfrastructure as Code (Terraform preferred)\nDocker and Kubernetes in production environments\nSolid Linux administration skills; Windows Server knowledge is a plus.\nProficiency in scripting (Bash, Python, PowerShell, or similar).\nPractical understanding of networking fundamentals (DNS, SSL/TLS, HTTP/HTTPS, load balancing, firewall rules, VPN, TCP/IP).\nExperience with monitoring and logging platforms (Prometheus, Grafana, ELK/EFK, CloudWatch, Datadog, Zabbix, or similar).\nSoft Skills: Strong troubleshooting mindset, good communication skills, ability to work under pressure during incidents, and capability to explain technical issues clearly to both technical and non-technical stakeholders.\nPreferred Qualifications\nExposure to GitOps workflows and service mesh technologies.\nExperience supporting SQL/NoSQL databases or caching platforms.\nFamiliarity with DevSecOps and security tools (e.g., Vault, SonarQube, vulnerability scanning tools).\nRelevant cloud or Kubernetes certifications.\n(Please be noted that only selected candidates will be contacted via phone)",
-    "skills": [
-      "System Admin",
-      "Python",
-      "DevOps",
-      "Cloud",
-      "CI/CD"
-    ],
-    "matchedSkills": [
-      "AWS",
-      "Azure",
-      "CI/CD",
-      "Docker",
-      "GitOps",
-      "Grafana",
-      "Helm",
-      "Kubernetes",
-      "Linux"
-    ],
-    "missingSkills": [
-      "Python",
-      "Scala",
-      "Terraform",
-      "Ansible",
-      "GCP"
-    ],
-    "matchScore": 50,
-    "matchLevel": "medium",
-    "recommendedTrack": "Cloud / DevOps \u0026 Distributed Systems",
-    "recommendedProjects": [
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging",
-      "COSMO8 — In-Store AI Skin Curator Platform"
-    ],
-    "matchReasons": [
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "DevOps",
-    "fetchedAt": "2026-12-01T15:49:17.481977+07:00"
-  },
-  {
-    "id": "linkedin-4477925801",
-    "externalId": "4477925801",
-    "platform": "linkedin",
-    "title": "Fullstack Developer (ReactJS + NodeJS) – Hybrid working",
-    "company": "Vexere",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQHMubSj3lbtng/company-logo_100_100/company-logo_100_100/0/1631389994698?e=2147483647\u0026v=beta\u0026t=3Qei2s7rQpXSmbNUE2eMGBjUxWugETQAuDsK6XnDm1s",
-    "location": "Ho Chi Minh City Metropolitan Area",
-    "workMode": "Hybrid",
-    "postedAt": "1 month ago",
-    "url": "https://vn.linkedin.com/jobs/view/fullstack-developer-reactjs-%2B-nodejs-%E2%80%93-hybrid-working-at-vexere-4477925801",
-    "matchedSkills": [
-      "Node.js",
-      "ReactJS"
-    ],
-    "matchScore": 50,
-    "matchLevel": "medium",
-    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
-    "recommendedProjects": [
-      "RMN — Retail Media Network Platform",
-      "GiaPhuoc-Express — Express Freight \u0026 Debt Reconciliation"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
   },
   {
     "id": "itviec-backend-developer-shinhan-ds-3750",
@@ -3588,7 +3581,7 @@
     ],
     "status": "new",
     "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
   },
   {
     "id": "itviec-fullstack-dev-ai-products-python-tecalliance-vietnam-4728",
@@ -3760,6 +3753,156 @@
     "fetchedAt": "2026-12-01T15:49:16.580889+07:00"
   },
   {
+    "id": "linkedin-4492393185",
+    "externalId": "4492393185",
+    "platform": "linkedin",
+    "title": "Software Engineer (Go)",
+    "company": "Confidential Careers",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQHDBUZwjzGlZQ/company-logo_100_100/B4DZcNT4pEIEAQ-/0/1748275006847/confidencial33_logo?e=2147483647\u0026v=beta\u0026t=YkYn55z1PWFMznfPTIeqICP9dthXggzXtlId81KeDTg",
+    "location": "Ho Chi Minh City Metropolitan Area",
+    "workMode": "Unknown",
+    "postedAt": "1 week ago",
+    "url": "https://vn.linkedin.com/jobs/view/software-engineer-go-at-confidential-careers-4492393185",
+    "matchedSkills": [
+      "Golang"
+    ],
+    "matchScore": 45,
+    "matchLevel": "low",
+    "recommendedTrack": "Backend Golang \u0026 Microservices",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
+  },
+  {
+    "id": "linkedin-4491485656",
+    "externalId": "4491485656",
+    "platform": "linkedin",
+    "title": "Software Engineer (Infrastructure \u0026 Platform \u0026 Golang)",
+    "company": "GeoComply",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGabRwNf_Oj9g/company-logo_100_100/B56aDuK33GKEAI-/0/1790702223000/geocomply_logo?e=2147483647\u0026v=beta\u0026t=WMa-56A2A7kUUiQYKVikkVyrTfPJD3lDw2bpOq1JToE",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 week ago",
+    "url": "https://vn.linkedin.com/jobs/view/software-engineer-infrastructure-platform-golang-at-geocomply-4491485656",
+    "matchedSkills": [
+      "Golang"
+    ],
+    "matchScore": 45,
+    "matchLevel": "low",
+    "recommendedTrack": "Backend Golang \u0026 Microservices",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
+  },
+  {
+    "id": "linkedin-4492486001",
+    "externalId": "4492486001",
+    "platform": "linkedin",
+    "title": "Backend Engineer (Golang)",
+    "company": "FireGroup Technology",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQEBYrD822Ex1Q/company-logo_100_100/company-logo_100_100/0/1668492737091/firegrouptechnology_logo?e=2147483647\u0026v=beta\u0026t=neJN4VChOMtho6u40sDSyNG5r-UzYgXoAoxelZt0LoM",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 week ago",
+    "url": "https://vn.linkedin.com/jobs/view/backend-engineer-golang-at-firegroup-technology-4492486001",
+    "matchedSkills": [
+      "Golang"
+    ],
+    "matchScore": 45,
+    "matchLevel": "low",
+    "recommendedTrack": "Backend Golang \u0026 Microservices",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
+  },
+  {
+    "id": "linkedin-4475724961",
+    "externalId": "4475724961",
+    "platform": "linkedin",
+    "title": "Full-stack Engineer (Crawling + Golang + Vue3)",
+    "company": "Intrepid Asia",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGWUPt8TcIbug/company-logo_100_100/company-logo_100_100/0/1713918788734/flywheelsea_logo?e=2147483647\u0026v=beta\u0026t=PM6Rs3-0LhAYFtaTxj5TliYGwuJNrO5vis_ubIVHWVI",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 week ago",
+    "url": "https://vn.linkedin.com/jobs/view/full-stack-engineer-crawling-%2B-golang-%2B-vue3-at-intrepid-asia-4475724961",
+    "matchedSkills": [
+      "Golang"
+    ],
+    "matchScore": 45,
+    "matchLevel": "low",
+    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-02T01:45:50.696310371Z"
+  },
+  {
+    "id": "linkedin-4496282232",
+    "externalId": "4496282232",
+    "platform": "linkedin",
+    "title": "Platform Core Developer (NodeJS)",
+    "company": "VORTECH SERVICE COMPANY LIMITED",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQG5xy3JCRfxiA/company-logo_100_100/B56aIvZqmBGgAI-/0/1796091587152/vortech_entertainment_logo?e=2147483647\u0026v=beta\u0026t=jS6zxQGvIsmWWUpZVfEImM7IxAisbpzvYcB90Y1imaw",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "17 hours ago",
+    "url": "https://vn.linkedin.com/jobs/view/platform-core-developer-nodejs-at-vortech-service-company-limited-4496282232",
+    "matchedSkills": [
+      "Node.js"
+    ],
+    "matchScore": 45,
+    "matchLevel": "low",
+    "recommendedTrack": "Node.js / NestJS Backend",
+    "recommendedProjects": [
+      "RMN — Retail Media Network Platform",
+      "GiaPhuoc-Express — Express Freight \u0026 Debt Reconciliation"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "NestJS",
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
+  },
+  {
     "id": "itviec-chuyen-vien-ung-dung-ai-tu-dong-hoa-llm-python-cong-ty-tnhh-tap-doan-dau-tu-va-xay-dung-tan-dong-hiep-3359",
     "externalId": "chuyen-vien-ung-dung-ai-tu-dong-hoa-llm-python-cong-ty-tnhh-tap-doan-dau-tu-va-xay-dung-tan-dong-hiep-3359",
     "platform": "itviec",
@@ -3804,156 +3947,6 @@
     "status": "new",
     "queryUsed": "AI Engineer",
     "fetchedAt": "2026-12-01T15:49:22.870072+07:00"
-  },
-  {
-    "id": "linkedin-4496282232",
-    "externalId": "4496282232",
-    "platform": "linkedin",
-    "title": "Platform Core Developer (NodeJS)",
-    "company": "VORTECH SERVICE COMPANY LIMITED",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQG5xy3JCRfxiA/company-logo_100_100/B56aIvZqmBGgAI-/0/1796091587152/vortech_entertainment_logo?e=2147483647\u0026v=beta\u0026t=jS6zxQGvIsmWWUpZVfEImM7IxAisbpzvYcB90Y1imaw",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "13 minutes ago",
-    "url": "https://vn.linkedin.com/jobs/view/platform-core-developer-nodejs-at-vortech-service-company-limited-4496282232",
-    "matchedSkills": [
-      "Node.js"
-    ],
-    "matchScore": 45,
-    "matchLevel": "low",
-    "recommendedTrack": "Node.js / NestJS Backend",
-    "recommendedProjects": [
-      "RMN — Retail Media Network Platform",
-      "GiaPhuoc-Express — Express Freight \u0026 Debt Reconciliation"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
-  },
-  {
-    "id": "linkedin-4475724961",
-    "externalId": "4475724961",
-    "platform": "linkedin",
-    "title": "Full-stack Engineer (Crawling + Golang + Vue3)",
-    "company": "Intrepid Asia",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGWUPt8TcIbug/company-logo_100_100/company-logo_100_100/0/1713918788734/flywheelsea_logo?e=2147483647\u0026v=beta\u0026t=PM6Rs3-0LhAYFtaTxj5TliYGwuJNrO5vis_ubIVHWVI",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 week ago",
-    "url": "https://vn.linkedin.com/jobs/view/full-stack-engineer-crawling-%2B-golang-%2B-vue3-at-intrepid-asia-4475724961",
-    "matchedSkills": [
-      "Golang"
-    ],
-    "matchScore": 45,
-    "matchLevel": "low",
-    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
-  },
-  {
-    "id": "linkedin-4492486001",
-    "externalId": "4492486001",
-    "platform": "linkedin",
-    "title": "Backend Engineer (Golang)",
-    "company": "FireGroup Technology",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQEBYrD822Ex1Q/company-logo_100_100/company-logo_100_100/0/1668492737091/firegrouptechnology_logo?e=2147483647\u0026v=beta\u0026t=neJN4VChOMtho6u40sDSyNG5r-UzYgXoAoxelZt0LoM",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 week ago",
-    "url": "https://vn.linkedin.com/jobs/view/backend-engineer-golang-at-firegroup-technology-4492486001",
-    "matchedSkills": [
-      "Golang"
-    ],
-    "matchScore": 45,
-    "matchLevel": "low",
-    "recommendedTrack": "Backend Golang \u0026 Microservices",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
-  },
-  {
-    "id": "linkedin-4491485656",
-    "externalId": "4491485656",
-    "platform": "linkedin",
-    "title": "Software Engineer (Infrastructure \u0026 Platform \u0026 Golang)",
-    "company": "GeoComply",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGabRwNf_Oj9g/company-logo_100_100/B56aDuK33GKEAI-/0/1790702223000/geocomply_logo?e=2147483647\u0026v=beta\u0026t=WMa-56A2A7kUUiQYKVikkVyrTfPJD3lDw2bpOq1JToE",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 week ago",
-    "url": "https://vn.linkedin.com/jobs/view/software-engineer-infrastructure-platform-golang-at-geocomply-4491485656",
-    "matchedSkills": [
-      "Golang"
-    ],
-    "matchScore": 45,
-    "matchLevel": "low",
-    "recommendedTrack": "Backend Golang \u0026 Microservices",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
-  },
-  {
-    "id": "linkedin-4492393185",
-    "externalId": "4492393185",
-    "platform": "linkedin",
-    "title": "Software Engineer (Go)",
-    "company": "Confidential Careers",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQHDBUZwjzGlZQ/company-logo_100_100/B4DZcNT4pEIEAQ-/0/1748275006847/confidencial33_logo?e=2147483647\u0026v=beta\u0026t=YkYn55z1PWFMznfPTIeqICP9dthXggzXtlId81KeDTg",
-    "location": "Ho Chi Minh City Metropolitan Area",
-    "workMode": "Unknown",
-    "postedAt": "1 week ago",
-    "url": "https://vn.linkedin.com/jobs/view/software-engineer-go-at-confidential-careers-4492393185",
-    "matchedSkills": [
-      "Golang"
-    ],
-    "matchScore": 45,
-    "matchLevel": "low",
-    "recommendedTrack": "Backend Golang \u0026 Microservices",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-01T15:49:19.097254+07:00"
   },
   {
     "id": "itviec-fullstack-developer-java-golang-python-rontech-2456",
@@ -4099,6 +4092,64 @@
     "fetchedAt": "2026-12-01T15:49:17.512953+07:00"
   },
   {
+    "id": "linkedin-4484682148",
+    "externalId": "4484682148",
+    "platform": "linkedin",
+    "title": "Senior Software Engineer (Python - Customer Data Platform) - DC31",
+    "company": "CODE LEAP",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQEIax0slIhMWA/company-logo_100_100/company-logo_100_100/0/1630651373168/codeleapag_logo?e=2147483647\u0026v=beta\u0026t=MnUR1wUTQu76AcV5s7ouwKVg_jllMKCr23P-z23kx7Y",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "4 weeks ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-python-customer-data-platform-dc31-at-code-leap-4484682148",
+    "matchedSkills": null,
+    "missingSkills": [
+      "Python"
+    ],
+    "matchScore": 43,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Senior Backend",
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
+  },
+  {
+    "id": "linkedin-4494172997",
+    "externalId": "4494172997",
+    "platform": "linkedin",
+    "title": "Senior Backend Developer",
+    "company": "UNIT Technology Corporation",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEXZG6ZfJxlYw/company-logo_100_100/B4EZ5taivaGwAI-/0/1779952135375/unit_corp_logo?e=2147483647\u0026v=beta\u0026t=wF969jQ8aDfwQAHQj3WS0tJWYUR5KT-7YnwVWq3TbrM",
+    "location": "District 4, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 week ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-backend-developer-at-unit-technology-corporation-4494172997",
+    "matchedSkills": null,
+    "matchScore": 43,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Senior Backend",
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
+  },
+  {
     "id": "linkedin-4489078900",
     "externalId": "4489078900",
     "platform": "linkedin",
@@ -4127,123 +4178,7 @@
     ],
     "status": "new",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
-  },
-  {
-    "id": "linkedin-4484682148",
-    "externalId": "4484682148",
-    "platform": "linkedin",
-    "title": "Senior Software Engineer (Python - Customer Data Platform) - DC31",
-    "company": "CODE LEAP",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQEIax0slIhMWA/company-logo_100_100/company-logo_100_100/0/1630651373168/codeleapag_logo?e=2147483647\u0026v=beta\u0026t=MnUR1wUTQu76AcV5s7ouwKVg_jllMKCr23P-z23kx7Y",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "3 weeks ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-python-customer-data-platform-dc31-at-code-leap-4484682148",
-    "matchedSkills": null,
-    "missingSkills": [
-      "Python"
-    ],
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
-  },
-  {
-    "id": "linkedin-4422489712",
-    "externalId": "4422489712",
-    "platform": "linkedin",
-    "title": "Senior Software Engineer, Backend",
-    "company": "Xenith",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQG62Ilew0o3rw/company-logo_100_100/B56ZZjb4F5GcAQ-/0/1745424974607/xenithpay_logo?e=2147483647\u0026v=beta\u0026t=7Y418xZWs-r51OAEU9iAzr8MMVsXV2a8LD78jdPlgbQ",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "4 days ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-backend-at-xenith-4422489712",
-    "matchedSkills": null,
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
-  },
-  {
-    "id": "linkedin-4494172997",
-    "externalId": "4494172997",
-    "platform": "linkedin",
-    "title": "Senior Backend Developer",
-    "company": "UNIT Technology Corporation",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQEXZG6ZfJxlYw/company-logo_100_100/B4EZ5taivaGwAI-/0/1779952135375/unit_corp_logo?e=2147483647\u0026v=beta\u0026t=wF969jQ8aDfwQAHQj3WS0tJWYUR5KT-7YnwVWq3TbrM",
-    "location": "District 4, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "6 days ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-backend-developer-at-unit-technology-corporation-4494172997",
-    "matchedSkills": null,
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
-  },
-  {
-    "id": "linkedin-4474097776",
-    "externalId": "4474097776",
-    "platform": "linkedin",
-    "title": "Kỹ sư AI (AI Engineer)",
-    "company": "BM Windows JSC",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHe2rncmuGQoA/company-logo_100_100/company-logo_100_100/0/1636512498754/bm_windows_jsc_logo?e=2147483647\u0026v=beta\u0026t=BhmhnZILBSrw-xDqDmJP7egt0VTIUu_fPScHUJhChO0",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 month ago",
-    "url": "https://vn.linkedin.com/jobs/view/k%E1%BB%B9-s%C6%B0-ai-ai-engineer-at-bm-windows-jsc-4474097776",
-    "matchedSkills": [
-      "AI"
-    ],
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
   },
   {
     "id": "linkedin-4459311107",
@@ -4273,7 +4208,152 @@
     ],
     "status": "new",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
+  },
+  {
+    "id": "linkedin-4483836363",
+    "externalId": "4483836363",
+    "platform": "linkedin",
+    "title": "[HN/HCM/Hybrid] Senior/ Principal Backend Engineer",
+    "company": "ANDPAD VietNam",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQFFf9x-m9KXRQ/company-logo_100_100/company-logo_100_100/0/1671447229023/andpad_vietnam_logo?e=2147483647\u0026v=beta\u0026t=80R0odwmWlYPD_xflhXPOQMwrgnxRb1jbnWjRwj6CB0",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Hybrid",
+    "postedAt": "6 days ago",
+    "url": "https://vn.linkedin.com/jobs/view/hn-hcm-hybrid-senior-principal-backend-engineer-at-andpad-vietnam-4483836363",
+    "matchedSkills": null,
+    "matchScore": 43,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "NestJS",
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
+  },
+  {
+    "id": "linkedin-4078479453",
+    "externalId": "4078479453",
+    "platform": "linkedin",
+    "title": "Senior Backend Engineer",
+    "company": "Homebase (YC W21)",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQGUKCkP-waHkw/company-logo_100_100/company-logo_100_100/0/1630621647132/gethomebase_logo?e=2147483647\u0026v=beta\u0026t=C5kcOw5QZZhWfCJaVwn2-6rbLWTkYtG-198N7UbmCfI",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "2 years ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-backend-engineer-at-homebase-yc-w21-4078479453",
+    "matchedSkills": null,
+    "matchScore": 43,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "NestJS",
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
+  },
+  {
+    "id": "linkedin-4460138514",
+    "externalId": "4460138514",
+    "platform": "linkedin",
+    "title": "Senior Software Engineer",
+    "company": "Global Fashion Group",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHsJzS2oEQNBw/company-logo_100_100/B4EaCPcuf1IUAI-/0/1789113067763/global_fashion_group_logo?e=2147483647\u0026v=beta\u0026t=tWAfIzBdAMNr4or2N9-u5rUWrOaXjgSb_S3Yv46S9qk",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 month ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-at-global-fashion-group-4460138514",
+    "matchedSkills": null,
+    "matchScore": 43,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "NestJS",
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
+  },
+  {
+    "id": "linkedin-4490662285",
+    "externalId": "4490662285",
+    "platform": "linkedin",
+    "title": "Full-Stack AI Engineer",
+    "company": "Trusting Social",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGhxaEbVP5NDQ/company-logo_100_100/company-logo_100_100/0/1630626369858/trustingsocial_logo?e=2147483647\u0026v=beta\u0026t=pWjL8jD_6RHZD6Zv4SVRntTn5mxVaCKgvJjvKIyIj58",
+    "location": "Củ Chi, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "2 weeks ago",
+    "url": "https://vn.linkedin.com/jobs/view/full-stack-ai-engineer-at-trusting-social-4490662285",
+    "matchedSkills": [
+      "AI"
+    ],
+    "matchScore": 43,
+    "matchLevel": "low",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Fullstack",
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
+  },
+  {
+    "id": "linkedin-4466121826",
+    "externalId": "4466121826",
+    "platform": "linkedin",
+    "title": "Senior Fullstack Python Developer (Good English)",
+    "company": "Hitachi Digital Services",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEC_aaLZbNDUA/company-logo_100_100/B56aF_2.otGoAI-/0/1793146481482/hitachi_digital_services_logo?e=2147483647\u0026v=beta\u0026t=kBRPo_YpQjMhZHm35TN-1cj57UV5onS2YfQ0u21sraM",
+    "location": "Ho Chi Minh City Metropolitan Area",
+    "workMode": "Unknown",
+    "postedAt": "1 week ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-fullstack-python-developer-good-english-at-hitachi-digital-services-4466121826",
+    "matchedSkills": null,
+    "missingSkills": [
+      "Python"
+    ],
+    "matchScore": 43,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "RMN — Retail Media Network Platform"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Fullstack",
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
   },
   {
     "id": "itviec-senior-software-engineer-java-j2ee-sql-tpisoftware-co-ltd-2114",
@@ -4352,151 +4432,6 @@
     "status": "new",
     "queryUsed": "AI Engineer",
     "fetchedAt": "2026-12-01T15:49:22.471532+07:00"
-  },
-  {
-    "id": "linkedin-4483836363",
-    "externalId": "4483836363",
-    "platform": "linkedin",
-    "title": "[HN/HCM/Hybrid] Senior/ Principal Backend Engineer",
-    "company": "ANDPAD VietNam",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQFFf9x-m9KXRQ/company-logo_100_100/company-logo_100_100/0/1671447229023/andpad_vietnam_logo?e=2147483647\u0026v=beta\u0026t=80R0odwmWlYPD_xflhXPOQMwrgnxRb1jbnWjRwj6CB0",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Hybrid",
-    "postedAt": "6 days ago",
-    "url": "https://vn.linkedin.com/jobs/view/hn-hcm-hybrid-senior-principal-backend-engineer-at-andpad-vietnam-4483836363",
-    "matchedSkills": null,
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
-  },
-  {
-    "id": "linkedin-4078479453",
-    "externalId": "4078479453",
-    "platform": "linkedin",
-    "title": "Senior Backend Engineer",
-    "company": "Homebase (YC W21)",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQGUKCkP-waHkw/company-logo_100_100/company-logo_100_100/0/1630621647132/gethomebase_logo?e=2147483647\u0026v=beta\u0026t=C5kcOw5QZZhWfCJaVwn2-6rbLWTkYtG-198N7UbmCfI",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "2 years ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-backend-engineer-at-homebase-yc-w21-4078479453",
-    "matchedSkills": null,
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
-  },
-  {
-    "id": "linkedin-4460138514",
-    "externalId": "4460138514",
-    "platform": "linkedin",
-    "title": "Senior Software Engineer",
-    "company": "Global Fashion Group",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQHsJzS2oEQNBw/company-logo_100_100/B4EaCPcuf1IUAI-/0/1789113067763/global_fashion_group_logo?e=2147483647\u0026v=beta\u0026t=tWAfIzBdAMNr4or2N9-u5rUWrOaXjgSb_S3Yv46S9qk",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "1 month ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-software-engineer-at-global-fashion-group-4460138514",
-    "matchedSkills": null,
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
-  },
-  {
-    "id": "linkedin-4466121826",
-    "externalId": "4466121826",
-    "platform": "linkedin",
-    "title": "Senior Fullstack Python Developer (Good English)",
-    "company": "Hitachi Digital Services",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEC_aaLZbNDUA/company-logo_100_100/B56aF_2.otGoAI-/0/1793146481482/hitachi_digital_services_logo?e=2147483647\u0026v=beta\u0026t=kBRPo_YpQjMhZHm35TN-1cj57UV5onS2YfQ0u21sraM",
-    "location": "Ho Chi Minh City Metropolitan Area",
-    "workMode": "Unknown",
-    "postedAt": "1 week ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-fullstack-python-developer-good-english-at-hitachi-digital-services-4466121826",
-    "matchedSkills": null,
-    "missingSkills": [
-      "Python"
-    ],
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "RMN — Retail Media Network Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
-  },
-  {
-    "id": "linkedin-4490662285",
-    "externalId": "4490662285",
-    "platform": "linkedin",
-    "title": "Full-Stack AI Engineer",
-    "company": "Trusting Social",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGhxaEbVP5NDQ/company-logo_100_100/company-logo_100_100/0/1630626369858/trustingsocial_logo?e=2147483647\u0026v=beta\u0026t=pWjL8jD_6RHZD6Zv4SVRntTn5mxVaCKgvJjvKIyIj58",
-    "location": "Củ Chi, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "2 weeks ago",
-    "url": "https://vn.linkedin.com/jobs/view/full-stack-ai-engineer-at-trusting-social-4490662285",
-    "matchedSkills": [
-      "AI"
-    ],
-    "matchScore": 43,
-    "matchLevel": "low",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
   },
   {
     "id": "topcv-dfffdad1dbac",
@@ -4583,6 +4518,50 @@
     "fetchedAt": "2026-11-17T18:20:54.313638+07:00"
   },
   {
+    "id": "topdev-2147762",
+    "externalId": "2147762",
+    "platform": "topdev",
+    "title": "Android Developer (Kotlin / Jetpack Compose)",
+    "company": "CÔNG TY CỔ PHẦN CÔNG NGHỆ AI XTECH",
+    "companyLogo": "https://assets.saramin.vn/images/2026/04/16/TopDev-z7731874553035_a0ed3c34c0512b1ea79fe65e22272325-1776329803.jpg",
+    "location": "Thành phố Thủ Đức, Hồ Chí Minh",
+    "workMode": "On-site",
+    "salary": "Negotiable",
+    "postedAt": "4 days ago",
+    "url": "https://saramin.vn/detail-jobs/android-developer-kotlin-jetpack-compose-cong-ty-co-phan-cong-nghe-ai-xtech-2147762",
+    "description": "Level: Mới tốt nghiệp | Kinh nghiệm: Not required | Kỹ năng: Android, Github, Git, Restful Api, Kotlin, AI, MVVM\n\nMô tả công việc:\nDesign, build and maintain Android UIs using Jetpack Compose as the primary UI toolkit.\nWrite clean, efficient and reusable Kotlin code following MVVM architecture principles.\nEnsure performance, quality and responsiveness of applications across different screen sizes and Android versions.\nIdentify and fix bugs and bottlenecks; maintain code quality and organization.\nWork with backend developers to integrate RESTful APIs and resolve technical issues.\nCollaborate with UX/UI designers, testers and product teams to deliver seamless user experiences.\nParticipate in code reviews, testing and deployment, and keep learning new technologies with guidance from senior members.\nOther tasks as assigned by the Team Lead/Manager.\n\nYêu cầu ứng viên:\nKnowledge and Experience:\nFresher welcome: final-year students or recent graduates with a solid foundation in Kotlin for Android development (internship or up to 6 months of experience is a plus).\nHands-on experience building UIs with Jetpack Compose through personal, academic or internship projects (a demo app or GitHub repository to show is a plus).\nUnderstanding of MVVM architecture and basic Jetpack components (ViewModel, StateFlow/LiveData, Navigation).\nBasic knowledge of Kotlin Coroutines and Flow for asynchronous programming.\nFamiliarity with RESTful API integration; knowledge of Firebase or Google Analytics is a plus.\nBachelor's degree (or final-year student) in Computer Science, Information Systems or a related field.\nExperience with AI products/AI apps is a plus.\nNice to have: apps published on Google Play, or experience with Git workflows and code reviews.\nSkill on:\nComfortable with Kotlin, Android Studio, Git and modern Android development tooling.\nAble to debug and troubleshoot issues using Android Studio tools (Logcat, Profiler).\nGood English reading and writing skills (technical documents).\nStrong problem-solving, communication and teamwork skills.\nProactive, responsible and eager to learn.\nPatient and proactive when handling challenges and feedback.",
+    "skills": [
+      "Android",
+      "Github",
+      "Git",
+      "Restful Api",
+      "Kotlin",
+      "AI",
+      "MVVM"
+    ],
+    "matchedSkills": [
+      "AI",
+      "RESTful API"
+    ],
+    "missingSkills": [
+      "Kotlin"
+    ],
+    "matchScore": 42,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
+  },
+  {
     "id": "topdev-2142369",
     "externalId": "2142369",
     "platform": "topdev",
@@ -4592,7 +4571,7 @@
     "location": "Hồ Chí Minh",
     "workMode": "On-site",
     "salary": "Negotiable",
-    "postedAt": "3 days ago",
+    "postedAt": "4 days ago",
     "url": "https://saramin.vn/detail-jobs/data-engineer-at-datatyk-co-ltd-saramin-s-client-2142369",
     "description": "Level: Nhân viên | Kinh nghiệm: 1 year, 2 years | Kỹ năng: SQL, Python, Data Engineer\n\nMô tả công việc:\n1. Data Pipeline Development\nAssist in building and maintaining data ingestion and transformation pipelines\nSupport ETL / ELT processes from multiple data sources\nMonitor pipeline jobs and help troubleshoot data issues\n2. Data Platform \u0026 Storage\nSupport development on data platforms such as: Data warehouses / data lakes\nAssist with table design, schema changes, and performance optimization\nEnsure data consistency and reliability\n3. Cloud \u0026 Tooling Support\nWork with cloud data platforms (Azure / AWS – training provided)\nSupport CI/CD, scheduling, and automation for data workflows\nFollow coding standards and best practices\n4. Collaboration\nWork closely with Data Engineering and Data Analysts (to support reporting and dashboards)\nParticipate in requirement discussions and technical reviews\nDocument data pipelines and technical workflows\n5. Learning \u0026 Growth\nLearn modern data engineering tools and architectures\nGradually take ownership of small-to-medium data pipelines\nFollow guidance from Senior Data Engineers and Tech Leads\n\nYêu cầu ứng viên:\n1. Experience\n1 – 2 years of experience in Data Engineering or related roles\nFresh graduates with strong academic projects or internships are welcome\n2. Technical Foundation\nA solid technical foundation is essential for success in data engineering roles. Candidates should demonstrate the following core competencies:\nBasic Knowledge\n• SQL : Familiarity with writing queries, performing joins, and understanding basic optimization techniques.\n• Relational databases: Understanding how relational databases function and their role in data management.\nCore Concepts\n• ETL / data pipelines: Knowledge of Extract, Transform, Load processes and the architecture of data pipelines.\n• Data warehousing fundamentals: Awareness of data warehousing principles and their importance in storing and organizing large datasets.\nProgramming Skills\n• Basic programming knowledge: Experience with Python or similar programming languages to support data engineering tasks.\nNice to Have\n• Exposure to Cloud platforms (Azure / AWS) and Data tools (Airflow, dbt, Spark, etc.)\n• Basic understanding of analytics or AI data requirements\n3. Soft Skills\n• Logical thinking and problem-solving mindset\n• Willingness to learn and adapt to new technologies\n• Ability to work well in a team environment\n• Attention to detail and responsibility for data quality\n4. Education\n• Bachelor’s degree in Computer Science, Data Engineering, Information Systems , or related fields",
     "skills": [
@@ -4622,7 +4601,7 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "status": "new",
-    "fetchedAt": "2026-12-01T15:49:21.246287+07:00"
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
   },
   {
     "id": "vieclam24h-200985103",
@@ -4666,51 +4645,6 @@
     "status": "new",
     "queryUsed": "DevOps",
     "fetchedAt": "2026-12-01T15:49:18.177451+07:00"
-  },
-  {
-    "id": "topdev-2147762",
-    "externalId": "2147762",
-    "platform": "topdev",
-    "title": "Android Developer (Kotlin / Jetpack Compose)",
-    "company": "CÔNG TY CỔ PHẦN CÔNG NGHỆ AI XTECH",
-    "companyLogo": "https://assets.saramin.vn/images/2026/04/16/TopDev-z7731874553035_a0ed3c34c0512b1ea79fe65e22272325-1776329803.jpg",
-    "location": "Thành phố Thủ Đức, Hồ Chí Minh",
-    "workMode": "On-site",
-    "salary": "Negotiable",
-    "postedAt": "3 days ago",
-    "url": "https://saramin.vn/detail-jobs/android-developer-kotlin-jetpack-compose-cong-ty-co-phan-cong-nghe-ai-xtech-2147762",
-    "description": "Level: Mới tốt nghiệp | Kinh nghiệm: Not required | Kỹ năng: Android, Github, Git, Restful Api, Kotlin, AI, MVVM\n\nMô tả công việc:\nDesign, build and maintain Android UIs using Jetpack Compose as the primary UI toolkit.\nWrite clean, efficient and reusable Kotlin code following MVVM architecture principles.\nEnsure performance, quality and responsiveness of applications across different screen sizes and Android versions.\nIdentify and fix bugs and bottlenecks; maintain code quality and organization.\nWork with backend developers to integrate RESTful APIs and resolve technical issues.\nCollaborate with UX/UI designers, testers and product teams to deliver seamless user experiences.\nParticipate in code reviews, testing and deployment, and keep learning new technologies with guidance from senior members.\nOther tasks as assigned by the Team Lead/Manager.\n\nYêu cầu ứng viên:\nKnowledge and Experience:\nFresher welcome: final-year students or recent graduates with a solid foundation in Kotlin for Android development (internship or up to 6 months of experience is a plus).\nHands-on experience building UIs with Jetpack Compose through personal, academic or internship projects (a demo app or GitHub repository to show is a plus).\nUnderstanding of MVVM architecture and basic Jetpack components (ViewModel, StateFlow/LiveData, Navigation).\nBasic knowledge of Kotlin Coroutines and Flow for asynchronous programming.\nFamiliarity with RESTful API integration; knowledge of Firebase or Google Analytics is a plus.\nBachelor's degree (or final-year student) in Computer Science, Information Systems or a related field.\nExperience with AI products/AI apps is a plus.\nNice to have: apps published on Google Play, or experience with Git workflows and code reviews.\nSkill on:\nComfortable with Kotlin, Android Studio, Git and modern Android development tooling.\nAble to debug and troubleshoot issues using Android Studio tools (Logcat, Profiler).\nGood English reading and writing skills (technical documents).\nStrong problem-solving, communication and teamwork skills.\nProactive, responsible and eager to learn.\nPatient and proactive when handling challenges and feedback.",
-    "skills": [
-      "Android",
-      "Github",
-      "Git",
-      "Restful Api",
-      "Kotlin",
-      "AI",
-      "MVVM"
-    ],
-    "matchedSkills": [
-      "AI",
-      "RESTful API"
-    ],
-    "missingSkills": [
-      "Kotlin"
-    ],
-    "matchScore": 42,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:17.059391+07:00"
   },
   {
     "id": "itviec-backend-python-developer-flask-fastapi-sql-docker-globaltech-0755",
@@ -4865,7 +4799,7 @@
     ],
     "status": "new",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
   },
   {
     "id": "topcv-d940c98909c9",
@@ -5104,7 +5038,7 @@
     "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQHFOiI7YpzwOA/company-logo_100_100/company-logo_100_100/0/1630589737956?e=2147483647\u0026v=beta\u0026t=8kLApZwrghLXxjpaQSRQT4JK2lq4CJ0uCNevTIovfuU",
     "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
     "workMode": "Unknown",
-    "postedAt": "1 hour ago",
+    "postedAt": "18 hours ago",
     "url": "https://vn.linkedin.com/jobs/view/back-end-developer-good-english-communication-at-itr-vn-4496266742",
     "matchedSkills": null,
     "matchScore": 33,
@@ -5120,7 +5054,7 @@
     ],
     "status": "new",
     "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-01T15:49:24.829561+07:00"
+    "fetchedAt": "2026-12-02T01:45:54.056823848Z"
   },
   {
     "id": "linkedin-4488639882",
@@ -5147,7 +5081,60 @@
     ],
     "status": "new",
     "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
+  },
+  {
+    "id": "linkedin-4464222028",
+    "externalId": "4464222028",
+    "platform": "linkedin",
+    "title": "Medior Full Stack Software Engineer",
+    "company": "Haskoning",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFSI2kEtuvM0Q/company-logo_100_100/B4EZ8cnnR4KQAI-/0/1782891574653/haskoning_logo?e=2147483647\u0026v=beta\u0026t=wyQCpf4ck468LIj2vEekzLbbQ08bZWJLb0IRWb-REU4",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "2 weeks ago",
+    "url": "https://vn.linkedin.com/jobs/view/medior-full-stack-software-engineer-at-haskoning-4464222028",
+    "matchedSkills": null,
+    "matchScore": 33,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Fullstack",
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
+  },
+  {
+    "id": "linkedin-4490593499",
+    "externalId": "4490593499",
+    "platform": "linkedin",
+    "title": "Fullstack Developer",
+    "company": "AS White Global",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGW1lvPFyUZDQ/company-logo_100_100/company-logo_100_100/0/1630564199753/as_white_global_logo?e=2147483647\u0026v=beta\u0026t=hMLxfKDiRlKwDFdUjCLxhJv_2h5MimFqrP8qJJghr6U",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "2 weeks ago",
+    "url": "https://vn.linkedin.com/jobs/view/fullstack-developer-at-as-white-global-4490593499",
+    "matchedSkills": null,
+    "matchScore": 33,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "Fullstack",
+    "fetchedAt": "2026-12-02T01:45:46.900288583Z"
   },
   {
     "id": "vieclam24h-200997018",
@@ -5175,59 +5162,6 @@
     "status": "new",
     "queryUsed": "Frontend",
     "fetchedAt": "2026-12-01T15:49:17.453077+07:00"
-  },
-  {
-    "id": "linkedin-4490593499",
-    "externalId": "4490593499",
-    "platform": "linkedin",
-    "title": "Fullstack Developer",
-    "company": "AS White Global",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C510BAQGW1lvPFyUZDQ/company-logo_100_100/company-logo_100_100/0/1630564199753/as_white_global_logo?e=2147483647\u0026v=beta\u0026t=hMLxfKDiRlKwDFdUjCLxhJv_2h5MimFqrP8qJJghr6U",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "2 weeks ago",
-    "url": "https://vn.linkedin.com/jobs/view/fullstack-developer-at-as-white-global-4490593499",
-    "matchedSkills": null,
-    "matchScore": 33,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
-  },
-  {
-    "id": "linkedin-4464222028",
-    "externalId": "4464222028",
-    "platform": "linkedin",
-    "title": "Medior Full Stack Software Engineer",
-    "company": "Haskoning",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D4E0BAQFSI2kEtuvM0Q/company-logo_100_100/B4EZ8cnnR4KQAI-/0/1782891574653/haskoning_logo?e=2147483647\u0026v=beta\u0026t=wyQCpf4ck468LIj2vEekzLbbQ08bZWJLb0IRWb-REU4",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "2 weeks ago",
-    "url": "https://vn.linkedin.com/jobs/view/medior-full-stack-software-engineer-at-haskoning-4464222028",
-    "matchedSkills": null,
-    "matchScore": 33,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-01T15:49:16.807151+07:00"
   },
   {
     "id": "topcv-a7843d1084e0",
@@ -5729,7 +5663,7 @@
     "location": "Quận 1, Hồ Chí Minh",
     "workMode": "On-site",
     "salary": "Negotiable",
-    "postedAt": "1 week ago",
+    "postedAt": "6 hours ago",
     "url": "https://saramin.vn/detail-jobs/fresher-junior-php-developer-datanext-2142772",
     "description": "Level: Nhân viên, Mới tốt nghiệp | Kinh nghiệm: 2 years | Kỹ năng: PHP, JavaScript, Angular\n\nMô tả công việc:\n• Bạn sẽ tham gia vào việc phát triển và duy trì các dịch vụ của chính chúng tôi\n• Phát triển các dự án mới tại Nhật Bản\n• Phát triển Back-end, Front Web\n• Định nghĩa yêu cầu / thiết kế / phát triển Back-end / bảo trì / vận hành, v.v\n\nYêu cầu ứng viên:\n1. Yêu cầu kỹ thuật\nCó kiến thức và kinh nghiệm phát triển ứng dụng Web với PHP (Laravel), JavaScript (Vue.js, Angular).\nCó kiến thức về WordPress.\nCó hiểu biết về Git, AWS, MySQL, Docker.\nCó khả năng phân tích vấn đề, tư duy logic và chủ động tìm kiếm giải pháp.\nCó tinh thần học hỏi, làm việc nhóm và trách nhiệm với công việc.\n2. Yêu cầu tiếng Nhật – BẮT BUỘC\nCó khả năng sử dụng tiếng Nhật ở trình độ tương đương JLPT N5 trở lên .\nCó thể hiểu và sử dụng các từ vựng, mẫu câu tiếng Nhật cơ bản trong giao tiếp hằng ngày và công việc.\nKhông bắt buộc có chứng chỉ JLPT, năng lực thực tế sẽ được đánh giá trong quá trình phỏng vấn.\nCó tinh thần chủ động học tập và nâng cao năng lực tiếng Nhật để làm việc với đội ngũ Nhật Bản.\n3. Khả năng ứng dụng AI trong công việc – BẮT BUỘC\nBiết sử dụng và ứng dụng các công cụ AI vào công việc phát triển phần mềm.\nCó khả năng tận dụng AI để hỗ trợ viết code, phân tích lỗi, debug, refactor, viết tài liệu kỹ thuật và tìm kiếm giải pháp.\nBiết cách đặt câu hỏi (prompt), đánh giá, kiểm tra và điều chỉnh kết quả do AI tạo ra thay vì phụ thuộc hoàn toàn vào AI.\nChủ động tìm hiểu và áp dụng các công cụ, phương pháp AI mới nhằm nâng cao năng suất và chất lượng công việc.\nCó ý thức bảo mật thông tin, mã nguồn và dữ liệu của công ty khi sử dụng công cụ AI.\n4. Ngoại ngữ khác\nTiếng Anh: Có khả năng đọc hiểu tài liệu kỹ thuật và viết nội dung cơ bản.\nƯU TIÊN\nĐã từng sử dụng các công cụ hỗ trợ lập trình bằng AI như ChatGPT, Claude Code, GitHub Copilot, Cursor hoặc tương đương.\nCó kinh nghiệm áp dụng AI vào dự án thực tế, học tập hoặc dự án cá nhân.\nCó khả năng sử dụng tiếng Nhật từ N4 trở lên.\nƯu tiên ứng viên gửi CV bằng tiếng Nhật hoặc tiếng Anh.",
     "skills": [
@@ -5764,7 +5698,7 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "status": "new",
-    "fetchedAt": "2026-12-01T15:49:21.246287+07:00"
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
   },
   {
     "id": "itviec-fresher-software-developer-japanese-n3-nec-vietnam-0715",
@@ -6043,7 +5977,59 @@
     ],
     "status": "new",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-01T15:49:23.658958+07:00"
+    "fetchedAt": "2026-12-02T01:45:51.818138388Z"
+  },
+  {
+    "id": "linkedin-4486698535",
+    "externalId": "4486698535",
+    "platform": "linkedin",
+    "title": "Cloud App Engineer",
+    "company": "ASSA ABLOY Group",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQHlKIcJ3xmy5Q/company-logo_100_100/B4DZzhOYRhGoAQ-/0/1773305169424/assaabloy_logo?e=2147483647\u0026v=beta\u0026t=ncgZuehEBy5EFbO4tSuTtJCbblPq3kYlsRMqmvET9CQ",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 day ago",
+    "url": "https://vn.linkedin.com/jobs/view/cloud-app-engineer-at-assa-abloy-group-4486698535",
+    "matchedSkills": null,
+    "matchScore": 20,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "NestJS",
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
+  },
+  {
+    "id": "linkedin-4490296068",
+    "externalId": "4490296068",
+    "platform": "linkedin",
+    "title": "[HCMC] Cloud APP Engineer",
+    "company": "Manpower Vietnam",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEACmr1HQP3nQ/company-logo_100_100/B56ZcWTxsqHEAU-/0/1748425973114/manpowervn_logo?e=2147483647\u0026v=beta\u0026t=LU3zCMrYiPpgUepR89LiiGI0qZYeM7gH5mHmFlqQWxg",
+    "location": "Ho Chi Minh City Metropolitan Area",
+    "workMode": "Unknown",
+    "postedAt": "2 weeks ago",
+    "url": "https://vn.linkedin.com/jobs/view/hcmc-cloud-app-engineer-at-manpower-vietnam-4490296068",
+    "matchedSkills": null,
+    "matchScore": 20,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "new",
+    "queryUsed": "NestJS",
+    "fetchedAt": "2026-12-02T01:45:48.07466005Z"
   },
   {
     "id": "itviec-mid-sr-java-developer-english-required-up-to-3200-rakuten-fintech-vietnam-co-ltd-4700",
@@ -6082,58 +6068,6 @@
     "status": "new",
     "queryUsed": "Senior Backend",
     "fetchedAt": "2026-12-01T15:49:23.5297+07:00"
-  },
-  {
-    "id": "linkedin-4486698535",
-    "externalId": "4486698535",
-    "platform": "linkedin",
-    "title": "Cloud App Engineer",
-    "company": "ASSA ABLOY Group",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQHlKIcJ3xmy5Q/company-logo_100_100/B4DZzhOYRhGoAQ-/0/1773305169424/assaabloy_logo?e=2147483647\u0026v=beta\u0026t=ncgZuehEBy5EFbO4tSuTtJCbblPq3kYlsRMqmvET9CQ",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "21 hours ago",
-    "url": "https://vn.linkedin.com/jobs/view/cloud-app-engineer-at-assa-abloy-group-4486698535",
-    "matchedSkills": null,
-    "matchScore": 20,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
-  },
-  {
-    "id": "linkedin-4490296068",
-    "externalId": "4490296068",
-    "platform": "linkedin",
-    "title": "[HCMC] Cloud APP Engineer",
-    "company": "Manpower Vietnam",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQEACmr1HQP3nQ/company-logo_100_100/B56ZcWTxsqHEAU-/0/1748425973114/manpowervn_logo?e=2147483647\u0026v=beta\u0026t=LU3zCMrYiPpgUepR89LiiGI0qZYeM7gH5mHmFlqQWxg",
-    "location": "Ho Chi Minh City Metropolitan Area",
-    "workMode": "Unknown",
-    "postedAt": "2 weeks ago",
-    "url": "https://vn.linkedin.com/jobs/view/hcmc-cloud-app-engineer-at-manpower-vietnam-4490296068",
-    "matchedSkills": null,
-    "matchScore": 20,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-01T15:49:22.41494+07:00"
   },
   {
     "id": "vieclam24h-200995685",
@@ -6331,6 +6265,40 @@
     "fetchedAt": "2026-11-17T18:22:03.757595+07:00"
   },
   {
+    "id": "linkedin-4462515204",
+    "externalId": "4462515204",
+    "platform": "linkedin",
+    "title": "(Senior) Backend Engineer (.NET + Azure) - ID193",
+    "company": "CODE LEAP",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQEIax0slIhMWA/company-logo_100_100/company-logo_100_100/0/1630651373168/codeleapag_logo?e=2147483647\u0026v=beta\u0026t=MnUR1wUTQu76AcV5s7ouwKVg_jllMKCr23P-z23kx7Y",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "2 months ago",
+    "url": "https://vn.linkedin.com/jobs/view/senior-backend-engineer-net-%2B-azure-id193-at-code-leap-4462515204",
+    "matchedSkills": [
+      "Azure"
+    ],
+    "missingSkills": [
+      ".NET"
+    ],
+    "matchScore": 17,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Busk 3PL Logistics \u0026 Kumho Electric BEMS IoT"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)",
+      "Công nghệ chính không phải Go/Node.js/AI trong CV"
+    ],
+    "status": "new",
+    "queryUsed": "Senior Backend",
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
+  },
+  {
     "id": "linkedin-4408635525",
     "externalId": "4408635525",
     "platform": "linkedin",
@@ -6363,41 +6331,7 @@
     ],
     "status": "new",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
-  },
-  {
-    "id": "linkedin-4462515204",
-    "externalId": "4462515204",
-    "platform": "linkedin",
-    "title": "(Senior) Backend Engineer (.NET + Azure) - ID193",
-    "company": "CODE LEAP",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C4E0BAQEIax0slIhMWA/company-logo_100_100/company-logo_100_100/0/1630651373168/codeleapag_logo?e=2147483647\u0026v=beta\u0026t=MnUR1wUTQu76AcV5s7ouwKVg_jllMKCr23P-z23kx7Y",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "2 months ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-backend-engineer-net-%2B-azure-id193-at-code-leap-4462515204",
-    "matchedSkills": [
-      "Azure"
-    ],
-    "missingSkills": [
-      ".NET"
-    ],
-    "matchScore": 17,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Busk 3PL Logistics \u0026 Kumho Electric BEMS IoT"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)",
-      "Công nghệ chính không phải Go/Node.js/AI trong CV"
-    ],
-    "status": "new",
-    "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-01T15:49:27.931458+07:00"
+    "fetchedAt": "2026-12-02T01:45:52.952737093Z"
   },
   {
     "id": "vieclam24h-201000536",
@@ -6514,6 +6448,77 @@
     "fetchedAt": "2026-12-01T15:49:20.745842+07:00"
   },
   {
+    "id": "topdev-2147004",
+    "externalId": "2147004",
+    "platform": "topdev",
+    "title": "ERP Application Developer",
+    "company": "ILA Vietnam",
+    "companyLogo": "https://assets.saramin.vn/images/2021/01/04/ila-viet-nam-logo-PhuongThiThuHoang-Z7dtC.png",
+    "location": "Thành phố Thủ Đức, Hồ Chí Minh",
+    "workMode": "On-site",
+    "salary": "Negotiable",
+    "postedAt": "5 days ago",
+    "url": "https://saramin.vn/detail-jobs/erp-application-developer-ila-vietnam-2147004",
+    "description": "Level: Chuyên viên | Kinh nghiệm: 2 years | Kỹ năng: PHP, C#, .NET\n\nMô tả công việc:\nUse MS SQL and related technologies to maintain and customize Microsoft Dynamics installations\nCollaborate with other Developers, Project Managers, Business Partners, End Users to identify, troubleshoot and implement solutions\nConduct unit testing and debugging along with system and integration testing\nProduce technical specifications and software design documents\nDevelop and support interfaces/integrations between Dynamics AX 2012 ERP and related in-house or external business systems\nProvide technical solution to troubleshoot issues\nWilling to upskill/ use different framework if required\n\nYêu cầu ứng viên:\nQualifications\n• Must have University degree in Information Technology / Management Information Systems or equivalent\n• Minimum 2 years of working experience in design and development of Microsoft Dynamics AX 2012 components (or D365 is optional).\n• Preferred experience:\n• 1+ years strong .Net / C#\n• 1+ years working on APIs and integration between multiple systems\n• 1 year working with X++ programming language\n• PHP and/or Python is an added advantage\nSkills: Good planning and communication skills\nLanguage: Vietnamese \u0026 English\nSoft skills: Good problem solving, teamwork skill\nOther requirements\n• Team player\n• Proactive\n• Independent",
+    "skills": [
+      "PHP",
+      "C#",
+      ".NET"
+    ],
+    "matchedSkills": null,
+    "missingSkills": [
+      "Python",
+      "C#",
+      ".NET",
+      "PHP"
+    ],
+    "matchScore": 5,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)",
+      "Công nghệ chính không phải Go/Node.js/AI trong CV"
+    ],
+    "status": "new",
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
+  },
+  {
+    "id": "topdev-2147525",
+    "externalId": "2147525",
+    "platform": "topdev",
+    "title": "Cobol Developer (English speaking)",
+    "company": "CÔNG TY TNHH CAPGEMINI VIỆT NAM",
+    "companyLogo": "https://assets.saramin.vn/images/2026/08/25/Saramin-Anh-chup-man-hinh-2026-08-25-085256-1787623272.png",
+    "location": "Quận Phú Nhuận, Hồ Chí Minh",
+    "workMode": "On-site",
+    "salary": "Negotiable",
+    "postedAt": "2 days ago",
+    "url": "https://saramin.vn/detail-jobs/cobol-developer-english-speaking-cong-ty-tnhh-capgemini-viet-nam-2147525",
+    "description": "Level: Chuyên viên cấp cao | Kinh nghiệm: 5 years | Kỹ năng: Software Developer, COBOL\n\nMô tả công việc:\nWorks with members of the development team and is responsible development, and implementation ofsoftware applications.\nReport directly to the Project Manager/Team Leader\nWork with project team members and support functions\nEnsure to meeting the development goal and deadline.\nDevelop software\nWrite design/implementation documentation\nParticipate in design/code reviews\nCreate, test, maintain and troubleshoot software\nCreate prototype/test applications\nWork with members of project teams to ensure specifications are satisfied\n\nYêu cầu ứng viên:\nBachelor Degree in Computer Science/ related degree with at least 5 year of working experience in Cobol\nAble to communicate in English is mandatory, experience in French is a plus",
+    "skills": [
+      "Software Developer",
+      "COBOL"
+    ],
+    "matchedSkills": null,
+    "matchScore": 5,
+    "matchLevel": "low",
+    "recommendedTrack": "Software Engineering (Tham khảo)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)",
+      "Công nghệ chính không phải Go/Node.js/AI trong CV"
+    ],
+    "status": "new",
+    "fetchedAt": "2026-12-02T01:45:50.827620729Z"
+  },
+  {
     "id": "itviec-backend-net-developer-cv-phat-trien-ung-dung-noi-bo-hdbank-1756",
     "externalId": "backend-net-developer-cv-phat-trien-ung-dung-noi-bo-hdbank-1756",
     "platform": "itviec",
@@ -6549,45 +6554,6 @@
     "status": "new",
     "queryUsed": "Senior Backend",
     "fetchedAt": "2026-12-01T15:49:23.5297+07:00"
-  },
-  {
-    "id": "topdev-2147004",
-    "externalId": "2147004",
-    "platform": "topdev",
-    "title": "ERP Application Developer",
-    "company": "ILA Vietnam",
-    "companyLogo": "https://assets.saramin.vn/images/2021/01/04/ila-viet-nam-logo-PhuongThiThuHoang-Z7dtC.png",
-    "location": "Thành phố Thủ Đức, Hồ Chí Minh",
-    "workMode": "On-site",
-    "salary": "Negotiable",
-    "postedAt": "4 days ago",
-    "url": "https://saramin.vn/detail-jobs/erp-application-developer-ila-vietnam-2147004",
-    "description": "Level: Chuyên viên | Kinh nghiệm: 2 years | Kỹ năng: PHP, C#, .NET\n\nMô tả công việc:\nUse MS SQL and related technologies to maintain and customize Microsoft Dynamics installations\nCollaborate with other Developers, Project Managers, Business Partners, End Users to identify, troubleshoot and implement solutions\nConduct unit testing and debugging along with system and integration testing\nProduce technical specifications and software design documents\nDevelop and support interfaces/integrations between Dynamics AX 2012 ERP and related in-house or external business systems\nProvide technical solution to troubleshoot issues\nWilling to upskill/ use different framework if required\n\nYêu cầu ứng viên:\nQualifications\n• Must have University degree in Information Technology / Management Information Systems or equivalent\n• Minimum 2 years of working experience in design and development of Microsoft Dynamics AX 2012 components (or D365 is optional).\n• Preferred experience:\n• 1+ years strong .Net / C#\n• 1+ years working on APIs and integration between multiple systems\n• 1 year working with X++ programming language\n• PHP and/or Python is an added advantage\nSkills: Good planning and communication skills\nLanguage: Vietnamese \u0026 English\nSoft skills: Good problem solving, teamwork skill\nOther requirements\n• Team player\n• Proactive\n• Independent",
-    "skills": [
-      "PHP",
-      "C#",
-      ".NET"
-    ],
-    "matchedSkills": null,
-    "missingSkills": [
-      "Python",
-      "C#",
-      ".NET",
-      "PHP"
-    ],
-    "matchScore": 5,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)",
-      "Công nghệ chính không phải Go/Node.js/AI trong CV"
-    ],
-    "status": "new",
-    "fetchedAt": "2026-12-01T15:49:21.246287+07:00"
   },
   {
     "id": "itviec-middle-software-developer-net-angular-savills-vietnam-3820",
@@ -6727,39 +6693,6 @@
     "status": "new",
     "queryUsed": "Developer",
     "fetchedAt": "2026-12-01T15:49:17.512953+07:00"
-  },
-  {
-    "id": "topdev-2147525",
-    "externalId": "2147525",
-    "platform": "topdev",
-    "title": "Cobol Developer (English speaking)",
-    "company": "CÔNG TY TNHH CAPGEMINI VIỆT NAM",
-    "companyLogo": "https://assets.saramin.vn/images/2026/08/25/Saramin-Anh-chup-man-hinh-2026-08-25-085256-1787623272.png",
-    "location": "Quận Phú Nhuận, Hồ Chí Minh",
-    "workMode": "On-site",
-    "salary": "Negotiable",
-    "postedAt": "1 day ago",
-    "url": "https://saramin.vn/detail-jobs/cobol-developer-english-speaking-cong-ty-tnhh-capgemini-viet-nam-2147525",
-    "description": "Level: Chuyên viên cấp cao | Kinh nghiệm: 5 years | Kỹ năng: Software Developer, COBOL\n\nMô tả công việc:\nWorks with members of the development team and is responsible development, and implementation ofsoftware applications.\nReport directly to the Project Manager/Team Leader\nWork with project team members and support functions\nEnsure to meeting the development goal and deadline.\nDevelop software\nWrite design/implementation documentation\nParticipate in design/code reviews\nCreate, test, maintain and troubleshoot software\nCreate prototype/test applications\nWork with members of project teams to ensure specifications are satisfied\n\nYêu cầu ứng viên:\nBachelor Degree in Computer Science/ related degree with at least 5 year of working experience in Cobol\nAble to communicate in English is mandatory, experience in French is a plus",
-    "skills": [
-      "Software Developer",
-      "COBOL"
-    ],
-    "matchedSkills": null,
-    "matchScore": 5,
-    "matchLevel": "low",
-    "recommendedTrack": "Software Engineering (Tham khảo)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS \u0026 Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)",
-      "Công nghệ chính không phải Go/Node.js/AI trong CV"
-    ],
-    "status": "new",
-    "queryUsed": "Software",
-    "fetchedAt": "2026-12-01T15:49:17.38328+07:00"
   },
   {
     "id": "topcv-fb9d0c33e121",
