@@ -1062,6 +1062,7 @@ const PLATFORM_LABELS = {
   threads: "Threads",
   facebook: "Facebook",
   zalo: "Zalo",
+  email: "Email trực tiếp",
 };
 
 const STATUS_OPTIONS = [
