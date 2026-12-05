@@ -366,9 +366,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-02T16:01:40.832341+07:00"
+    "fetchedAt": "2026-12-02T16:01:40.832341+07:00",
+    "appliedAt": "2026-12-05T10:07:04Z",
+    "notes": "Applied via ViecLam24h (English CV) on 05/12/2026 — verified via Gmail"
   },
   {
     "id": "topdev-2149416",
@@ -1731,42 +1733,6 @@
     "fetchedAt": "2026-12-02T16:01:44.479079+07:00"
   },
   {
-    "id": "topcv-a2c2e846d892",
-    "platform": "topcv",
-    "title": "AI Engineer (Python/Go/C/C++ Backend & AI Agents)",
-    "company": "Công ty Cổ phần Atomi Digital",
-    "location": "Hồ Chí Minh",
-    "workMode": "Unknown",
-    "salary": "25 - 40 triệu",
-    "postedAt": "Vừa nhập (17/11 18:20)",
-    "url": "https://www.topcv.vn/viec-lam/ai-engineer-python-go-c-c-backend-ai-agents/2337640.html",
-    "description": "AI Engineer (Python/Go/C/C++ Backend & AI Agents) Công ty Cổ phần Atomi Digital 25 - 40 triệu Hồ Chí Minh 3 năm",
-    "matchedSkills": [
-      "AI",
-      "Golang"
-    ],
-    "missingSkills": [
-      "Python",
-      "C++"
-    ],
-    "matchScore": 65,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Pulse-SDMS & Pulseim Enterprise Messaging"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "fetchedAt": "2026-11-17T18:20:54.310205+07:00"
-  },
-  {
     "id": "itviec-senior-fullstack-engineer-php-nextjs-propnex-5004",
     "externalId": "senior-fullstack-engineer-php-nextjs-propnex-5004",
     "platform": "itviec",
@@ -1966,9 +1932,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-05T06:55:00.440154619Z"
+    "fetchedAt": "2026-12-05T06:55:00.440154619Z",
+    "appliedAt": "2026-12-05T10:11:25Z",
+    "notes": "Applied via kake.co (English CV) on 05/12/2026 — verified via Gmail"
   },
   {
     "id": "linkedin-4490853653",
@@ -2416,9 +2384,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Golang",
-    "fetchedAt": "2026-12-05T06:55:01.552743383Z"
+    "fetchedAt": "2026-12-05T06:55:01.552743383Z",
+    "appliedAt": "2026-12-05T10:17:31Z",
+    "notes": "Applied via LinkedIn Easy Apply (English CV) on 05/12/2026 — verified via Gmail"
   },
   {
     "id": "linkedin-4495688356",
@@ -2512,9 +2482,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-05T06:54:57.828396913Z"
+    "fetchedAt": "2026-12-05T06:54:57.828396913Z",
+    "appliedAt": "2026-12-05T10:31:00Z",
+    "notes": "Applied via LinkedIn Easy Apply (English CV) on 05/12/2026 — verified via Gmail"
   },
   {
     "id": "linkedin-4484369381",
@@ -2582,9 +2554,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-05T06:54:57.828396913Z"
+    "fetchedAt": "2026-12-05T06:54:57.828396913Z",
+    "appliedAt": "2026-12-05T10:31:00Z",
+    "notes": "Same Senior Backend Golang/Java/Scala role @ Ban Vien Corporation — applied via LinkedIn Easy Apply on 05/12/2026"
   },
   {
     "id": "itviec-senior-fullstack-engineer-itviec-recruitment-consulting-1246",
@@ -2755,36 +2729,6 @@
     "status": "new",
     "queryUsed": "Senior Backend",
     "fetchedAt": "2026-12-02T16:01:44.479079+07:00"
-  },
-  {
-    "id": "topcv-4a4e60b4c257",
-    "platform": "topcv",
-    "title": "Golang Lead",
-    "company": "CÔNG TY CỔ PHẦN PAYTECH",
-    "location": "Hồ Chí Minh, Hà Nội",
-    "workMode": "Unknown",
-    "salary": "Tới 55 triệu",
-    "postedAt": "Vừa nhập (17/11 18:20)",
-    "url": "https://www.topcv.vn/viec-lam/golang-lead/2342125.html",
-    "description": "Golang Lead CÔNG TY CỔ PHẦN PAYTECH Tới 55 triệu Hồ Chí Minh, Hà Nội Trên 5 năm",
-    "matchedSkills": [
-      "Golang"
-    ],
-    "matchScore": 55,
-    "matchLevel": "medium",
-    "recommendedTrack": "Backend Golang & Microservices",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "RMN — Retail Media Network Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "new",
-    "fetchedAt": "2026-11-17T18:20:54.310011+07:00"
   },
   {
     "id": "topdev-2143258",
@@ -3744,9 +3688,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Golang",
-    "fetchedAt": "2026-12-05T06:55:01.552743383Z"
+    "fetchedAt": "2026-12-05T06:55:01.552743383Z",
+    "appliedAt": "2026-12-05T10:36:32Z",
+    "notes": "Applied via LinkedIn Easy Apply (English CV) on 05/12/2026 — verified via Gmail"
   },
   {
     "id": "linkedin-4492393185",
@@ -3774,9 +3720,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Golang",
-    "fetchedAt": "2026-12-05T06:55:01.552743383Z"
+    "fetchedAt": "2026-12-05T06:55:01.552743383Z",
+    "appliedAt": "2026-12-05T10:25:49Z",
+    "notes": "Applied via LinkedIn Easy Apply (English CV) on 05/12/2026 — verified via Gmail"
   },
   {
     "id": "linkedin-4492486001",
@@ -4149,9 +4097,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-05T06:55:00.440154619Z"
+    "fetchedAt": "2026-12-05T06:55:00.440154619Z",
+    "appliedAt": "2026-12-05T10:58:05Z",
+    "notes": "Applied via Trusting Social Trakstar (English CV) on 05/12/2026 — verified via Gmail"
   },
   {
     "id": "linkedin-4466121826",
@@ -4267,9 +4217,11 @@
       "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-05T06:54:57.828396913Z"
+    "fetchedAt": "2026-12-05T06:54:57.828396913Z",
+    "appliedAt": "2026-12-05T10:39:43Z",
+    "notes": "Applied via LinkedIn Easy Apply (English CV) on 05/12/2026 — verified via Gmail"
   },
   {
     "id": "linkedin-4497392784",
