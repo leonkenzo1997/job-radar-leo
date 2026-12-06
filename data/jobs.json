@@ -6610,5 +6610,181 @@
     "fetchedAt": "2026-12-06T13:05:00Z",
     "appliedAt": "2026-12-06T13:05:00Z",
     "notes": "Applied via LinkedIn Easy Apply (English CV, ~95% fit: TypeScript/Node.js/Golang/React/Next.js/AI) on 06/12/2026"
+  },
+  {
+    "id": "linkedin-4496339462",
+    "externalId": "4496339462",
+    "platform": "linkedin",
+    "title": "Fullstack Developer Consultant",
+    "company": "Thoughtworks",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Hybrid",
+    "salary": "Negotiable",
+    "postedAt": "06/12/2026",
+    "url": "https://www.linkedin.com/jobs/view/4496339462/",
+    "description": "",
+    "skills": [
+      "Node.js",
+      "ReactJS",
+      "TypeScript",
+      "TDD",
+      "CI/CD",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "matchedSkills": [
+      "Node.js",
+      "ReactJS",
+      "TypeScript",
+      "TDD",
+      "CI/CD",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "matchScore": 90,
+    "matchLevel": "high",
+    "recommendedTrack": "Backend / Fullstack / AI-Native (Go / NodeJS)",
+    "matchReasons": [
+      "Trùng khớp Core Backend/Fullstack/AI-Native (Golang / Node.js / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "applied",
+    "queryUsed": "Wave-5 Live Apply",
+    "fetchedAt": "2026-12-06T13:36:00Z",
+    "appliedAt": "2026-12-06T13:36:00Z",
+    "notes": "Applied via Thoughtworks Ashby ATS (English CV, ~90% fit) on 06/12/2026"
+  },
+  {
+    "id": "linkedin-4495020563",
+    "externalId": "4495020563",
+    "platform": "linkedin",
+    "title": "Backend Developer",
+    "company": "Gtemas",
+    "location": "Vietnam (Remote-first)",
+    "workMode": "Remote",
+    "salary": "Negotiable",
+    "postedAt": "06/12/2026",
+    "url": "https://gtemas.com/careers/backend-developer",
+    "description": "",
+    "skills": [
+      "Golang",
+      "Node.js",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "Kafka",
+      "Docker",
+      "Kubernetes",
+      "AWS"
+    ],
+    "matchedSkills": [
+      "Golang",
+      "Node.js",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "Kafka",
+      "Docker",
+      "Kubernetes",
+      "AWS"
+    ],
+    "matchScore": 88,
+    "matchLevel": "high",
+    "recommendedTrack": "Backend / Fullstack / AI-Native (Go / NodeJS)",
+    "matchReasons": [
+      "Trùng khớp Core Backend/Fullstack/AI-Native (Golang / Node.js / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "applied",
+    "queryUsed": "Wave-5 Live Apply",
+    "fetchedAt": "2026-12-06T14:00:00Z",
+    "appliedAt": "2026-12-06T14:00:00Z",
+    "notes": "Applied directly via gtemas.com (English CV & Cover Letter, HTTP 201 verified) on 06/12/2026"
+  },
+  {
+    "id": "vieclam24h-201010931",
+    "externalId": "201010931",
+    "platform": "vieclam24h",
+    "title": "Ai Native Developer (Ai Assisted Coding)",
+    "company": "Công Ty TNHH Hòa Kiến Nhân",
+    "location": "TP.HCM (Thủ Đức / Q2)",
+    "workMode": "On-site",
+    "salary": "Thoả thuận",
+    "postedAt": "06/12/2026",
+    "url": "https://vieclam24h.vn/it-phan-mem/ai-native-developer-ai-assisted-coding-c8p210000187id201010931.html",
+    "description": "",
+    "skills": [
+      "Node.js",
+      "TypeScript",
+      "Golang",
+      "AI-Native",
+      "LLM",
+      "Fullstack"
+    ],
+    "matchedSkills": [
+      "Node.js",
+      "TypeScript",
+      "Golang",
+      "AI-Native",
+      "LLM",
+      "Fullstack"
+    ],
+    "matchScore": 95,
+    "matchLevel": "high",
+    "recommendedTrack": "Backend / Fullstack / AI-Native (Go / NodeJS)",
+    "matchReasons": [
+      "Trùng khớp Core Backend/Fullstack/AI-Native (Golang / Node.js / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "applied",
+    "queryUsed": "Wave-5 Live Apply",
+    "fetchedAt": "2026-12-06T14:07:00Z",
+    "appliedAt": "2026-12-06T14:07:00Z",
+    "notes": "Applied via ViecLam24h (English CV, ~95% fit) on 06/12/2026"
+  },
+  {
+    "id": "vieclam24h-201009644",
+    "externalId": "201009644",
+    "platform": "vieclam24h",
+    "title": "Trưởng Nhóm Kỹ Thuật Kiêm Kiến Trúc Sư Hệ Thống (Tech Lead / Solution Architect)",
+    "company": "Công Ty Cổ Phần Saigon Futures",
+    "location": "TP.HCM (Q3)",
+    "workMode": "On-site",
+    "salary": "25 - 30 triệu",
+    "postedAt": "06/12/2026",
+    "url": "https://vieclam24h.vn/it-phan-mem/truong-nhom-ky-thuat-kiem-kien-truc-su-he-thong-tech-lead-solution-architect-c8p210000187id201009644.html",
+    "description": "",
+    "skills": [
+      "Tech Lead",
+      "Solution Architecture",
+      "Node.js",
+      "Golang",
+      "Microservices",
+      "Cloud"
+    ],
+    "matchedSkills": [
+      "Tech Lead",
+      "Solution Architecture",
+      "Node.js",
+      "Golang",
+      "Microservices",
+      "Cloud"
+    ],
+    "matchScore": 90,
+    "matchLevel": "high",
+    "recommendedTrack": "Backend / Fullstack / AI-Native (Go / NodeJS)",
+    "matchReasons": [
+      "Trùng khớp Core Backend/Fullstack/AI-Native (Golang / Node.js / TypeScript)",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "applied",
+    "queryUsed": "Wave-5 Live Apply",
+    "fetchedAt": "2026-12-06T14:09:00Z",
+    "appliedAt": "2026-12-06T14:09:00Z",
+    "notes": "Applied via ViecLam24h (English CV, ~90% fit) on 06/12/2026"
   }
 ]
