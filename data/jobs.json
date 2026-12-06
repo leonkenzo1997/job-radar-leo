@@ -6564,5 +6564,51 @@
     "fetchedAt": "2026-12-06T10:55:00Z",
     "appliedAt": "2026-12-06T10:55:00Z",
     "notes": "Applied via LinkedIn Easy Apply (English CV, ~85% fit) on 06/12/2026"
+  },
+  {
+    "id": "linkedin-4494592798",
+    "externalId": "4494592798",
+    "platform": "linkedin",
+    "title": "(HN/ HCM) Senior Fullstack Engineer (AI)",
+    "company": "Crossian",
+    "location": "Ho Chi Minh City, Vietnam (HN / HCM)",
+    "workMode": "On-site",
+    "postedAt": "06/12/2026",
+    "url": "https://www.linkedin.com/jobs/view/4494592798/",
+    "description": "",
+    "skills": [
+      "TypeScript",
+      "Node.js",
+      "Golang",
+      "React",
+      "Next.js",
+      "AI/LLM",
+      "PostgreSQL",
+      "Redis",
+      "MongoDB"
+    ],
+    "matchedSkills": [
+      "TypeScript",
+      "Node.js",
+      "Golang",
+      "React",
+      "Next.js",
+      "AI/LLM",
+      "PostgreSQL",
+      "Redis",
+      "MongoDB"
+    ],
+    "matchScore": 95,
+    "matchLevel": "high",
+    "recommendedTrack": "Fullstack AI (NodeJS / Golang / React / LLM)",
+    "matchReasons": [
+      "Trùng khớp toàn diện Node.js + Golang + TypeScript + React/Next.js + AI/LLM",
+      "Phù hợp địa điểm làm việc (TP.HCM)"
+    ],
+    "status": "applied",
+    "queryUsed": "LinkedIn Live Easy Apply",
+    "fetchedAt": "2026-12-06T13:05:00Z",
+    "appliedAt": "2026-12-06T13:05:00Z",
+    "notes": "Applied via LinkedIn Easy Apply (English CV, ~95% fit: TypeScript/Node.js/Golang/React/Next.js/AI) on 06/12/2026"
   }
 ]
