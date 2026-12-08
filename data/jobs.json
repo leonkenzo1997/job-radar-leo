@@ -3297,8 +3297,8 @@
     "matchedSkills": [
       "AI"
     ],
-    "matchScore": 53,
-    "matchLevel": "medium",
+    "matchScore": 75,
+    "matchLevel": "high",
     "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
     "recommendedProjects": [
       "COSMO8 — In-Store AI Skin Curator Platform",
@@ -3310,9 +3310,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "saved",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-08T01:38:20.787775963Z"
+    "fetchedAt": "2026-12-08T01:38:20.787775963Z",
+    "description": "Company: Ernst & Young Vietnam Limited (EY Vietnam)\nTitle: Senior AI Engineer | HCMC Office\nATS: vietnamworks\nLocation: Ho Chi Minh City, Vietnam\nSalary: Thương lượng\nURL: https://www.vietnamworks.com/senior-ai-engineer-hcmc-office-1795669842233387524-2135248-jv\n\nAbout Us\nAt EY, our purpose is to build a better working world by helping organizations solve their most complex challenges. We bring together exceptional people, advanced technology, and deep industry experience to deliver long-term value. We are a technology-driven professional services organization providing consulting solutions across Data & AI, Technology Transformation, Business Consulting, and...\n\nRequirements:\n• Bachelor's degree in Computer Science, Software Engineering, AI, Data Science, or a related field.\n• 3+ years of professional experience in AI, machine learning, data science, or AI-focused software engineering, with production delivery experience.\n• Hands-on experience building generative AI, RAG, conversational AI, or AI agent applications.\n• Strong experience with Microsoft Azure AI services or...",
+    "notes": "[BLOCKER - 2026-12-08] NEED_LOGIN + BROWSER_TOOL_UNAVAILABLE (VietnamWorks 2135248: https://www.vietnamworks.com/senior-ai-engineer-hcmc-office-1795669842233387524-2135248-jv ; built-in webview_browser requires open Hub window; tab opened in Chrome) | Tailored CV Ready: /Users/truongtangquang/Documents/CV/cv-tailored/ey-vietnam-senior-ai-engineer-2135248.pdf (ai-native, 2p verified) | Expected: 25M-40M VND Net (30000000 numeric), 30 days notice"
   },
   {
     "id": "linkedin-4487200374",
@@ -7355,10 +7357,11 @@
     "matchScore": 86,
     "matchLevel": "high",
     "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] Greenhouse HTTP 428 captcha-failed (reCAPTCHA Enterprise + email verification code 71036490 sent to Gmail 1a254f009c0a8755); opened in Chrome (Citizenship: Vietnamese, Notice: 30 days) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/temus-full-stack-ai-engineer-i-vietnam-5421659008.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-08] Applied via Greenhouse (Temus, HTTP 200 /confirmation, Gmail security code 71036490 msg 1a254f009c0a8755) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/temus-full-stack-ai-engineer-i-vietnam-5421659008.pdf (nodejs-fullstack, 2p verified) | Notice: 1 Month | Citizenship: Vietnamese | 100% English",
     "queryUsed": "Fresh Discovery Direct ATS",
-    "fetchedAt": "2026-12-08T09:26:00Z"
+    "fetchedAt": "2026-12-08T09:26:00Z",
+    "appliedAt": "2026-12-08T09:15:56Z"
   },
   {
     "id": "itviec-senior-lead-back-end-dev-typescript-nestjs-python-merlot-technologies-0504",
@@ -7476,10 +7479,11 @@
     "matchScore": 90,
     "matchLevel": "high",
     "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] DataDome Anti-Bot / CAPTCHA (geo.captcha-delivery.com/captcha/ on Grab SmartRecruiters oneclick-ui/api); opened in Chrome | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-fullstack-744000161722604.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-08] Applied via SmartRecruiters (Grab, HTTP 200 /success OC-8a62821e-ce55-4b49-ab82-0f0accdb5d67, Gmail confirmation msg 1a25506ad764f004) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-fullstack-744000161722604.pdf (nodejs-fullstack, 2p verified) | Salary: 25,000,000 - 40,000,000 VND Net/month | Notice: 30 days | Visa: No | 100% English",
     "queryUsed": "Fresh Discovery Direct ATS",
-    "fetchedAt": "2026-12-08T09:26:00Z"
+    "fetchedAt": "2026-12-08T09:26:00Z",
+    "appliedAt": "2026-12-08T09:40:30Z"
   },
   {
     "id": "direct-smartrecruiters-grab-744000144675669",
@@ -7514,10 +7518,11 @@
     "matchScore": 85,
     "matchLevel": "high",
     "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] DataDome Anti-Bot / CAPTCHA (geo.captcha-delivery.com/captcha/ on Grab SmartRecruiters oneclick-ui/api); opened in Chrome | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-fullstack-web-platform-744000144675669.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-08] Applied via SmartRecruiters (Grab, HTTP 200 /success OC-40340554-2974-4266-aaaa-da08130dfb7b, Gmail confirmation msg 1a2550779f995074) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-fullstack-web-platform-744000144675669.pdf (nodejs-fullstack, 2p verified) | Salary: 25,000,000 - 40,000,000 VND Net/month | Notice: 30 days | Visa: No | 100% English",
     "queryUsed": "Fresh Discovery Direct ATS",
-    "fetchedAt": "2026-12-08T09:26:00Z"
+    "fetchedAt": "2026-12-08T09:26:00Z",
+    "appliedAt": "2026-12-08T09:41:22Z"
   },
   {
     "id": "direct-smartrecruiters-boschgroup-744000164994730",
@@ -7578,5 +7583,206 @@
     "notes": "[CONFIRMED - 2026-12-08] Applied via SmartRecruiters (BoschGroup) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/boschgroup-bd-ai-harness-software-engineer-744000164994730.pdf (track: ai-native — AI coding-agent harness, MCP, multi-agent, LLM, Golang/TypeScript) | Proof: Gmail 1a254f7fccffaaa7 (notification@smartrecruiters.com, 2026-12-08T09:24:27Z)",
     "queryUsed": "Fresh Discovery Direct ATS",
     "fetchedAt": "2026-12-08T09:24:27Z"
+  },
+  {
+    "id": "direct-smartrecruiters-grab-744000151320451",
+    "externalId": "744000151320451",
+    "platform": "direct",
+    "title": "Senior Software Engineer, Backend (Grab For Business)",
+    "company": "Grab",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "On-site",
+    "salary": "Negotiable (25M - 40M VND Net)",
+    "postedAt": "08/12/2026",
+    "url": "https://jobs.smartrecruiters.com/Grab/744000151320451-senior-software-engineer-backend",
+    "description": "Company: Grab\nTitle: Senior Software Engineer, Backend\nATS: smartrecruiters\nLocation: HCMC, vn\nRemote: False\nURL: https://jobs.smartrecruiters.com/Grab/744000151320451-senior-software-engineer-backend\nApplyURL: https://jobs.smartrecruiters.com/Grab/744000151320451-senior-software-engineer-backend?oga=true\n\nCompany Description:\nAbout Grab and Our Workplace\nGrab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.\n\nJob Description:\nGet to Know the Team\nGrab For Business team is building the solutions used by enterprise customers and employees to access Grab offerings such as ride hailing, food deliveries, gift cards and more. We are a team built with transparent and stay informed about relevant technology trends and developments, striving for building the products that our users love to use everyday. In next year, we have goals to expand our customer segments, offer richer user experience and contribute more to the success of Grab.\nGet to Know the Role\nYou will work with other experienced engineers on the team to develop our backend services, ensure the robustness and of the system which provides APIs used by several mobile and web app. You will be reporting to an engineering manager who is based in Vietnam. You will work onsite in CMC Creative Space office.\nThe Critical Tasks You Will Perform\nYou will work with the product/design/business team to understand requirements, provide product feedback, own and implement the product from start to finish.\nYou will create and lead the technical discussions within engineering teams\nYou will write code that is reusable, scalable and testable. Your code is the great examples that other team members can follow\nYou will collaborate with QAs to make sure all product requirements are met and the deployments are stable.\nYou will lead the team to ensure the system robustness, healthy deployment pipelines and observability\nYou will review code and technical documents from other team members, provide constructive feedback and aim to raise the engineering bar.\nYou will improve the codebase, look for improvement opportunities, propose and set better engineering solutions for the team.\nYou will be responsible and responsive during on-call duty. You will lead the team to debug and troubleshoot production issues, especially during incidents\n\nQualifications:\nWhat Essential Skills You Will Need\nYou have a good Computer Science fundamentals in algorithms and data structures.\nYou will have at least 4+ years of experience in software engineering in a distributed systems environment.\nExperience with shipping products (like web applications or backend services) to production as the engineering owner\nExperience running production services, overseeing the service observability and incident resolution\nProficiency in Golang, including core syntax, concurrency handling, and optimization techniques. Otherwise you can be a good coder in any language but willing to work on Golang\nExperience with RDBMS (MySQL, PostgreSQL), cloud services (AWS, GCP), and Infrastructure as Code (Terraform, AWS CloudFormation). You have knowledge of cloud technologies and experience developing and deploying services on the cloud\nProficiency in using AI tools and coding agents to boost your productivity\nFamiliarity with Agile development, CI/CD pipelines and testing frameworks\n\nAdditional Information:\nLife at Grab\nWe care about your well-being at Grab, here are some of the global benefits we offer:\nWe have your back with Term Life Insurance and comprehensive Medical Insurance.\nWith GrabFlex, create a benefits package that suits your needs and aspirations.\nCelebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\nBalancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\nWhat We Stand For At Grab\nWe are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique",
+    "skills": [
+      "Golang",
+      "MySQL",
+      "PostgreSQL",
+      "AWS",
+      "Microservices",
+      "CI/CD",
+      "AI"
+    ],
+    "matchedSkills": [
+      "AI",
+      "AWS",
+      "CI/CD",
+      "Golang",
+      "Microservices",
+      "MySQL",
+      "PostgreSQL"
+    ],
+    "matchScore": 90,
+    "matchLevel": "high",
+    "recommendedTrack": "Golang Backend / Distributed Systems",
+    "status": "applied",
+    "appliedAt": "2026-12-08T09:41:28Z",
+    "notes": "[CONFIRMED - 2026-12-08] Applied via SmartRecruiters (Grab, HTTP 200 /success OC-777edf66-6d4e-426b-b916-8a1706b142cf, Gmail confirmation msg 1a255078ed4dc145) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-backend-grab-for-business-744000151320451.pdf (golang, 2p verified) | Salary: 25,000,000 - 40,000,000 VND Net/month | Notice: 30 days | Visa: No | 100% English",
+    "queryUsed": "Fresh Discovery Direct ATS",
+    "fetchedAt": "2026-12-08T09:41:28Z"
+  },
+  {
+    "id": "vietnamworks-2129740",
+    "externalId": "2129740",
+    "platform": "vietnamworks",
+    "title": "Senior Backend Developers (Golang/NodeJS)",
+    "company": "VUS - The English Center",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "On-site",
+    "salary": "Up to 35,000,000 VND/month",
+    "postedAt": "08/12/2026",
+    "url": "https://www.vietnamworks.com/senior-backend-developers-golang-nodejs-1794388279002829370-2129740-jv",
+    "description": "Company: VUS - The English Center\nTitle: Senior Backend Developers (Golang/NodeJS)\nATS: vietnamworks\nLocation: Ho Chi Minh City, Vietnam\nSalary: Tới 35tr ₫/tháng\nURL: https://www.vietnamworks.com/senior-backend-developers-golang-nodejs-1794388279002829370-2129740-jv\n\nKEY RESPONSIBILITIES\n- Participate, or lead system design with peers to decide technology stacks.\n- Design, develop backend logic and implement APIs.\n- Write unit tests, integration tests and perform code review to ensure the quality and reliability of the backend codebase.\n- Deploy, optimize applications for maximum speed, scalability, and security\n\nRequirements:\nTECHNICAL SKILLS REQUIREMENTS\n- Strong experience in programming language: Golang / Nodejs\n- Strong database: postgresql / mysql, redis, mongodb\n- Decent experience in message queues: pubsub, kafka, rabbitmq\n- Familiar with Google Cloud Platform, CI/CD, SCM, Docker, Prometheus, Grafana, building and deploying infrastructure with cloud deployment technologies\n- Ability to design and analyze using diagram, define process flow,...",
+    "skills": [
+      "Golang",
+      "Node.js",
+      "PostgreSQL",
+      "MySQL",
+      "Redis",
+      "MongoDB",
+      "Kafka",
+      "RabbitMQ",
+      "Docker",
+      "CI/CD",
+      "Grafana"
+    ],
+    "matchedSkills": [
+      "CI/CD",
+      "Docker",
+      "Golang",
+      "Grafana",
+      "Kafka",
+      "MongoDB",
+      "MySQL",
+      "Node.js",
+      "PostgreSQL",
+      "RabbitMQ",
+      "Redis"
+    ],
+    "matchScore": 92,
+    "matchLevel": "high",
+    "recommendedTrack": "Golang Backend / Distributed Systems",
+    "status": "saved",
+    "notes": "[BLOCKER - 2026-12-08] NEED_LOGIN + BROWSER_TOOL_UNAVAILABLE (built-in webview_browser requires open Hub window; VietnamWorks account created by user at 16:43; tab opened in Chrome) | Tailored CV Ready: /Users/truongtangquang/Documents/CV/cv-tailored/vus-the-english-center-senior-backend-developers-golang-nodejs-2129740.pdf (golang, 2p verified) | Expected: 28M-35M VND Net (30000000 numeric, cap <= 35M), 30 days notice",
+    "queryUsed": "Fresh Discovery VietnamWorks",
+    "fetchedAt": "2026-12-08T09:25:00Z"
+  },
+  {
+    "id": "vietnamworks-2134178",
+    "externalId": "2134178",
+    "platform": "vietnamworks",
+    "title": "Backend IT Developer/ Junior or Senior",
+    "company": "Công Ty TNHH ActsOne Việt Nam (Bbia, Hince BRAND)",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "On-site",
+    "salary": "Negotiable (25M - 40M VND Net)",
+    "postedAt": "08/12/2026",
+    "url": "https://www.vietnamworks.com/backend-it-developer-junior-or-senior-2134178-jv",
+    "description": "Company: Công Ty TNHH ActsOne Việt Nam (Bbia, Hince BRAND)\nTitle: Backend IT Developer/ Junior or Senior\nATS: vietnamworks\nLocation: Ho Chi Minh City, Vietnam\nSalary: Thương lượng\nURL: https://www.vietnamworks.com/backend-it-developer-junior-or-senior-2134178-jv\n\nTHE ROLE:\nYou will own the stability, maintenance, and evolution of our internal commerce systems. Our\ncurrent stack is built on Go (Golang) — but more important than the language is your ability to\nread code, analyze systems end-to-end, and ship reliable improvements.\nYou will work closely with our Korean and overseas development partners to evolve the current\nOMS/WMS...\n\nRequirements:\n1. Must Have:\n. 2+ years (level Jr) or 5+ years (level Senior) of backend software engineering experience.\n. Strong proficiency in Go (Golang)\n. Solid SQL and relational database experience (MySQL preferred).\n. Comfortable reading, understanding, and refactoring legacy code.\n. Hands-on experience with Docker, Linux, and VPS/cloud deployment.\n. Ability to analyze a system end-to-end and identify weak...",
+    "skills": [
+      "Golang",
+      "MySQL",
+      "SQL",
+      "Docker",
+      "Linux"
+    ],
+    "matchedSkills": [
+      "Docker",
+      "Golang",
+      "Linux",
+      "MySQL",
+      "SQL"
+    ],
+    "matchScore": 88,
+    "matchLevel": "high",
+    "recommendedTrack": "Golang Backend / Distributed Systems",
+    "status": "saved",
+    "notes": "[BLOCKER - 2026-12-08] NEED_LOGIN + BROWSER_TOOL_UNAVAILABLE (built-in webview_browser requires open Hub window; tab opened in Chrome) | Tailored CV Ready: /Users/truongtangquang/Documents/CV/cv-tailored/actsone-vietnam-backend-it-developer-golang-2134178.pdf (golang, 2p verified) | Expected: 25M-40M VND Net (28000000 numeric), 30 days notice",
+    "queryUsed": "Fresh Discovery VietnamWorks",
+    "fetchedAt": "2026-12-08T09:25:00Z"
+  },
+  {
+    "id": "vietnamworks-2136797",
+    "externalId": "2136797",
+    "platform": "vietnamworks",
+    "title": "Full-Stack Developer (AI Integration)",
+    "company": "Metacrew Company Limited",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "On-site",
+    "salary": "Negotiable (25M - 40M VND Net)",
+    "postedAt": "08/12/2026",
+    "url": "https://www.vietnamworks.com/full-stack-developer-ai-integration-1796033275180194881-2136797-jv",
+    "description": "Company: Metacrew Company Limited\nTitle: Full-Stack Developer (AI Integration)\nATS: vietnamworks\nLocation: Ho Chi Minh City, Vietnam\nSalary: Thương lượng\nURL: https://www.vietnamworks.com/full-stack-developer-ai-integration-1796033275180194881-2136797-jv\n\nROLE SUMMARY:\nBuild our AI video and image platform end to end — backend, frontend, and DevOps. You will connect leading AI models through their APIs, turn them into presets and effects that anyone can use, and run the whole system reliably on Azure. This is a product development role, not a model-training role: you...\n\nRequirements:\nMUST-HAVE REQUIREMENTS\nHow to Read This: You should be strong in at least one of Backend, Frontend, or DevOps, and able to deliver in the other two. AI Integration and Prompt skills are expected from everyone.\nExperience\n• At least 7 years of hands-on software development experience\n• Have shipped real features to production and maintained them after...",
+    "skills": [
+      "Node.js",
+      "TypeScript",
+      "ReactJS",
+      "Azure",
+      "AI",
+      "LLM",
+      "Docker",
+      "CI/CD"
+    ],
+    "matchedSkills": [
+      "AI",
+      "Azure",
+      "CI/CD",
+      "Docker",
+      "LLM",
+      "Node.js",
+      "ReactJS",
+      "TypeScript"
+    ],
+    "matchScore": 78,
+    "matchLevel": "high",
+    "recommendedTrack": "Node.js / NestJS & TypeScript Fullstack",
+    "status": "saved",
+    "notes": "[BLOCKER - 2026-12-08] NEED_LOGIN + BROWSER_TOOL_UNAVAILABLE (built-in webview_browser requires open Hub window; tab opened in Chrome; note JD lists 7+ yrs vs 5+ yrs actual) | Tailored CV Ready: /Users/truongtangquang/Documents/CV/cv-tailored/metacrew-company-limited-full-stack-developer-ai-integration-2136797.pdf (nodejs-fullstack, 2p verified) | Expected: 25M-40M VND Net (30000000 numeric), 30 days notice",
+    "queryUsed": "Fresh Discovery VietnamWorks",
+    "fetchedAt": "2026-12-08T09:25:00Z"
+  },
+  {
+    "id": "direct-greenhouse-worldquant-4658486006",
+    "externalId": "4658486006",
+    "platform": "direct",
+    "title": "Full Stack Engineer",
+    "company": "WorldQuant",
+    "location": "Hanoi OR Ho Chi Minh City",
+    "workMode": "On-site",
+    "salary": "Negotiable (25M - 40M VND Net)",
+    "postedAt": "08/12/2026",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4658486006",
+    "description": "Company: WorldQuant\nTitle: Full Stack Engineer \nATS: greenhouse\nLocation: Hanoi OR Ho Chi Minh City \nURL: https://job-boards.greenhouse.io/worldquant/jobs/4658486006\n\nWorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.\nWorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.\nOur goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.\n\nTechnologists at WorldQuant research, design, code, test and deploy firmwide platforms and tooling while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.\nThe Role: We're seeking an experienced full-stack engineer to join our development team. In this role, you'll design, develop, and maintain web applications across the entire technology stack, from frontend interfaces to backend systems, databases, and API integrations.\nDevelop and maintain full-stack web applications from concept to deployment\nDesign and implement backend services, APIs, and database solutions\nEnsure application performance, security, and scalability across the stack\nBuild responsive, interactive user interfaces using modern frontend technologies\nParticipate in code reviews and provide constructive feedback to team members\nStay current with emerging technologies and industry trends\nTroubleshoot and debug issues across the entire stack\nWhat You’ll Bring:\n5+ years professional software development experience across full stack systems\nBackend Capabilities: Experience building and maintaining server-side applications and services\nAPI Development: Experience designing, building, and consuming RESTful APIs\nDatabase Knowledge: Understanding of database design, query optimization, and data modeling\nFrontend Expertise: Strong knowledge of HTML, CSS, JavaScript, and modern frontend frameworks/libraries\nWeb Architecture: Solid understanding of web application architecture, including client-server communication\nCross-Browser Development: Ability to build applications that work consistently across browsers and devices\nResponsive Design: Knowledge of responsive design principles and implementation techniques\nPreferred Qualifications:\nExperience developing backend systems with Python\nExperience with modern JavaScript frameworks (React, Angular, Vue, etc.)\nFamiliarity with state management solutions\nExperience with various API technologies and patterns\nExperience with containerization and deployment automation\nUnderstanding of CI/CD principles and tools\nBackground in performance optimization for web applications\nKnowledge of accessibility standards and implementation\nWhat We Offer:\nCompetitive and attractive compensation package with clear career road-map – where you feel challenged everyday\nWe offer a strong culture of learning and development: training courses, library, speakers, share and learn events\nLearn from who sits next to you! Working in WQ you are surrounded by smart and talented people\nPremium Health Insurance and Employee Assistance Program\nGenerous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family\nTeam building activities every month: Local engagement events – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.\nAnnual company trip and occasional global conferences – opportunity to travel and connect with our global teams\nHappy-hour with tea break, snacks and meals every day in the office!\n#LI-VP1\n\n\nBy submitting this application, you acknowledge and consent to terms of the WorldQuant Privacy Policy. The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.\nCopyright © 2025 WorldQuant, LLC. All Rights Reserved.\nWorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.",
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "ReactJS",
+      "Node.js",
+      "REST API",
+      "PostgreSQL",
+      "MySQL",
+      "Docker",
+      "CI/CD"
+    ],
+    "matchedSkills": [
+      "CI/CD",
+      "Docker",
+      "JavaScript",
+      "MySQL",
+      "Node.js",
+      "PostgreSQL",
+      "REST API",
+      "ReactJS",
+      "TypeScript"
+    ],
+    "matchScore": 82,
+    "matchLevel": "high",
+    "recommendedTrack": "Node.js / NestJS & TypeScript Fullstack",
+    "status": "saved",
+    "notes": "[BLOCKER - 2026-12-08] RECAPTCHA_TURNSTILE + BROWSER_TOOL_UNAVAILABLE (Greenhouse page contains reCAPTCHA/Turnstile scripts and built-in webview_browser requires open Hub window; opened in Chrome) | Tailored CV Ready: /Users/truongtangquang/Documents/CV/cv-tailored/worldquant-full-stack-engineer-4658486006.pdf (nodejs-fullstack, 2p verified) | Preferred City: Ho Chi Minh City | Current: AI-Native Software Engineer (Core Backend) at MTS Corporation VN",
+    "queryUsed": "Fresh Discovery Direct ATS",
+    "fetchedAt": "2026-12-08T10:45:00Z"
   }
 ]
