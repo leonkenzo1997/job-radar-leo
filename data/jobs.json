@@ -2213,9 +2213,9 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "applied",
+    "status": "interviewing",
     "appliedAt": "2026-12-06T13:36:00Z",
-    "notes": "Applied via Thoughtworks Ashby ATS (English CV, ~90% fit) on 06/12/2026",
+    "notes": "[ACTION REQUIRED - 2026-12-09] Emma Nguyen (Thoughtworks) invited Quang to schedule a 30-min Introductory Call: https://you.ashbyhq.com/meeting/e5b3eeb5-d0a8-451a-a316-4cb37796998b/ (AI Notetaker consent: https://you.ashbyhq.com/consent/cf679b88-7fbf-4c01-acd6-69bd83b45bc8). Applied via Thoughtworks Ashby ATS (English CV, ~90% fit) on 06/12/2026",
     "queryUsed": "Wave-5 Live Apply",
     "fetchedAt": "2026-12-06T13:36:00Z"
   },
@@ -3975,7 +3975,7 @@
     "queryUsed": "Golang",
     "fetchedAt": "2026-12-09T16:23:46.658339+07:00",
     "appliedAt": "2026-12-09T09:34:41Z",
-    "notes": "[CONFIRMED - 2026-12-09] Applied via LinkedIn Easy Apply (~82% fit, HCMC Hybrid/On-site, Golang track + AWS/gRPC/Docker/K8s/AI context eng; CV: CV-English-Truong-Tang-Quang.pdf; Gmail 1a25a27b7a612b33)."
+    "notes": "[CONFIRMED - 2026-12-09] Applied via LinkedIn Easy Apply (~82% fit, HCMC Hybrid/On-site, Golang track + AWS/gRPC/Docker/K8s/AI context eng; CV: CV-English-Truong-Tang-Quang.pdf; Gmail 1a25a27b7a612b33). [CV VIEWED - 2026-12-09]"
   },
   {
     "id": "itviec-senior-java-software-engineer-itviec-recruitment-consulting-2130",
@@ -4548,7 +4548,7 @@
     "queryUsed": "Golang",
     "fetchedAt": "2026-12-09T16:23:46.658339+07:00",
     "appliedAt": "2026-12-09T09:35:57Z",
-    "notes": "[CONFIRMED - 2026-12-09] Applied via LinkedIn Easy Apply (~85% fit, HCMC Hybrid, Golang track + REST/SQL/NoSQL/Docker/CI-CD; CV: CV-English-Truong-Tang-Quang.pdf; Answers: Cloud 3y, English Professional, IT 5y; Gmail 1a25a28dedcaaf12)."
+    "notes": "[CONFIRMED - 2026-12-09] Applied via LinkedIn Easy Apply (~85% fit, HCMC Hybrid, Golang track + REST/SQL/NoSQL/Docker/CI-CD; CV: CV-English-Truong-Tang-Quang.pdf; Answers: Cloud 3y, English Professional, IT 5y; Gmail 1a25a28dedcaaf12). [CV VIEWED - 2026-12-09]"
   },
   {
     "id": "linkedin-4497395015",
@@ -8526,5 +8526,36 @@
     "queryUsed": "ats_crawler:ashby/beyondsoft",
     "fetchedAt": "2026-12-09T09:26:06Z",
     "description": "Beyondsoft — Full Stack Engineer(Front-end focus)\nLocation: Vietnam\nURL: https://jobs.ashbyhq.com/beyondsoft/ecbb0a5c-eeaf-40d5-8610-748bfbc4e526\n\nPOSITION SUMMARY:\nWe are looking for Full Stack Developer for a remote position in Vietnam & Malaysia for our reputed client.\nIn this position you will be responsible for designing and implementing modern web applications, including responsive frontends using React.js, backend-for-frontend (BFF) service layers, and seamless integration between frontend and backend components. The role emphasizes performance, accessibility, and user experience.\nWHAT YOU WILL BE DOING:\nDevelop responsive and performant frontend interfaces using React.js, ensuring cross-browser/device compatibility.\nDesign and implement the BFF layer to aggregate and transform backend data into optimized APIs.\nCollaborate with backend and AI teams to integrate AI-driven features into the product.\nContinuously optimize application performance, accessibility, and scalability.\nPerform additional duties as assigned.\nMINIMUM QUALIFICATIONS:\nProficient in React.js, JavaScript, Node.js/Express.\nFamiliar with RESTful and/or GraphQL APIs.\nSolid experience in responsive UI design, data aggregation, caching, lazy loading, and state management frameworks (e.g., Redux).\nUnderstanding of microservices architecture and full-stack development best practices\nBachelor’s degree or above in Computer Science or a related field.\n4+ years of full-stack development experience.\nExperience working on BFF design or AI-integrated applications is a plus.\nStrong problem-solving skills and experience in code reviews.\nWHO WE ARE:\nBeyondsoft is a leading mid-sized business IT and consulting company that combines modern technologies and proven methodologies to tailor solutions that move your business forward.\nOur global head office is based in Singapore, and our team is made up of a diversely talented team of experts who thrive on innovation and pushing the bounds of technology to solve our customers’ most pressing challenges.\nWhen it comes time to deliver, we set our sights on that sweet spot where brilliance, emerging technologies, best practices, and accountability converge. We have a global presence spanning four continents (North America, South America, Europe, and Asia). Our global network of talent and customer-centric engagement model enables us to provide top-quality services on an unprecedented scale.\nWHAT WE’RE ABOUT:\nWe believe that collaboration, transparency, and accountability are the values that guide our business, our delivery, and our brand. Everyone has something to bring to the table, and we believe in working together with our peers and clients to leverage the best of one another in everything we do. When we proactively collaborate, business decisions become easier, innovation is greater, and outcomes are better.\nOur ability to achieve our mission and live out our values depends upon a diverse, equitable, and inclusive culture. So, we strive to foster a workplace where people have the respect, support, and voice they deserve, where innovative ideas flourish, and where people can unleash their brilliance. For more information regarding DEI at Beyondsoft, please go to https://www.beyondsoft.com/diversity/ .\nADDITIONAL REQUIREMENT FOR REMOTE POSITIONS:\nFor remote positions, all candidates must complete a video screen with our corporate recruiting team.\nBeyondsoft provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type with regards to race, color, religion, age, sex, national origin, disability status, genetics, veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws. This policy applies to all terms and conditions of employment, including recruiting, hiring, and the full employee lifecycle up through and including termination."
+  },
+  {
+    "id": "blockchainwork-344860",
+    "externalId": "344860",
+    "platform": "blockchainwork",
+    "title": "(Remote) AI Agent / Automation Engineer",
+    "company": "Azdag VN",
+    "location": "Ho Chi Minh City, Vietnam (Remote)",
+    "workMode": "Remote",
+    "salary": "1,000 - 1,500 USD",
+    "postedAt": "2026-12-02",
+    "url": "https://blockchainwork.net/chi-tiet-viec-lam/remote-ai-agent--automation-engineer-344860",
+    "matchedSkills": [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "Linux",
+      "LLM",
+      "RAG",
+      "MCP"
+    ],
+    "matchScore": 88,
+    "matchLevel": "high",
+    "recommendedTrack": "AI-Native Software Engineer",
+    "status": "saved",
+    "notes": "[BLOCKER - 2026-12-09] NEED_LOGIN: BlockchainWork candidate login required to apply (expected salary: 1,500 USD, notice: 30 days; tailored CV ready: azdag-vn-remote-ai-agent-automation-engineer-344860.pdf, ai-native track, 2 pages).",
+    "queryUsed": "user-request",
+    "fetchedAt": "2026-12-09T16:10:00Z",
+    "description": "Company: Azdag VN\nTitle: (Remote) AI Agent / Automation Engineer\nPlatform: BlockchainWork\nURL: https://blockchainwork.net/chi-tiet-viec-lam/remote-ai-agent--automation-engineer-344860\nSalary: 1000 - 1500 USD / month\nLocation: Ho Chi Minh City (Remote, Full time)\nDeadline: 01/01/2027\nCV Languages: English, Vietnamese\n\nJOB DESCRIPTION:\n- Build and operate AI Agents, LLM workflows, Tool/MCP/API integrations\n- Develop crawlers using Python/Node.js, Playwright/Puppeteer for social platforms and dynamic websites\n- Handle cookies/sessions, proxies, fingerprints, rate limits, CAPTCHA, login state, and anti-bot challenges\n- Build data pipelines: Crawl -> Dedup -> Analyze -> Score -> Store -> Report\n- Integrate LLMs to classify, score, extract structured data, and analyze text/image content\n- Work with PostgreSQL/SQLite, Linux, systemd, cron, Bash, monitoring & alerting\n- Optimize stability, speed, proxy/API/LLM cost, and system self-recovery\n\nREQUIREMENTS:\n- University degree in IT/CS, 2+ years Backend / Automation / Web Scraping experience\n- Proficient in Python or Node.js/TypeScript\n- Practical experience with Playwright/Puppeteer, browser automation, API/XHR, session/cookie, proxy\n- Knowledge of SQL, PostgreSQL/SQLite, Linux server, Bash\n- Experience using LLMs in development or production\n- Strong self-research, debugging, and production system operation skills\n- Strong logical thinking and fast self-learning\n\nNICE-TO-HAVE:\n- 1+ year experience in Web3, Blockchain, crypto\n- Experience crawling TikTok, Facebook/Instagram, X/Twitter, Google\n- Knowledge of RAG, Tool Calling, MCP, AI Agent, Fine-tuning/LoRA\n- Experience with SGLang, vLLM, Ollama, llama.cpp, Hugging Face\n- Understanding of GPU inference, quantization, KV Cache, latency/throughput\n- Experience with CAPTCHA, residential proxy, stealth browser, Docker, Redis/Queue\n- Knowledge of Lark/Feishu API, Bitable or KOL/Influencer data\n"
   }
 ]
