@@ -1577,7 +1577,7 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "status": "saved",
-    "notes": "[BLOCKER - 2026-12-12] UNLISTED_PERSONAL_FIELD: VietnamWorks profile 8% complete (missing mandatory DOB, gender, marital status, HCMC district at https://www.vietnamworks.com/ho-so). Pre-built tailored CV ready.",
+    "notes": "[BLOCKER - 2026-12-12] PAUSED_AFTER_CAPTCHA: Paused after VietnamWorks BOT_CHECK_DETECTED on ActsOne; VietnamWorks profile is complete and tailored CV is ready to resume.",
     "queryUsed": "Fresh Discovery VietnamWorks",
     "fetchedAt": "2026-12-08T09:25:00Z"
   },
@@ -3476,7 +3476,7 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "status": "saved",
-    "notes": "[BLOCKER - 2026-12-12] UNLISTED_PERSONAL_FIELD: VietnamWorks profile 8% complete (missing mandatory DOB, gender, marital status, HCMC district at https://www.vietnamworks.com/ho-so). Pre-built tailored CV ready.",
+    "notes": "[BLOCKER - 2026-12-12] CAPTCHA_BLOCKED (BOT_CHECK_DETECTED on Submit): Form 100% pre-filled in open VietnamWorks tab (1,150 USD/month, English cover letter, tailored CV: cv-tailored/actsone-vietnam-backend-it-developer-golang-2134178.pdf uploaded & selected); awaiting user human-verification click.",
     "queryUsed": "Fresh Discovery VietnamWorks",
     "fetchedAt": "2026-12-08T09:25:00Z"
   },
@@ -8709,10 +8709,11 @@
     "matchScore": 78,
     "matchLevel": "high",
     "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-12] UNLISTED_PERSONAL_FIELD: VietnamWorks profile 8% complete (missing mandatory DOB, gender, marital status, HCMC district at https://www.vietnamworks.com/ho-so). Tailored CV ready: cv-variants/CV-English-Truong-Tang-Quang-AI-Native.pdf; expected salary: 1,500 - 1,800 USD/month.",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-12] Applied via VietnamWorks (HCMC, $1,300-$2,000, AI Agent Developer; tailored CV: cv-tailored/newtecons-software-engineer-ai-agent-developer-2129208.pdf [ai-native]; expected salary: 1,600 USD/month; 30 days notice; Gmail 1a2699544c24f3e5)",
     "queryUsed": "gmail-jobalert",
     "fetchedAt": "2026-12-12T08:50:00Z",
-    "description": "Salary: $1,300 - $2,000/month, Newtecons Tower, 96 Phan Dang Luu, HCMC. Min 3 years Software Engineer experience; strong backend APIs/services & relational DBs; deploying open-source tools on Linux/Docker/reverse proxy/CI/CD; agentic AI (LLM, prompt engineering, tool calling, memory/context, RAG/OCR, MCP); building internal AI assistants/mini-apps integrated with Teams/WhatsApp."
+    "description": "Salary: $1,300 - $2,000/month, Newtecons Tower, 96 Phan Dang Luu, HCMC. Min 3 years Software Engineer experience; strong backend APIs/services & relational DBs; deploying open-source tools on Linux/Docker/reverse proxy/CI/CD; agentic AI (LLM, prompt engineering, tool calling, memory/context, RAG/OCR, MCP); building internal AI assistants/mini-apps integrated with Teams/WhatsApp.",
+    "appliedAt": "2026-12-12T09:28:29Z"
   }
 ]
