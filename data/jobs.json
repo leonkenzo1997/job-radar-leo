@@ -5055,9 +5055,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "applied",
-    "appliedAt": "2026-12-12T08:24:10Z",
-    "notes": "Cross-platform duplicate of applied FPT Software AI Engineer (linkedin-4498091036).",
+    "status": "ignored",
+    "notes": "Cross-platform duplicate of applied FPT Software AI Engineer (linkedin-4498091036). Marked ignored to preserve canonical applied deduplication.",
     "queryUsed": "AI Engineer",
     "fetchedAt": "2026-12-15T09:00:13.447746+07:00"
   },
@@ -5242,9 +5241,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "applied",
-    "appliedAt": "2026-12-12T08:26:30Z",
-    "notes": "Cross-platform duplicate of applied Buymed Applied AI Engineer (linkedin-4490873083).",
+    "status": "ignored",
+    "notes": "Cross-platform duplicate of applied Buymed Applied AI Engineer (linkedin-4490873083). Marked ignored to preserve canonical applied deduplication.",
     "queryUsed": "AI Engineer",
     "fetchedAt": "2026-12-15T09:00:13.447746+07:00"
   },
@@ -5955,9 +5953,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "applied",
-    "appliedAt": "2026-12-08T09:24:27Z",
-    "notes": "Cross-platform duplicate of applied SmartRecruiters BoschGroup [BD] AI Harness Software Engineer (direct-smartrecruiters-boschgroup-744000164994730).",
+    "status": "ignored",
+    "notes": "Cross-platform duplicate of applied SmartRecruiters BoschGroup [BD] AI Harness Software Engineer (direct-smartrecruiters-boschgroup-744000164994730). Marked ignored to preserve canonical applied deduplication.",
     "queryUsed": "Golang",
     "fetchedAt": "2026-12-14T07:32:14.715580044Z"
   },
@@ -6821,9 +6818,8 @@
       "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "applied",
-    "appliedAt": "2026-12-13T02:16:40Z",
-    "notes": "Cross-platform duplicate applied 2026-12-13 via Greenhouse direct ATS (direct-greenhouse-worldquant-4653484006).",
+    "status": "ignored",
+    "notes": "Cross-platform duplicate already applied 2026-12-13 via Greenhouse direct ATS (direct-greenhouse-worldquant-4653484006). Marked ignored to preserve canonical applied deduplication.",
     "queryUsed": "Senior Backend",
     "fetchedAt": "2026-12-14T07:32:20.842848108Z"
   },
