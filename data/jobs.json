@@ -1614,72 +1614,6 @@
     "fetchedAt": "2026-12-08T09:26:00Z"
   },
   {
-    "id": "direct-workable-optisigns-4e0697f786",
-    "externalId": "4E0697F786",
-    "platform": "direct",
-    "title": "Full Stack Software Developer (Mid/ Senior Level)",
-    "company": "OptiSigns Inc.",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "On-site",
-    "salary": "Negotiable (25M - 40M VND Net)",
-    "postedAt": "08/12/2026",
-    "url": "https://apply.workable.com/optisigns-inc/j/4E0697F786/apply/",
-    "description": "This position is onsite at our office in Ho Chi Minh City, Vietnam.\nAre you a talented engineer with a passion to build beautiful, easy to use apps for users? Combine not only technical knowledge in Full-Stack JavaScript, Node.js, React.js, but also your business acumen in learning and understanding how your apps add value to users. Join us to continue expanding our unique B2B SaaS app portfolios with already over 35,000 customers.\nAbout Us\nOptiSigns is the leading digital signage company in North America, with over 35,000 customers in 163 countries. Our cloud-based platform helps organizations manage screens and content across retail, hospitality, education, and corporate environments. We are a fast-growing, customer-obsessed team building simple, scalable, and reliable products.\nJoin our growing team in Ho Chi Minh City and help revolutionize the way the world shares information visually.\nAbout the role\nAre you a talented engineer with a passion to build beautiful, easy to use apps for users? Combine not only technical knowledge in Full-Stack JavaScript, Node.js, React.js, but also your business acumen in learning and understanding how your apps add value to users. Join us to continue expanding our unique B2B SaaS app portfolios with already over 30,500 customers.\nResponsibilities:\nWork on the design and development of apps from concept to production.\nDevelop and maintain front-end components using modern JavaScript, TypeScript frameworks such as React.js or Angular.\nImplement server-side logic and APIs using Node.js, Express.js, NestJS or other back-end technologies.\nDesign and optimize database schemas and queries using relational and/or NoSQL databases.\nWrite clean, efficient, and maintainable code adhering to coding standards and best practices.\nCollaborate with product managers, designers, and other stakeholders to define and prioritize features.\nStay up-to-date with emerging technologies and industry trends, and advocate for their adoption when appropriate.\n\nRequirements:\n5+ years of experience in full-stack web development, with a strong focus on both front-end and back-end technologies.\nProficiency in front-end frameworks such as React.js, AngularJS.\nProficiency in back-end technologies such as Node.js, Express.js, Nest.js.\nExperience with database systems such as MySQL, PostgreSQL, MongoDB, or Redis.\nStrong problem-solving and analytical skills, with a track record of delivering scalable and reliable solutions.\nExcellent communication and teamwork skills, with the ability to collaborate effectively with cross-functional teams.\nNice to have\nExperience with Angular.\nExperience with Stripe or other payment/billing integrations.\nFamiliarity with Docker, Kubernetes and a cloud provider (AWS, GCP or DigitalOcean).\nExperience using AI coding assistants (e.g. Claude Code, GitHub Copilot) as part of daily work.\nBackground in multi-tenant SaaS products.\n\nBenefits:\nCompensation & Insurance\nAttractive, competitive salary based on your performance and experience.\nFull social insurance contributions based on 100% of your gross salary after probation.\nPremium healthcare insurance package and annual health checkups.\nEquipment and Work Environment\nModern equipment provided: laptop (Macbook/Window), 4K monitor, and height-adjustable standing desk.\nCompany-provided Claude AI account to support your daily work.\nJoin a global SaaS product company with a strong international presence.\nUnited States onsite opportunity.\nCareer and Growth\nStructured onboarding and continuous professional development, including product training, internal tech talks and English class.\nCulture & Perks\nA dynamic and creative working environment that encourages new ideas, collaboration, and fresh perspectives.\nDaily snacks and drinks provided.\nSports clubs: football, badminton, and typing contests.\nOur VN Office address: 127 Hong Ha, Duc Nhuan Ward, Ho Chi Minh City, Vietnam.",
-    "skills": [
-      "Node.js",
-      "NestJS",
-      "Express.js",
-      "TypeScript",
-      "ReactJS",
-      "PostgreSQL",
-      "MySQL",
-      "MongoDB",
-      "Redis",
-      "Docker",
-      "Kubernetes",
-      "AWS"
-    ],
-    "matchedSkills": [
-      "AI",
-      "AWS",
-      "Docker",
-      "Express.js",
-      "JavaScript",
-      "Kubernetes",
-      "MongoDB",
-      "MySQL",
-      "NestJS",
-      "Node.js",
-      "PostgreSQL",
-      "ReactJS",
-      "Redis",
-      "TypeScript"
-    ],
-    "missingSkills": [
-      "Scala",
-      "Angular",
-      "GCP"
-    ],
-    "matchScore": 99,
-    "matchLevel": "high",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "Busk 3PL Logistics & Kumho Electric BEMS IoT",
-      "COSMO8 — In-Store AI Skin Curator Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA (challenges.cloudflare.com/turnstile/v0/api.js stalls Submitting... in headless Chrome); opened in Chrome | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/optisigns-inc-full-stack-software-developer-mid-senior-level-4e0697f786.pdf",
-    "queryUsed": "Wave-7 Direct ATS",
-    "fetchedAt": "2026-12-08T09:26:00Z"
-  },
-  {
     "id": "direct-greenhouse-temus-5421659008",
     "externalId": "5421659008",
     "platform": "direct",
@@ -10164,5 +10098,17 @@
     "matchScore": 88,
     "appliedAt": "2026-12-21T07:29:45Z",
     "notes": "[CONFIRMED - 2026-12-21] Applied via BlockchainWork (verified \"Ứng tuyển thành công!\" / \"Đã ứng tuyển\"; expected salary $1,500/month, 30-day notice) | Tailored CV: cv-tailored/azdag-vn-remote-ai-agent-automation-engineer-344860.pdf uploaded as Truong_Tang_Quang_AI_Software_Engineer_CV.pdf (ai-native, 2p, strict-v2)."
+  },
+  {
+    "id": "direct-ashby-railway-b8072f95",
+    "platform": "ashby",
+    "title": "Infrastructure Engineer",
+    "company": "Railway",
+    "location": "Global Remote",
+    "url": "https://jobs.ashbyhq.com/Railway/b8072f95-043f-404d-a313-f0bdf8dd3c81/application",
+    "status": "applied",
+    "matchScore": 76,
+    "appliedAt": "2026-12-21T08:35:32Z",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via Railway Ashby (Gmail confirmed 1a297bdde4ad90a9) | Tailored CV: cv-tailored/railway-infrastructure-engineer-b8072f95.pdf uploaded as Truong_Tang_Quang_Backend_Engineer_CV.pdf (golang, 2p, strict-v2)."
   }
 ]
