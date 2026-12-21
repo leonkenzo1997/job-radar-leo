@@ -602,10 +602,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-21] ITviec->Workable missing attachment bounce (Gmail 1a2975680005b626 from 2ebdd82cdf@jobs.workablemail.com); ready to email directly with clean filename Truong_Tang_Quang_AI_Software_Engineer_CV.pdf.",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied directly to GoTymeX Workable (2ebdd82cdf@jobs.workablemail.com after ITviec missing-attachment bounce; Gmail confirmed 1a2978374df38280 & 1a2978378dea040f) | Tailored CV: cv-tailored/gotymex-senior-ai-ml-engineering-agentic-ai-2ebdd82cdf.pdf attached as Truong_Tang_Quang_AI_Software_Engineer_CV.pdf (ai-native, 2p, strict-v2).",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-21T09:00:06.425622+07:00"
+    "fetchedAt": "2026-12-21T09:00:06.425622+07:00",
+    "appliedAt": "2026-12-21T07:31:43Z"
   },
   {
     "id": "topdev-2150860",
