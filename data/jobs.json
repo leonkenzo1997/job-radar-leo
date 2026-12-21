@@ -1367,10 +1367,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-09] ASHBY_CAPTCHA: Ashby triggered CAPTCHA on Submit Application. Opened in Google Chrome for 1-click completion. Pre-built tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/beyondsoft-full-stack-engineer-frontend-focus-ecbb0a5c.pdf (nodejs-fullstack, 2p).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via Beyondsoft Ashby (Gmail confirmed 1a297ad569355062) | Tailored CV: cv-tailored/beyondsoft-full-stack-engineer-frontend-focus-ecbb0a5c.pdf uploaded as Truong_Tang_Quang_Fullstack_Engineer_CV.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "ats_crawler:ashby/beyondsoft",
-    "fetchedAt": "2026-12-09T09:26:06Z"
+    "fetchedAt": "2026-12-09T09:26:06Z",
+    "appliedAt": "2026-12-21T08:17:28Z"
   },
   {
     "id": "vieclam24h-200990313",
