@@ -6341,9 +6341,10 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-15] ASHBY_CAPTCHA: Interactive reCAPTCHA challenge triggered on Submit Application. Opened in Google Chrome for 1-click completion. Pre-built tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/elevenlabs-full-stack-engineer-creative-agents-35813150.pdf (nodejs-fullstack, 2p verified).",
-    "fetchedAt": "2026-12-15T02:20:00Z"
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via ElevenLabs Ashby (Gmail confirmed 1a297bbb72635a77) | Tailored CV: cv-tailored/elevenlabs-full-stack-engineer-creative-agents-35813150.pdf uploaded as Truong_Tang_Quang_AI_Software_Engineer_CV.pdf (nodejs-fullstack, 2p, strict-v2).",
+    "fetchedAt": "2026-12-15T02:20:00Z",
+    "appliedAt": "2026-12-21T08:33:11Z"
   },
   {
     "id": "linkedin-4496251582",
