@@ -828,10 +828,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-19] NEED_LOGIN: Glints requires candidate authentication. Tailored CV: cv-tailored/smartbit-technology-backend-developer-1d991000.pdf (nodejs-fullstack, 2p verified).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via Glints (verified on glints.com UI: \"Ứng tuyển thành công\", chat opened) | Tailored CV: cv-tailored/smartbit-technology-backend-developer-1d991000.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "Glints HCMC Sweep",
-    "fetchedAt": "2026-12-19T02:12:00Z"
+    "fetchedAt": "2026-12-19T02:12:00Z",
+    "appliedAt": "2026-12-21T06:19:00Z"
   },
   {
     "id": "glints-a0d939b0-b643-4023-a6fa-6896f2f2e631",
@@ -3763,54 +3764,6 @@
     "status": "saved",
     "notes": "[BLOCKER - 2026-12-16] DATADOME_CAPTCHA: SmartRecruiters OneClick returned HTTP 403 DataDome interstitial (geo.captcha-delivery.com). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-customer-data-platform-744000153410339.pdf",
     "fetchedAt": "2026-12-16T02:10:00Z"
-  },
-  {
-    "id": "itviec-senior-platform-engineer-credit-os-typescript-react-on-panel-pty-ltd-0302",
-    "externalId": "senior-platform-engineer-credit-os-typescript-react-on-panel-pty-ltd-0302",
-    "platform": "itviec",
-    "title": "Senior Platform Engineer, Credit OS (TypeScript, React)",
-    "company": "On Panel Pty Ltd",
-    "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODQwNTUwMCwicHVyIjoiYmxvYl9pZCJ9fQ==--763732cf44e18e5e43bd05fb1c8dca0734fee088/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/screenshot_1797558594.png",
-    "location": "Ho Chi Minh",
-    "workMode": "Remote",
-    "salary": "Sign in on ITviec",
-    "postedAt": "Posted 18 hours ago",
-    "url": "https://itviec.com/it-jobs/senior-platform-engineer-credit-os-typescript-react-on-panel-pty-ltd-0302",
-    "description": "Company: On Panel Pty Ltd\nTitle: Senior Platform Engineer, Credit OS (TypeScript, React)\nLocation: Ho Chi Minh City / Remote Vietnam\nURL: https://itviec.com/it-jobs/senior-platform-engineer-credit-os-typescript-react-on-panel-pty-ltd-0302\n\nBuilding Credit OS proprietary loan origination platform handling broker registration, quick quotes, lender matching, term sheets, signing, and settlement. Tech Stack: TypeScript, React, SQL, cloud infrastructure, AI-native engineering workflow reviewing, testing, securing, and deploying code generated with AI coding agents.\n",
-    "skills": [
-      "TypeScript",
-      "React Native",
-      "SQL",
-      "AI",
-      "iOS"
-    ],
-    "matchedSkills": [
-      "AI",
-      "AI-Native",
-      "ReactJS",
-      "TypeScript"
-    ],
-    "missingSkills": [
-      "iOS"
-    ],
-    "matchScore": 80,
-    "matchLevel": "high",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "GiaPhuoc-Express — Express Freight & Debt Reconciliation"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-19] CLOUDFLARE_CHALLENGE + NEED_LOGIN: ITviec returned HTTP 403 and requires login. Tailored CV: cv-tailored/on-panel-senior-platform-engineer-credit-os-0302.pdf (nodejs-fullstack, 2p verified).",
-    "queryUsed": "Fullstack",
-    "fetchedAt": "2026-12-19T09:01:07.215973+07:00"
   },
   {
     "id": "linkedin-4501020326",
@@ -7239,10 +7192,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-17] NEED_LOGIN: Glints requires candidate authentication to apply (expires 2027-01-10). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/anfin-backend-engineer-golang-368dee4e.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via Glints (verified on glints.com UI: \"Ứng tuyển thành công\", chat opened; expected salary 25-40M VND) | Tailored CV: cv-tailored/anfin-backend-engineer-golang-368dee4e.pdf (golang, 2p, strict-v2).",
     "queryUsed": "glints:golang",
-    "fetchedAt": "2026-12-17T09:15:00+07:00"
+    "fetchedAt": "2026-12-17T09:15:00+07:00",
+    "appliedAt": "2026-12-21T06:18:00Z"
   },
   {
     "id": "linkedin-4500118244",
@@ -9849,5 +9803,17 @@
     "status": "new",
     "queryUsed": "Software",
     "fetchedAt": "2026-12-20T17:03:12.389705795Z"
+  },
+  {
+    "id": "glints-fd42dda2-c839-4661-9a14-4327a90272a8",
+    "title": "Harness Engineer",
+    "company": "bTaskee Vietnam",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://glints.com/vn/opportunities/jobs/fd42dda2-c839-4661-9a14-4327a90272a8",
+    "source": "glints",
+    "status": "applied",
+    "matchScore": 85,
+    "appliedAt": "2026-12-21T06:20:00Z",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via Glints (verified on glints.com UI + screenshot final_step_77.png: \"Ứng tuyển thành công\") | Tailored CV: cv-tailored/btaskee-harness-engineer-fd42dda2.pdf (ai-native, 2p, strict-v2)."
   }
 ]
