@@ -1539,10 +1539,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] RECAPTCHA_TURNSTILE + BROWSER_TOOL_UNAVAILABLE (Greenhouse page contains reCAPTCHA/Turnstile scripts and built-in webview_browser requires open Hub window; opened in Chrome) | Tailored CV Ready: /Users/truongtangquang/Documents/CV/cv-tailored/worldquant-full-stack-engineer-4658486006.pdf (nodejs-fullstack, 2p verified) | Preferred City: Ho Chi Minh City | Current: AI-Native Software Engineer (Core Backend) at MTS Corporation VN",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via WorldQuant Greenhouse (/confirmation verified; preferred location: Ho Chi Minh City) | Tailored CV: cv-tailored/worldquant-full-stack-engineer-4658486006.pdf uploaded as Truong_Tang_Quang_Fullstack_Engineer_CV.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "Fresh Discovery Direct ATS",
-    "fetchedAt": "2026-12-08T10:45:00Z"
+    "fetchedAt": "2026-12-08T10:45:00Z",
+    "appliedAt": "2026-12-21T07:34:20Z"
   },
   {
     "id": "direct-workable-caddi-867b85f636",
