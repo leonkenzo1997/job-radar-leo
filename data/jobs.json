@@ -95,10 +95,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-20] NEED_LOGIN + CLOUDFLARE_CHALLENGE: LinkedIn requires login and DXC Workday (dxc.wd1.myworkdayjobs.com/DXCJobs, Req 51596819) returned HTTP 429 cf-mitigated challenge. Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/dxc-technology-cloud-iot-backend-developer-4503970229.pdf (nodejs-fullstack, 2 pages).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via LinkedIn Easy Apply (Gmail 1a29728d4ee056f1) | Tailored CV: cv-tailored/dxc-technology-cloud-iot-backend-developer-4503970229.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-21T04:50:09.967937885Z"
+    "fetchedAt": "2026-12-21T04:50:09.967937885Z",
+    "appliedAt": "2026-12-21T05:52:44Z"
   },
   {
     "id": "linkedin-4502588679",
@@ -146,10 +147,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-21] NEED_LOGIN: LinkedIn Easy Apply requires candidate login (wearefram.com/careers does not list FDE; framcareers.recruitee.com/o/applications/c/new is general pool behind hCaptcha). Tailored v2 CV: cv-tailored/fram-forward-deployed-engineer-fde-4502588679.pdf (ai-native, 2p verified). Salary ready: 25,000,000 - 40,000,000 VND Net; Notice: 30 days.",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via LinkedIn Easy Apply (expected monthly gross salary 32,000,000 VND, Gmail 1a29727cc0d2e41a) | Tailored CV: cv-tailored/fram-forward-deployed-engineer-fde-4502588679.pdf (ai-native, 2p, strict-v2).",
     "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-21T04:50:09.967937885Z"
+    "fetchedAt": "2026-12-21T04:50:09.967937885Z",
+    "appliedAt": "2026-12-21T05:51:37Z"
   },
   {
     "id": "linkedin-4497610818",
@@ -253,10 +255,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] NEED_LOGIN: LinkedIn Easy Apply & dikshatek.vn/job/02902eab-2656-4267-a86f-7004009fe464/ both require login. Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/diksha-services-senior-golang-backend-engineer-4500967815.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via LinkedIn Easy Apply (Gmail 1a2972697ffa6943) | Tailored CV: cv-tailored/diksha-services-senior-golang-backend-engineer-4500967815.pdf (golang, 2p, strict-v2).",
     "queryUsed": "Golang",
-    "fetchedAt": "2026-12-21T04:50:03.434947578Z"
+    "fetchedAt": "2026-12-21T04:50:03.434947578Z",
+    "appliedAt": "2026-12-21T05:50:18Z"
   },
   {
     "id": "itviec-senior-lead-back-end-dev-typescript-nestjs-python-merlot-technologies-0504",
@@ -370,8 +373,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-13] NEED_LOGIN on ITviec (VietnamWorks 2129740 expired 410 Gone, ITviec 5843 still open). Opened in Chrome; tailored CV ready: cv-tailored/vus-senior-backend-developers-golang-nodejs-5843.pdf (nodejs-fullstack, 2p).",
+    "status": "ignored",
+    "notes": "[DUPLICATE - 2026-12-21] Already applied to VUS Senior Backend Developers (Golang/NodeJS) via VietnamWorks (vietnamworks-2129740, Gmail 1a2971ede2091f04).",
     "queryUsed": "Golang",
     "fetchedAt": "2026-12-21T09:00:07.285954+07:00"
   },
@@ -763,10 +766,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-19] NEED_LOGIN: LinkedIn Easy Apply requires candidate login; DXC Workday returned HTTP 429. Tailored CV: cv-tailored/dxc-technology-full-stack-developer-typescript-4503954847.pdf (nodejs-fullstack, 2p verified).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via LinkedIn Easy Apply (expected salary 32,000,000 VND, notice 30d, Gmail 1a29729b14b52514) | Tailored CV: cv-tailored/dxc-technology-full-stack-developer-typescript-4503954847.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-19T11:43:02.218721391Z"
+    "fetchedAt": "2026-12-19T11:43:02.218721391Z",
+    "appliedAt": "2026-12-21T05:53:41Z"
   },
   {
     "id": "glints-1d991000-5f3d-4382-8e66-5daed190736f",
@@ -895,8 +899,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-19] NEED_LOGIN: Glints requires candidate authentication; siliconstack.com.au timed out. Tailored CV: cv-tailored/silicon-stack-middle-nodejs-developer-a0d939b0.pdf (nodejs-fullstack, 2p verified).",
+    "status": "ignored",
+    "notes": "[DUPLICATE - 2026-12-21] Already applied to Silicon Stack 8-month NodeJS contract via LinkedIn (linkedin-4497362975, 2026-12-06).",
     "queryUsed": "Glints HCMC Sweep",
     "fetchedAt": "2026-12-19T02:12:00Z"
   },
@@ -1150,10 +1154,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] BROWSER_UNAVAILABLE (Antigravity webview_browser requires open Hub window in automated run; expires 2026-12-31). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/pebsteel-application-developer-full-stack-2137272.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via VietnamWorks (ID 2137272, expected salary 1,100 USD/month, Gmail 1a2971fc76da4d61) | Tailored CV: cv-tailored/pebsteel-application-developer-full-stack-2137272.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "vietnamworks:Fullstack",
-    "fetchedAt": "2026-12-14T02:11:00Z"
+    "fetchedAt": "2026-12-14T02:11:00Z",
+    "appliedAt": "2026-12-21T05:42:40Z"
   },
   {
     "id": "vietnamworks-2138360",
@@ -1202,10 +1207,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] BROWSER_UNAVAILABLE (Antigravity webview_browser requires open Hub window in automated run; expires 2027-01-02). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/loyalversal-junior-middle-fullstack-developer-2138360.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via VietnamWorks (ID 2138360, expected salary 1,100 USD/month, Gmail 1a297208e023bc88) | Tailored CV: cv-tailored/loyalversal-junior-middle-fullstack-developer-2138360.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "vietnamworks:Fullstack",
-    "fetchedAt": "2026-12-14T02:11:00Z"
+    "fetchedAt": "2026-12-14T02:11:00Z",
+    "appliedAt": "2026-12-21T05:43:37Z"
   },
   {
     "id": "direct-smartrecruiters-grab-744000166579809",
@@ -2507,10 +2513,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] BROWSER_UNAVAILABLE (Antigravity webview_browser requires open Hub window in automated run; expires 2027-01-02). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/pcm-full-stack-developer-mid-level-2138405.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via VietnamWorks (ID 2138405, expected salary 1,100 USD/month, Gmail 1a29721812ada970) | Tailored CV: cv-tailored/pcm-full-stack-developer-mid-level-2138405.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "vietnamworks:Fullstack",
-    "fetchedAt": "2026-12-14T02:11:00Z"
+    "fetchedAt": "2026-12-14T02:11:00Z",
+    "appliedAt": "2026-12-21T05:44:27Z"
   },
   {
     "id": "direct-ashby-supabase-0055f731",
@@ -2551,56 +2558,6 @@
     "appliedAt": "2026-12-15T02:11:13Z",
     "notes": "[CONFIRMED - 2026-12-15] Submitted via Ashby direct form (HTTP 200 FormSubmitSuccess + Gmail 1a27777ddc130577 \"Thanks for applying to Supabase\"). Tailored CV: cv-tailored/supabase-software-engineer-ai-tooling-0055f731.pdf (ai-native, 2p verified). Authorized=Yes, Sponsorship=No, Location=Vietnam.",
     "fetchedAt": "2026-12-15T02:20:00Z"
-  },
-  {
-    "id": "linkedin-4503923798",
-    "externalId": "4503923798",
-    "platform": "linkedin",
-    "title": "Golang BE Dev",
-    "company": "Career Today",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C560BAQGK9gpDHDMRMg/company-logo_100_100/company-logo_100_100/0/1644296662685/career_today_logo?e=2147483647&v=beta&t=p0A7pD4uz_ewCz6f2_jbtWhfOAJDNkq3Ha0ZQbGTRdo",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "2 days ago",
-    "url": "https://vn.linkedin.com/jobs/view/golang-be-dev-at-career-today-4503923798",
-    "description": "Company: Career Today\nTitle: Golang BE Dev\nLocation: Ho Chi Minh City, Vietnam\nURL: https://vn.linkedin.com/jobs/view/golang-be-dev-at-career-today-4503923798\n\nDESCRIPTION: Develop and optimize backend systems using Golang or having experience with Java/Nodejs and willing to Golang. Build and maintain microservices with a focus on performance, stability, and scalability. Design, implement, and manage databases such as MySQL, Clickhouse, Redis, and Elasticsearch. Integrate and operate message queues (Kafka, RabbitMQ) for large-scale data processing. Implement gRPC for inter-service communication. Develop and maintain CI/CD pipelines, and deploy applications on cloud environments using Docker, Prometheus, Grafana, and Cloud VM. Analyze and optimize system performance to ensure high performance, reliability, and uptime. REQUIREMENTS : Minimum 5 years of experience in backend development. Strong proficiency in Golang (or solid background in Python/Java/NodeJS/C# with willingness to switch to Golang). Deep understanding of OOP, Microservices Architecture, Design Patterns, and System Design. Hands-on experience with SQL/NoSQL databases, Redis, Kafka/RabbitMQ, Docker, and Kubernetes. Experience in building or optimizing large-scale, high-performance systems. Ability to write clean, maintainable, and well-tested code (with unit tests). Strong logical thinking, fast learning ability, and passion for building great products. *OVERSEA To apply for the job, please send your updated CV to: Email: Camnhung@careertoday.com.vn or contact via phone number: 0867576132 THANK YOU!\n",
-    "matchedSkills": [
-      "CI/CD",
-      "Docker",
-      "Elasticsearch",
-      "Golang",
-      "Grafana",
-      "Kafka",
-      "Kubernetes",
-      "Microservices",
-      "MySQL",
-      "Node.js",
-      "RabbitMQ",
-      "Redis",
-      "gRPC"
-    ],
-    "missingSkills": [
-      "Java",
-      "Python",
-      "C#",
-      "Scala"
-    ],
-    "matchScore": 95,
-    "matchLevel": "high",
-    "recommendedTrack": "Backend Golang & Microservices",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "RMN — Retail Media Network Platform"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-19] NEED_LOGIN + EMAIL_APPLY_UNATTENDED: LinkedIn Easy Apply requires login; JD notes direct email Camnhung@careertoday.com.vn (requires user authorization). Tailored CV: cv-tailored/career-today-golang-be-dev-4503923798.pdf (golang, 2p verified).",
-    "queryUsed": "Golang",
-    "fetchedAt": "2026-12-21T09:00:07.273761+07:00"
   },
   {
     "id": "linkedin-4495020563",
@@ -2691,10 +2648,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] NEED_LOGIN: LinkedIn Easy Apply requires login. Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/studify-software-engineer-middle-senior-4500103797.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via LinkedIn Easy Apply (Gmail 1a2972a8a3b9d11a) | Tailored CV: cv-tailored/studify-software-engineer-middle-senior-4500103797.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "NestJS",
-    "fetchedAt": "2026-12-20T09:00:10.944663+07:00"
+    "fetchedAt": "2026-12-20T09:00:10.944663+07:00",
+    "appliedAt": "2026-12-21T05:54:37Z"
   },
   {
     "id": "vietnamworks-2136797",
@@ -3370,9 +3328,10 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] BROWSER_UNAVAILABLE (VietnamWorks role renewed 2026-12-15, exp 2027-01-14; webview_browser requires open Hub window). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/vus-the-english-center-senior-backend-developers-golang-nodejs-2129740.pdf",
-    "fetchedAt": "2026-12-16T02:10:00Z"
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via VietnamWorks (ID 2129740, expected salary 1,150 USD/month, Gmail 1a2971ede2091f04) | Tailored CV: cv-tailored/vus-the-english-center-senior-backend-developers-golang-nodejs-2129740.pdf (golang, 2p, strict-v2).",
+    "fetchedAt": "2026-12-16T02:10:00Z",
+    "appliedAt": "2026-12-21T05:41:44Z"
   },
   {
     "id": "direct-greenhouse-axon-7694613003",
@@ -4904,10 +4863,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-18] BROWSER_UNAVAILABLE (Antigravity webview_browser requires open Hub window in automated run; expires 2027-01-13). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/socotec-vietnam-fullstack-developer-2142229.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via VietnamWorks (ID 2142229, expected salary 1,500 USD/month, Gmail 1a2971e2118a0921) | Tailored CV: cv-tailored/socotec-vietnam-fullstack-developer-2142229.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "vietnamworks:fullstack",
-    "fetchedAt": "2026-12-18T02:11:00Z"
+    "fetchedAt": "2026-12-18T02:11:00Z",
+    "appliedAt": "2026-12-21T05:40:56Z"
   },
   {
     "id": "itviec-middle-senior-developer-nodejs-reactjs-ai-dekon-5111",
@@ -6543,8 +6503,8 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-17] RECAPTCHA: DataXight direct portal (https://dataxight.com/careers/senior-full-stack-engineer-node-js-terraform-hcm-1062371329) enforces reCAPTCHA v2 checkbox. Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/dataxight-senior-full-stack-engineer-nodejs-terraform-1062371329.pdf",
+    "status": "ignored",
+    "notes": "[DUPLICATE - 2026-12-21] Already applied to DataXight NodeJS/AWS Senior role twice (linkedin-4499326181 on 2026-12-09 & PEGASI on 2026-11-23).",
     "queryUsed": "NestJS",
     "fetchedAt": "2026-12-21T04:50:08.865316138Z"
   },
