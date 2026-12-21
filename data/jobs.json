@@ -602,10 +602,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-13] TURNSTILE_CAPTCHA on Workable (https://apply.workable.com/gotymex/j/2EBDD82CDF/apply/) + NEED_LOGIN on ITviec. Opened Workable URL in Chrome; tailored CV ready: cv-tailored/gotymex-senior-ai-ml-engineering-agentic-ai-2ebdd82cdf.pdf (ai-native, 2p).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via ITviec (thankyou page verified; bypassed Workable Turnstile) | Tailored CV: cv-tailored/gotymex-senior-ai-ml-engineering-agentic-ai-2ebdd82cdf.pdf (ai-native, 2p, strict-v2).",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-21T09:00:06.425622+07:00"
+    "fetchedAt": "2026-12-21T09:00:06.425622+07:00",
+    "appliedAt": "2026-12-21T06:41:50Z"
   },
   {
     "id": "topdev-2150860",
