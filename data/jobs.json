@@ -602,11 +602,10 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "applied",
-    "notes": "[CONFIRMED - 2026-12-21] Applied via ITviec (thankyou page verified; bypassed Workable Turnstile) | Tailored CV: cv-tailored/gotymex-senior-ai-ml-engineering-agentic-ai-2ebdd82cdf.pdf (ai-native, 2p, strict-v2).",
+    "status": "saved",
+    "notes": "[BLOCKER - 2026-12-21] ITviec->Workable missing attachment bounce (Gmail 1a2975680005b626 from 2ebdd82cdf@jobs.workablemail.com); ready to email directly with clean filename Truong_Tang_Quang_AI_Software_Engineer_CV.pdf.",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-21T09:00:06.425622+07:00",
-    "appliedAt": "2026-12-21T06:41:50Z"
+    "fetchedAt": "2026-12-21T09:00:06.425622+07:00"
   },
   {
     "id": "topdev-2150860",
@@ -9812,11 +9811,11 @@
     "company": "bTaskee Vietnam",
     "location": "Ho Chi Minh City, Vietnam",
     "url": "https://glints.com/vn/opportunities/jobs/fd42dda2-c839-4661-9a14-4327a90272a8",
-    "source": "glints",
     "status": "applied",
     "matchScore": 85,
     "appliedAt": "2026-12-21T06:20:00Z",
-    "notes": "[CONFIRMED - 2026-12-21] Applied via Glints (verified on glints.com UI + screenshot final_step_77.png: \"Ứng tuyển thành công\") | Tailored CV: cv-tailored/btaskee-harness-engineer-fd42dda2.pdf (ai-native, 2p, strict-v2)."
+    "notes": "[CONFIRMED - 2026-12-21] Applied via Glints (verified on glints.com UI + screenshot final_step_77.png: \"Ứng tuyển thành công\") | Tailored CV: cv-tailored/btaskee-harness-engineer-fd42dda2.pdf (ai-native, 2p, strict-v2).",
+    "platform": "glints"
   },
   {
     "id": "direct-smartrecruiters-sigmasoftware-744000167234529",
