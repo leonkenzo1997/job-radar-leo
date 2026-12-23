@@ -10101,5 +10101,40 @@
     "status": "new",
     "queryUsed": "Software",
     "fetchedAt": "2026-12-20T17:03:12.389705795Z"
+  },
+  {
+    "id": "linkedin-4496069942",
+    "externalId": "4496069942",
+    "platform": "linkedin",
+    "title": "AI-Native Software Engineer (Back-end, Go)",
+    "company": "OPSWAT",
+    "companyLogo": "https://media.licdn.com/dms/image/v2/D560BAQGrzoZ-_b6rNw/company-logo_100_100/B56Z880LM4HcAM-/0/1783431738372/opswat_logo?e=2147483647&v=beta&t=MMnDo2aTGcWiTifyaaWEJuYgs8TVGjQtt3DW1QJTK6Y",
+    "location": "Ho Chi Minh City, Vietnam",
+    "workMode": "Unknown",
+    "postedAt": "1 day ago",
+    "url": "https://vn.linkedin.com/jobs/view/ai-native-software-engineer-back-end-go-at-opswat-4496069942",
+    "matchedSkills": [
+      "AI",
+      "AI-Native",
+      "Golang"
+    ],
+    "matchScore": 65,
+    "matchLevel": "medium",
+    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "recommendedProjects": [
+      "COSMO8 — In-Store AI Skin Curator Platform",
+      "Pulse-SDMS & Pulseim Enterprise Messaging"
+    ],
+    "matchReasons": [
+      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
+      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
+      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
+      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
+    ],
+    "status": "applied",
+    "appliedAt": "2026-12-05T09:35:03Z",
+    "notes": "Applied via OPSWAT Greenhouse (English CV) on 05/12/2026 — verified via Gmail",
+    "queryUsed": "Golang",
+    "fetchedAt": "2026-12-22T22:51:42.200146512Z"
   }
 ]
