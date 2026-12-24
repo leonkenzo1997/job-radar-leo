@@ -7837,10 +7837,11 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "contactInfo": "build@zeyalabs.ai",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-23] EMAIL_APPLY_UNATTENDED: Zeya Labs careers page applies via email only (build@zeyalabs.ai; no web application form and unattended gmail mutate send is disabled). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/zeya-labs-forward-deployed-engineer.pdf (ready/Truong_Tang_Quang_AI_Software_Engineer_CV.pdf).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-24] Applied via direct email to build@zeyalabs.ai (per Zeya Labs careers page, user approved) | Tailored CV: cv-tailored/zeya-labs-forward-deployed-engineer.pdf attached as Truong_Tang_Quang_AI_Software_Engineer_CV.pdf (ai-native, 2p, strict-v2).",
     "queryUsed": "Forward Deployed Engineer",
-    "fetchedAt": "2026-12-21T06:43:33.226208Z"
+    "fetchedAt": "2026-12-21T06:43:33.226208Z",
+    "appliedAt": "2026-12-24T08:31:00Z"
   },
   {
     "id": "glints-368dee4e-440c-4dee-b5b4-92b2563f3502",
