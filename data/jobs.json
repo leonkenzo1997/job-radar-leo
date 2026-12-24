@@ -2195,10 +2195,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA (401 on Turnstile PAT challenge, loops Submitting... without POST /candidates); opened in Chrome (QA_11143672: Yes, Ho Chi Minh City; QA_11143673: Yes, Vietnamese citizen) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/caddi-vn-technology-vn-technology-senior-fullstack-engineer-3c793586c4.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-24] Applied via CADDi Workable (Gmail confirmed 1a2a73b74839eed3) | Tailored CV: cv-tailored/caddi-vn-technology-vn-technology-senior-fullstack-engineer-3c793586c4.pdf uploaded as Truong_Tang_Quang_Fullstack_Engineer_CV.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "Wave-7 Direct ATS",
-    "fetchedAt": "2026-12-08T09:26:00Z"
+    "fetchedAt": "2026-12-08T09:26:00Z",
+    "appliedAt": "2026-12-24T08:47:00Z"
   },
   {
     "id": "direct-workable-covergo-30ed446e1d",
