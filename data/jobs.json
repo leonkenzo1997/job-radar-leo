@@ -196,10 +196,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-22] NEED_LOGIN: LinkedIn Easy Apply requires login; no direct ATS portal found (~90% Golang/AWS/gRPC/Aurora MySQL/K8s/Context Engineering fit). | Tailored CV: cv-tailored/lighting-lab-senior-golang-engineer-4502345984.pdf",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-24] Applied via LinkedIn Easy Apply (verified on linkedin.com) | Tailored CV: cv-tailored/lighting-lab-senior-golang-engineer-4502345984.pdf uploaded as Truong_Tang_Quang_Backend_Engineer_CV.pdf (golang, 2p, strict-v2).",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-24T05:30:45.560931598Z"
+    "fetchedAt": "2026-12-24T05:30:45.560931598Z",
+    "appliedAt": "2026-12-24T06:12:00Z"
   },
   {
     "id": "direct-wwr-yooli-react-rest",
@@ -732,61 +733,6 @@
     "notes": "[CONFIRMED - 2026-12-21] Applied directly to GoTymeX Workable (2ebdd82cdf@jobs.workablemail.com after ITviec missing-attachment bounce; Gmail confirmed 1a2978374df38280 & 1a2978378dea040f) | Tailored CV: cv-tailored/gotymex-senior-ai-ml-engineering-agentic-ai-2ebdd82cdf.pdf attached as Truong_Tang_Quang_AI_Software_Engineer_CV.pdf (ai-native, 2p, strict-v2).",
     "queryUsed": "AI Engineer",
     "fetchedAt": "2026-12-24T09:00:06.440301+07:00"
-  },
-  {
-    "id": "linkedin-4504085996",
-    "externalId": "4504085996",
-    "platform": "linkedin",
-    "title": "Senior Full Stack Engineer",
-    "company": "Live Payments",
-    "companyLogo": "https://media.licdn.com/dms/image/v2/C4D0BAQHTDzaKjQtVuw/company-logo_100_100/company-logo_100_100/0/1657486939371/livegroup_logo?e=2147483647&v=beta&t=KmoLO51TiC4CTlQrTkFewawLs1mIHi1Dl5y9ayblnE8",
-    "location": "Ho Chi Minh City, Vietnam",
-    "workMode": "Unknown",
-    "postedAt": "16 hours ago",
-    "url": "https://vn.linkedin.com/jobs/view/senior-full-stack-engineer-at-live-payments-4504085996",
-    "description": "Company: Live Payments\nTitle: Senior Full Stack Engineer\nLocation: Ho Chi Minh City, Vietnam\nURL: https://vn.linkedin.com/jobs/view/senior-full-stack-engineer-at-live-payments-4504085996\n\nRole and Responsibilities\nLive Payments is seeking a Senior Full Stack Developer in Ho Chi Minh City to develop and maintain payment solutions.\n- Frontend Development: React.js, Next.js, CSS, Material-UI.\n- Backend Development: Design, develop, and maintain robust backend APIs using Node.js (NestJS) / Golang, high-throughput microservices, idempotency, consistency, fault tolerance, error handling, retry strategies, and reconciliation processes.\n- AI-Augmented Development: Use agentic AI tools (Claude Code, Cursor, GitHub Copilot) daily, design prompts/workflows/context strategies, integrate AI agents into dev/CI/CD workflows, observability/monitoring/alerting.\n\nRequired Skills\n- 7+ years proven experience in full-stack development; advanced proficiency in JavaScript/TypeScript (ES6+), Node.js, React.js, Next.js, NestJS, or Golang.\n- RESTful APIs, socket protocols, authentication, authorisation, input validation, secrets handling.\n- PostgreSQL, MySQL, SQL Server, transactional data modelling, MongoDB or DynamoDB.\n- Timeouts, retries, circuit breakers, idempotency, concurrency, async programming.\n- AWS (Lambda), GCP, or Azure, IaC (Terraform, CloudFormation).\n- Proven hands-on use of agentic AI coding tools (Claude Code, Cursor, Copilot).\n- Strong command of English.\n",
-    "matchedSkills": [
-      "AI",
-      "AWS",
-      "Agentic",
-      "Azure",
-      "CI/CD",
-      "Golang",
-      "JavaScript",
-      "Lambda",
-      "Microservices",
-      "MongoDB",
-      "MySQL",
-      "NestJS",
-      "Next.js",
-      "Node.js",
-      "PostgreSQL",
-      "RESTful API",
-      "ReactJS",
-      "TypeScript"
-    ],
-    "missingSkills": [
-      "Terraform",
-      "GCP"
-    ],
-    "matchScore": 99,
-    "matchLevel": "high",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
-    "recommendedProjects": [
-      "COSMO8 — In-Store AI Skin Curator Platform",
-      "Busk 3PL Logistics & Kumho Electric BEMS IoT"
-    ],
-    "matchReasons": [
-      "Đúng vị trí mục tiêu (Backend / Fullstack / AI-Native)",
-      "Khớp cấp bậc Middle/Senior (5+ năm kinh nghiệm)",
-      "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
-      "Lợi thế mạnh về AI/LLM/RAG/Agentic",
-      "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
-    ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-23] NEED_LOGIN: LinkedIn Easy Apply requires candidate login (www.livepayments.com.au/careers timed out on SSL handshake). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/live-payments-senior-full-stack-engineer-4504085996.pdf (ready/Truong_Tang_Quang_Fullstack_Engineer_CV.pdf).",
-    "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-23T09:01:49.196902+07:00"
   },
   {
     "id": "linkedin-4497610818",
