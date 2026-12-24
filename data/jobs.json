@@ -10573,5 +10573,62 @@
     "fetchedAt": "2026-12-24T10:01:41Z",
     "appliedAt": "2026-12-24T11:11:52Z",
     "notes": "[CONFIRMED - 2026-12-24] Applied via direct email to thanh.nguyen@trivita.ai (Gmail Sent ID: 1a2a7c012496c391) AND replied with CV on LinkedIn to HR Trivita AI (6:25 PM +07, thread 2-MDAyZTI4M2MtM2VmOS00NTlkLThiYjQtNDkzYTllOGVjMTdmXzIwMA==). Available to start immediately upon offer. CV variant: golang (strict-v2, Truong_Tang_Quang_Backend_Engineer_CV.pdf from cv-tailored/trivita-ai-senior-backend-developer-linkedin.pdf; JD archived at JD/JD-Senior-Backend-Developer-TriVita-AI.pdf)."
+  },
+  {
+    "id": "talenthunter-50924",
+    "externalId": "50924",
+    "platform": "talenthunter",
+    "title": "Back-End Developer (Golang) [KB]",
+    "company": "DYNAMITE GAMES PTE. LTD",
+    "location": "485B Nguyen Dinh Chieu, Ward 2, District 3, Ho Chi Minh City",
+    "workMode": "On-site",
+    "salary": "35,000,000 - 45,000,000 VND",
+    "url": "https://talenthunter.asia/jobs/headhunt/admin/back-end-developer-golang-kb-50924?a=0a1f2d9b6bf7600f90f7832acc9ed65b",
+    "description": "Company: DYNAMITE GAMES PTE. LTD (DigiSource Client, Singapore)\nTitle: Back-End Developer (Golang) [KB]\nURL: https://talenthunter.asia/jobs/headhunt/admin/back-end-developer-golang-kb-50924?a=0a1f2d9b6bf7600f90f7832acc9ed65b\nSalary: 35,000,000 - 45,000,000 VND\nLocation: 485B Nguyen Dinh Chieu, Ward 2, District 3, Ho Chi Minh City\nWork Mode: In office | Working hours: 9h - 18h Mon - Fri | Industry: Game/Esport | Level: Junior, Middle\n\nJob Description:\nWe are seeking an experienced talent to join our dynamic team in the cutting-edge HTML5 game development industry.\n- Design, develop, and deploy scalable backend services for online games.\n- Build and maintain RESTful APIs, ensuring performance and reliability.\n- Collaborate with game designers, product owners, and QA teams to deliver high-quality features.\n- Troubleshoot and optimize system performance, reliability, and scalability.\n- Contribute ideas for improving system architecture and player experience.\n\nRequirements:\n- 2+ years of experience in backend or software engineering.\n- Proficiency in Golang.\n- Experience with REST API, databases, and cloud platforms (AWS / Azure / GCP).\n- Familiarity with CI/CD pipelines (Jenkins, GitLab, Azure DevOps).\n- Strong problem-solving, analytical, and communication skills.\n- English: working proficiency for collaboration.\n\nNice to Have:\n- Experience with Microservice Architecture (MSA) and system migration.\n- Knowledge of Kafka, CQRS, actor models.\n- Experience in game backend, Unity, or Cocos.\n- Passion for games and the gaming industry.",
+    "skills": [
+      "Golang",
+      "Backend Development",
+      "REST/RESTful API",
+      "SQL",
+      "NoSQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Jenkins",
+      "GitLab CI/CD",
+      "Azure DevOps",
+      "Microservices",
+      "CQRS",
+      "Kafka",
+      "Unity",
+      "Cocos Creator"
+    ],
+    "matchedSkills": [
+      "Golang",
+      "Backend Development",
+      "REST/RESTful API",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Redis",
+      "AWS",
+      "Azure",
+      "GitLab CI/CD",
+      "Microservices",
+      "Kafka"
+    ],
+    "missingSkills": [
+      "Jenkins",
+      "GCP",
+      "Unity",
+      "Cocos Creator"
+    ],
+    "matchScore": 93,
+    "matchLevel": "high",
+    "recommendedTrack": "Backend Software Engineering (Golang)",
+    "status": "applied",
+    "fetchedAt": "2026-12-24T11:27:58Z",
+    "appliedAt": "2026-12-24T11:56:42Z",
+    "notes": "[CONFIRMED - 2026-12-24] Applied via TalentHunter guest apply modal (POST /api/carrier/jobs/50924/apply HTTP 200 {\"message\":\"Ứng tuyển thành công\",\"success\":true}; referral param a=0a1f2d9b6bf7600f90f7832acc9ed65b from HR Hung Le LinkedIn). Expected salary: 35-40M Gross (aligns with 35-45M range); available immediately upon offer. CV variant: golang (strict-v2, Truong_Tang_Quang_Backend_Engineer_CV.pdf from JD/Truong_Tang_Quang_Backend_Engineer_CV.pdf; HR PDF JD archived at JD/JD-Backend-Golang-HCMC.pdf)."
   }
 ]
