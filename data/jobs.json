@@ -326,10 +326,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-24] ASHBY_CAPTCHA: Interactive reCAPTCHA Enterprise challenge (bframe) triggered on Submit. Tailored CV ready: cv-tailored/beyondsoft-ai-engineer-a487cc9b.pdf (ai-native, 2p verified; upload: Truong_Tang_Quang_AI_Software_Engineer_CV.pdf).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-24] Applied via Beyondsoft Ashby (Gmail confirmed 1a2a710c7dc82468) | Tailored CV: cv-tailored/beyondsoft-ai-engineer-a487cc9b.pdf uploaded as Truong_Tang_Quang_AI_Software_Engineer_CV.pdf (ai-native, 2p, strict-v2).",
     "queryUsed": "Ashby Direct ATS",
-    "fetchedAt": "2026-12-24T02:02:00Z"
+    "fetchedAt": "2026-12-24T02:02:00Z",
+    "appliedAt": "2026-12-24T08:00:24Z"
   },
   {
     "id": "linkedin-4500967815",
@@ -3000,9 +3001,9 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "applied",
+    "status": "interviewing",
     "appliedAt": "2026-12-15T05:47:02Z",
-    "notes": "[CONFIRMED - 2026-12-15] Applied via VietnamWorks (ID 2136797, expected salary 1,150 USD/month, Gmail 1a2783dbc29016f9) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/metacrew-company-limited-full-stack-developer-ai-integration-2136797.pdf (track: nodejs-fullstack, 2p) [CV VIEWED - 2026-12-16] Viewed alert on VietnamWorks (Gmail 1a27c8af1b27e8a8).",
+    "notes": "[ACTION REQUIRED - 2026-12-24] Interview Invite from Minhao (minhao.wang@metacrew.vn, CC info@metacrew.vn) for Mon 2026-12-28 13:30 +07 at IOS Tan Cang Building, 673 Dien Bien Phu St, Thanh My Tay Ward, HCMC (0972 803 334 Mr. Hao / 0981 531 110 Ms. Dung) — reply to confirm availability (Gmail 1a2a6d75afa17a2a). | [CONFIRMED - 2026-12-15] Applied via VietnamWorks (ID 2136797, expected salary 1,150 USD/month, Gmail 1a2783dbc29016f9) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/metacrew-company-limited-full-stack-developer-ai-integration-2136797.pdf (track: nodejs-fullstack, 2p) [CV VIEWED - 2026-12-16] Viewed alert on VietnamWorks (Gmail 1a27c8af1b27e8a8).",
     "queryUsed": "Fresh Discovery VietnamWorks",
     "fetchedAt": "2026-12-08T09:25:00Z"
   },
@@ -4111,7 +4112,7 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "status": "applied",
-    "notes": "[CONFIRMED - 2026-12-24] Applied via ITviec (thankyou page verified, English proficiency confirmed) | Tailored CV: cv-tailored/employment-hero-fullstack-engineer-0b0e4e57.pdf uploaded as Truong_Tang_Quang_Fullstack_Engineer_CV.pdf (nodejs-fullstack, 2p, strict-v2).",
+    "notes": "[CLOSED - 2026-12-24] Workable auto-reply: job no longer accepts new candidates (Gmail 1a2a6b784b74ac33). | [CONFIRMED - 2026-12-24] Applied via ITviec (thankyou page verified, English proficiency confirmed) | Tailored CV: cv-tailored/employment-hero-fullstack-engineer-0b0e4e57.pdf uploaded as Truong_Tang_Quang_Fullstack_Engineer_CV.pdf (nodejs-fullstack, 2p, strict-v2).",
     "queryUsed": "Senior Backend",
     "fetchedAt": "2026-12-24T09:00:07.416885+07:00",
     "appliedAt": "2026-12-24T06:22:00Z"
