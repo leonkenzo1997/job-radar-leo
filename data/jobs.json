@@ -3862,8 +3862,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-17] RECAPTCHA: Cake Digital Bank direct portal (https://cake.vn/tuyen-dung/jobs/Backend-Engineer) enforces reCAPTCHA v2 checkbox + LinkedIn requires login. Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/cake-digital-bank-senior-backend-engineer-golang-4502101868.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED BY USER - 2026-12-24] cake.vn submit form repeatedly errors / fails to submit even after reCAPTCHA; user instructed skipping Cake Digital Bank.",
     "queryUsed": "Golang",
     "fetchedAt": "2026-12-24T09:00:17.661764+07:00"
   },
