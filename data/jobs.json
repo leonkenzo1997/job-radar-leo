@@ -203,10 +203,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-26] RECAPTCHA + NEED_LOGIN: Direct careers portal (https://careers.qualgo.net/jobs/senior-full-stack-engineer-go-react-en-3773#apply-form) enforces Google reCAPTCHA v2 checkbox/challenge; LinkedIn Easy Apply requires login. Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/qualgo-senior-full-stack-engineer-go-react-4503156706.pdf (upload copy: /Users/truongtangquang/Documents/CV/cv-tailored/ready/qualgo-senior-full-stack-engineer-go-react-4503156706/Truong_Tang_Quang_Fullstack_Engineer_CV.pdf)",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-29] Applied via LinkedIn Easy Apply (Gmail confirmed: 1a2c0cb99c564a1a; English: Conversational; TS: 5y; SWE: 5y). CV variant: nodejs-fullstack (strict-v2, Truong_Tang_Quang_Fullstack_Engineer_CV.pdf from cv-tailored/qualgo-senior-full-stack-engineer-go-react-4503156706.pdf).",
     "queryUsed": "Golang",
-    "fetchedAt": "2026-12-29T09:01:57.35374+07:00"
+    "fetchedAt": "2026-12-29T09:01:57.35374+07:00",
+    "appliedAt": "2026-12-29T07:54:58Z"
   },
   {
     "id": "linkedin-4502345984",
@@ -367,10 +368,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-26] NEED_LOGIN: LinkedIn Easy Apply requires login; siliconprime.ai/careers lists US-only roles (LA/SF/NY/Portland). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/siliconprime-labs-full-stack-nodejs-4504421221.pdf (upload copy: /Users/truongtangquang/Documents/CV/cv-tailored/ready/siliconprime-labs-full-stack-nodejs-4504421221/Truong_Tang_Quang_Fullstack_Engineer_CV.pdf)",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-29] Applied via LinkedIn Easy Apply (Gmail confirmed: 1a2c0c8289a005c1; UI: Application submitted). CV variant: nodejs-fullstack (strict-v2, Truong_Tang_Quang_Fullstack_Engineer_CV.pdf from cv-tailored/siliconprime-labs-full-stack-nodejs-4504421221.pdf).",
     "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-29T09:01:48.841016+07:00"
+    "fetchedAt": "2026-12-29T09:01:48.841016+07:00",
+    "appliedAt": "2026-12-29T07:51:12Z"
   },
   {
     "id": "linkedin-4497610818",
@@ -977,7 +979,7 @@
     ],
     "status": "applied",
     "appliedAt": "2026-12-21T07:31:43Z",
-    "notes": "[CONFIRMED - 2026-12-21] Applied directly to GoTymeX Workable (2ebdd82cdf@jobs.workablemail.com after ITviec missing-attachment bounce; Gmail confirmed 1a2978374df38280 & 1a2978378dea040f) | Tailored CV: cv-tailored/gotymex-senior-ai-ml-engineering-agentic-ai-2ebdd82cdf.pdf attached as Truong_Tang_Quang_AI_Software_Engineer_CV.pdf (ai-native, 2p, strict-v2).",
+    "notes": "[REJECTED - 2026-12-29] GoTymeX TA rejection email (1a2c04cd64df8b0f). [CONFIRMED - 2026-12-21] Applied directly to GoTymeX Workable (2ebdd82cdf@jobs.workablemail.com after ITviec missing-attachment bounce; Gmail confirmed 1a2978374df38280 & 1a2978378dea040f) | Tailored CV: cv-tailored/gotymex-senior-ai-ml-engineering-agentic-ai-2ebdd82cdf.pdf attached as Truong_Tang_Quang_AI_Software_Engineer_CV.pdf (ai-native, 2p, strict-v2).",
     "queryUsed": "AI Engineer",
     "fetchedAt": "2026-12-24T09:00:06.440301+07:00"
   },
@@ -1593,8 +1595,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-15] DATADOME_CAPTCHA: Step 1 & Step 2 /screening filled; POST /application returned HTTP 403 DataDome interstitial (geo.captcha-delivery.com). Opened in Google Chrome. Pre-built tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-backend-744000166907799.pdf (golang, 2p verified).",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-15] DATADOME_CAPTCHA: Step 1 & Step 2 /screening filled; POST /application returned HTTP 403 DataDome interstitial (geo.captcha-delivery.com). Opened in Google Chrome. Pre-built tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-backend-744000166907799.pdf (golang, 2p verified).",
     "fetchedAt": "2026-12-15T02:20:00Z"
   },
   {
@@ -1820,8 +1822,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-13] DATADOME_CAPTCHA on SmartRecruiters OneClick UI (geo.captcha-delivery.com Device Check). Opened in Chrome; tailored CV ready: cv-tailored/grab-senior-software-engineer-gateway-platform-744000166579809.pdf (golang, 2p).",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-13] DATADOME_CAPTCHA on SmartRecruiters OneClick UI (geo.captcha-delivery.com Device Check). Opened in Chrome; tailored CV ready: cv-tailored/grab-senior-software-engineer-gateway-platform-744000166579809.pdf (golang, 2p).",
     "queryUsed": "smartrecruiters:Grab",
     "fetchedAt": "2026-12-13T02:23:00Z"
   },
@@ -2143,8 +2145,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] DataDome Anti-Bot / CAPTCHA (403 geo.captcha-delivery.com/captcha/ + silent anti-bot block on Step 2 footer-submit); opened in Chrome (2 privacy/AI consent checkboxes on /screening) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-backend-fundscore-744000143979179.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-08] DataDome Anti-Bot / CAPTCHA (403 geo.captcha-delivery.com/captcha/ + silent anti-bot block on Step 2 footer-submit); opened in Chrome (2 privacy/AI consent checkboxes on /screening) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-backend-fundscore-744000143979179.pdf",
     "queryUsed": "Fresh Discovery Direct ATS",
     "fetchedAt": "2026-12-08T09:26:00Z"
   },
@@ -2392,8 +2394,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA (challenges.cloudflare.com/turnstile/v0/api.js); opened in Chrome (QA_10036310 / QA_10036311 Vietnam residency & work eligibility) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/caddi-vn-technology-vn-technology-principal-backend-engineer-867b85f636.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA (challenges.cloudflare.com/turnstile/v0/api.js); opened in Chrome (QA_10036310 / QA_10036311 Vietnam residency & work eligibility) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/caddi-vn-technology-vn-technology-principal-backend-engineer-867b85f636.pdf",
     "queryUsed": "Wave-7 Direct ATS",
     "fetchedAt": "2026-12-08T09:26:00Z"
   },
@@ -2516,8 +2518,8 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA + unlisted required personal field CA_38556 (current gross USD monthly salary not in verified sources); opened in Chrome | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/covergo-lead-full-stack-engineer-node-js-react-vue-hybri-dcd768d956.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 1 ROLE PER COMPANY RULE] [BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA + unlisted required personal field CA_38556 (current gross USD monthly salary not in verified sources); opened in Chrome | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/covergo-lead-full-stack-engineer-node-js-react-vue-hybri-dcd768d956.pdf",
     "queryUsed": "Wave-7 Direct ATS",
     "fetchedAt": "2026-12-08T09:26:00Z"
   },
@@ -2954,8 +2956,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] DATADOME_CAPTCHA: SmartRecruiters OneClick returned HTTP 403 DataDome interstitial (geo.captcha-delivery.com). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-observability-platform-744000143235030.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-16] DATADOME_CAPTCHA: SmartRecruiters OneClick returned HTTP 403 DataDome interstitial (geo.captcha-delivery.com). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-observability-platform-744000143235030.pdf",
     "fetchedAt": "2026-12-16T02:10:00Z"
   },
   {
@@ -3780,8 +3782,8 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA (challenges.cloudflare.com/turnstile/v0/api.js); opened in Chrome (CA_48894/CA_48895 conflict declarations, QA_12675254 privacy agreement) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/gotymex-api-integration-engineer-oauth2-ws02-aws-a9fe24cac4.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA (challenges.cloudflare.com/turnstile/v0/api.js); opened in Chrome (CA_48894/CA_48895 conflict declarations, QA_12675254 privacy agreement) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/gotymex-api-integration-engineer-oauth2-ws02-aws-a9fe24cac4.pdf",
     "queryUsed": "Fresh Discovery Direct ATS",
     "fetchedAt": "2026-12-08T09:26:00Z"
   },
@@ -3826,10 +3828,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-21] NEED_LOGIN: LinkedIn Easy Apply requires candidate login (no direct ATS portal found). Tailored v2 CV: cv-tailored/xenith-senior-software-engineer-backend-4422489712.pdf (golang, 2p verified). Salary ready: 25,000,000 - 40,000,000 VND Net; Notice: 30 days.",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-29] Applied via direct Teamtailor portal careers.xenithpay.com/jobs/7840023-senior-software-engineer-backend (Gmail confirmed: 1a2c0ce26d90bc0c; UI: Thanks for applying). CV variant: golang (strict-v2, Truong_Tang_Quang_Backend_Engineer_CV.pdf from cv-tailored/xenith-senior-software-engineer-backend-4422489712.pdf).",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-29T09:01:53.400957+07:00"
+    "fetchedAt": "2026-12-29T09:01:53.400957+07:00",
+    "appliedAt": "2026-12-29T07:57:30Z"
   },
   {
     "id": "vietnamworks-2129740",
@@ -4173,8 +4176,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-20] DATADOME_CAPTCHA: SmartRecruiters OneClick returned HTTP 403 DataDome interstitial (X-DataDome: protected, geo.captcha-delivery.com). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-streaming-platform-744000161211059.pdf (golang, 2 pages).",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-20] DATADOME_CAPTCHA: SmartRecruiters OneClick returned HTTP 403 DataDome interstitial (X-DataDome: protected, geo.captcha-delivery.com). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-streaming-platform-744000161211059.pdf (golang, 2 pages).",
     "queryUsed": "ats_crawler:smartrecruiters/Grab",
     "fetchedAt": "2026-12-20T02:12:09Z"
   },
@@ -4262,8 +4265,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-applied-ai-engineer-57da6a29.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-applied-ai-engineer-57da6a29/Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-applied-ai-engineer-57da6a29.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-applied-ai-engineer-57da6a29/Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)",
     "queryUsed": "ashby/bjakcareer",
     "fetchedAt": "2026-12-28T09:12:00+07:00"
   },
@@ -4401,8 +4404,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] DATADOME_CAPTCHA: SmartRecruiters OneClick returned HTTP 403 DataDome interstitial (geo.captcha-delivery.com). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-customer-data-platform-744000153410339.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-16] DATADOME_CAPTCHA: SmartRecruiters OneClick returned HTTP 403 DataDome interstitial (geo.captcha-delivery.com). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/grab-senior-software-engineer-customer-data-platform-744000153410339.pdf",
     "fetchedAt": "2026-12-16T02:10:00Z"
   },
   {
@@ -4959,10 +4962,11 @@
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
     "contactInfo": "recruitment@vulcanlabs.co",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-25] EMAIL_APPLY_UNATTENDED: Direct careers page applies via mailto:recruitment@vulcanlabs.co?subject=Application:%20Backend%20Engineer (unattended gmail mutate send disabled). Pre-built strict-v2 CV ready: cv-tailored/vulcan-labs-backend-engineer.pdf (attach as Truong_Tang_Quang_Backend_Engineer_CV.pdf).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-29] Applied via direct email to recruitment@vulcanlabs.co (Gmail Sent ID: 1a2c0d3b106a4fbb; available immediately upon offer; honest English). CV variant: golang (strict-v2, Truong_Tang_Quang_Backend_Engineer_CV.pdf from cv-tailored/vulcan-labs-backend-engineer.pdf; JD archived at JD/JD-Vulcan-Labs-Backend-Engineer.txt).",
     "queryUsed": "vulcanlabs.co/careers",
-    "fetchedAt": "2026-12-25T02:10:00Z"
+    "fetchedAt": "2026-12-25T02:10:00Z",
+    "appliedAt": "2026-12-29T08:03:48Z"
   },
   {
     "id": "itviec-fullstack-developer-node-js-react-typescript-ai-cong-ty-co-phan-gia-dung-thong-minh-3ae-5647",
@@ -5101,8 +5105,8 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-14] ASHBY_CAPTCHA: Ashby triggered interactive reCAPTCHA challenge on Submit Application. Opened in Google Chrome. Pre-built tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/railway-senior-product-engineer-scalability-5f51771e.pdf (nodejs-fullstack, 2p).",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-14] ASHBY_CAPTCHA: Ashby triggered interactive reCAPTCHA challenge on Submit Application. Opened in Google Chrome. Pre-built tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/railway-senior-product-engineer-scalability-5f51771e.pdf (nodejs-fullstack, 2p).",
     "queryUsed": "ashby:Railway",
     "fetchedAt": "2026-12-14T02:11:00Z"
   },
@@ -5280,8 +5284,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-16] UNLISTED_PERSONAL_FIELD: Greenhouse requires unlisted high-school math & native-language rankings/SAT/ACT rationale + nationality/race/gender + strict no-AI declaration. Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/canonical-web-developer-2804965.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 1 ROLE PER COMPANY RULE] [BLOCKER - 2026-12-16] UNLISTED_PERSONAL_FIELD: Greenhouse requires unlisted high-school math & native-language rankings/SAT/ACT rationale + nationality/race/gender + strict no-AI declaration. Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/canonical-web-developer-2804965.pdf",
     "fetchedAt": "2026-12-16T02:10:00Z"
   },
   {
@@ -5331,8 +5335,8 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA (challenges.cloudflare.com/turnstile/v0/api.js); opened in Chrome (CA_48894/CA_48895, QA_12455494, QA_12455495) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/gotymex-backend-engineer-crypto-and-payments-c93fc4c36e.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA (challenges.cloudflare.com/turnstile/v0/api.js); opened in Chrome (CA_48894/CA_48895, QA_12455494, QA_12455495) | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/gotymex-backend-engineer-crypto-and-payments-c93fc4c36e.pdf",
     "queryUsed": "Fresh Discovery Direct ATS",
     "fetchedAt": "2026-12-08T09:26:00Z"
   },
@@ -6804,8 +6808,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-22] UNLISTED_PERSONAL_FIELD: Ashby application form requires unlisted Street Address Line 1 & Post Code (never fabricated). ~72% Enterprise FDE / AI agents / React fit. | Tailored CV: cv-tailored/camunda-forward-deployed-engineer-2186512a.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 1 ROLE PER COMPANY RULE] [BLOCKER - 2026-12-22] UNLISTED_PERSONAL_FIELD: Ashby application form requires unlisted Street Address Line 1 & Post Code (never fabricated). ~72% Enterprise FDE / AI agents / React fit. | Tailored CV: cv-tailored/camunda-forward-deployed-engineer-2186512a.pdf",
     "queryUsed": "Forward Deployed Engineer",
     "fetchedAt": "2026-12-21T06:43:33.226208Z"
   },
@@ -7286,8 +7290,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-applied-ai-engineer-ai-finance-agent-51e8420b.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-applied-ai-engineer-ai-finance-agent-51e8420b/Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-applied-ai-engineer-ai-finance-agent-51e8420b.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-applied-ai-engineer-ai-finance-agent-51e8420b/Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)",
     "queryUsed": "ashby/bjakcareer",
     "fetchedAt": "2026-12-28T09:12:00+07:00"
   },
@@ -8188,8 +8192,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-full-stack-software-engineer-ai-finance-agent-0a59e5aa.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-full-stack-software-engineer-ai-finance-agent-0a59e5aa/Truong_Tang_Quang_Fullstack_Engineer_CV.pdf)",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-full-stack-software-engineer-ai-finance-agent-0a59e5aa.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-full-stack-software-engineer-ai-finance-agent-0a59e5aa/Truong_Tang_Quang_Fullstack_Engineer_CV.pdf)",
     "queryUsed": "ashby/bjakcareer",
     "fetchedAt": "2026-12-28T09:12:00+07:00"
   },
@@ -8221,8 +8225,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-full-stack-engineer-3fb02fa6.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-full-stack-engineer-3fb02fa6/Truong_Tang_Quang_Fullstack_Engineer_CV.pdf)",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-full-stack-engineer-3fb02fa6.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-full-stack-engineer-3fb02fa6/Truong_Tang_Quang_Fullstack_Engineer_CV.pdf)",
     "queryUsed": "ashby/bjakcareer",
     "fetchedAt": "2026-12-28T09:12:00+07:00"
   },
@@ -8256,10 +8260,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-backend-software-engineer-ai-finance-agent-fdc22ac4.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-backend-software-engineer-ai-finance-agent-fdc22ac4/Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-29] Applied via Ashby bjakcareer/fdc22ac4 (UI verified: Success - Thank you so much for your interest in joining Bjak). CV variant: ai-native (strict-v2, Truong_Tang_Quang_AI_Software_Engineer_CV.pdf from cv-tailored/bjak-backend-software-engineer-ai-finance-agent-fdc22ac4.pdf).",
     "queryUsed": "ashby/bjakcareer",
-    "fetchedAt": "2026-12-28T09:12:00+07:00"
+    "fetchedAt": "2026-12-28T09:12:00+07:00",
+    "appliedAt": "2026-12-29T08:03:00Z"
   },
   {
     "id": "direct-zeyalabs-forward-deployed-engineer",
@@ -9082,11 +9087,12 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
+    "status": "applied",
     "queryUsed": "NodeJS",
     "fetchedAt": "2026-12-29T09:01:48.841016+07:00",
     "description": "Company: SiliconPrime Labs\nTitle: AI Backend Engineer\nLocation: Tan Binh, Ho Chi Minh City, Vietnam\nURL: https://vn.linkedin.com/jobs/view/ai-backend-engineer-at-siliconprime-labs-4505542600\n\nAbout SiliconPrime\nSiliconPrime develops AI-powered products, SaaS platforms, ERP solutions, and enterprise software for global clients. We build products that solve complex business problems across AI, automation, and enterprise operations.\nAbout the Role\nWe are looking for an AI Backend Engineer to build the services and workflows behind our AI-powered products.\nResponsibilities:\nDesign, build, and maintain backend services, APIs, and data models for AI and SaaS products.\nDevelop application workflows and integrate AI/LLM services with business systems.\nImprove the reliability, security, and scalability of backend systems.\nRequirements:\n5-8 years of experience in backend software development.\nStrong hands-on experience with at least one of Node.js, Go, or Python.\nExperience designing APIs and working with relational or NoSQL databases.\nUnderstanding of authentication, authorization, security fundamentals, Git, and code review.\nNice to Have:\nExperience building AI-powered applications or integrating LLM APIs.\nExperience with RAG, vector databases, search, or document processing.\nExperience with Docker, CI/CD, cloud services, message queues, or background jobs.\n",
-    "notes": "[BLOCKER - 2026-12-29] NEED_LOGIN: LinkedIn Easy Apply requires authenticated login (siliconprime.ai/careers lists US-only roles). Pre-built v2 CV: cv-tailored/siliconprime-labs-ai-backend-engineer-4505542600.pdf (Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)."
+    "notes": "[CONFIRMED - 2026-12-29] Applied via LinkedIn Easy Apply (Gmail confirmed: 1a2c0c7846e00860; UI: Application submitted). CV variant: ai-native (strict-v2, Truong_Tang_Quang_AI_Software_Engineer_CV.pdf from cv-tailored/siliconprime-labs-ai-backend-engineer-4505542600.pdf).",
+    "appliedAt": "2026-12-29T07:50:30Z"
   },
   {
     "id": "linkedin-4491715474",
@@ -9273,8 +9279,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-backend-developer-7be3e8ec.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-backend-developer-7be3e8ec/Truong_Tang_Quang_Backend_Engineer_CV.pdf)",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-28] ASHBY_CAPTCHA: Ashby reCAPTCHA Enterprise (bframe) enforced on bjakcareer Submit. Pre-built tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/bjak-backend-developer-7be3e8ec.pdf (upload: /Users/truongtangquang/Documents/CV/cv-tailored/ready/bjak-backend-developer-7be3e8ec/Truong_Tang_Quang_Backend_Engineer_CV.pdf)",
     "queryUsed": "ashby/bjakcareer",
     "fetchedAt": "2026-12-28T09:12:00+07:00"
   },
@@ -10918,8 +10924,8 @@
     "matchScore": 70,
     "matchLevel": "high",
     "recommendedTrack": "golang",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-29] ASHBY_RATE_LIMIT_OR_CAPTCHA: Supabase Ashby enforces 3-applications-per-60-day limit (4 prior apps in Dec) & invisible reCAPTCHA Enterprise bframe blocked submit. Pre-built v2 CV: cv-tailored/supabase-platform-engineer-compute-6b314e83.pdf (Truong_Tang_Quang_Backend_Engineer_CV.pdf).",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-29] ASHBY_RATE_LIMIT_OR_CAPTCHA: Supabase Ashby enforces 3-applications-per-60-day limit (4 prior apps in Dec) & invisible reCAPTCHA Enterprise bframe blocked submit. Pre-built v2 CV: cv-tailored/supabase-platform-engineer-compute-6b314e83.pdf (Truong_Tang_Quang_Backend_Engineer_CV.pdf).",
     "fetchedAt": "2026-12-29T02:14:30Z"
   },
   {
@@ -10954,8 +10960,8 @@
     "matchScore": 67,
     "matchLevel": "medium",
     "recommendedTrack": "golang",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-29] ASHBY_RATE_LIMIT_OR_CAPTCHA: Supabase Ashby enforces 3-applications-per-60-day limit (4 prior apps in Dec) & invisible reCAPTCHA Enterprise bframe blocked submit. Pre-built v2 CV: cv-tailored/supabase-cloud-platform-engineer-5d09daeb.pdf (Truong_Tang_Quang_Backend_Engineer_CV.pdf).",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-29] ASHBY_RATE_LIMIT_OR_CAPTCHA: Supabase Ashby enforces 3-applications-per-60-day limit (4 prior apps in Dec) & invisible reCAPTCHA Enterprise bframe blocked submit. Pre-built v2 CV: cv-tailored/supabase-cloud-platform-engineer-5d09daeb.pdf (Truong_Tang_Quang_Backend_Engineer_CV.pdf).",
     "fetchedAt": "2026-12-29T02:14:30Z"
   },
   {
@@ -10991,8 +10997,8 @@
     "matchScore": 74,
     "matchLevel": "high",
     "recommendedTrack": "ai-native",
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-29] UNLISTED_PERSONAL_FIELD + WAF_BLOCK: Greenhouse form requires unlisted Zip Code and opswat.com returns CloudFront 403 in headless Chrome. Pre-built v2 CV: cv-tailored/opswat-senior-agentic-software-engineer-finance-4766447005.pdf (Truong_Tang_Quang_AI_Software_Engineer_CV.pdf).",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 COMPANY ALREADY APPLIED] [BLOCKER - 2026-12-29] UNLISTED_PERSONAL_FIELD + WAF_BLOCK: Greenhouse form requires unlisted Zip Code and opswat.com returns CloudFront 403 in headless Chrome. Pre-built v2 CV: cv-tailored/opswat-senior-agentic-software-engineer-finance-4766447005.pdf (Truong_Tang_Quang_AI_Software_Engineer_CV.pdf).",
     "fetchedAt": "2026-12-29T02:14:30Z"
   }
 ]
