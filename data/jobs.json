@@ -607,9 +607,11 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "React",
-    "fetchedAt": "2026-12-29T09:00:08.377988+07:00"
+    "fetchedAt": "2026-12-29T09:00:08.377988+07:00",
+    "appliedAt": "2026-12-29T10:52:04Z",
+    "notes": "[CONFIRMED - 2026-12-29] Applied via ViecLam24h (ung-tuyen-nhieu-viec.html?id=201019803; UI: Ứng tuyển thành công! Hồ sơ của bạn đã được gửi đến Công Ty TNHH Dream Talent). CV variant: nodejs-fullstack (strict-v2, Truong_Tang_Quang_Fullstack_Engineer_CV.pdf from cv-tailored/dream-talent-fullstack-developer-201019803.pdf)."
   },
   {
     "id": "linkedin-4503970229",
@@ -2260,8 +2262,8 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA + unlisted required personal field CA_38556 (current gross USD monthly salary not in verified sources); opened in Chrome | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/covergo-senior-full-stack-engineer-ai-builder-30ed446e1d.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 USER REQUEST] User skipped CoverGo (customer-facing spoken English / Singapore-HK insurtech). [BLOCKER - 2026-12-08] Cloudflare Turnstile CAPTCHA + unlisted required personal field CA_38556 (current gross USD monthly salary not in verified sources); opened in Chrome | Tailored CV: /Users/truongtangquang/Documents/CV/cv-tailored/covergo-senior-full-stack-engineer-ai-builder-30ed446e1d.pdf",
     "queryUsed": "Wave-7 Direct ATS",
     "fetchedAt": "2026-12-08T09:26:00Z"
   },
@@ -3534,8 +3536,8 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-17] RECAPTCHA + UNLISTED_PERSONAL_FIELD: zalo.careers application form enforces Google reCAPTCHA v2 and requires unlisted Date of Birth (Day/Month/Year). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/zalo-senior-software-engineer-golang-typescript-8xLIOVez0YFglMLr.pdf",
+    "status": "ignored",
+    "notes": "[SKIPPED - 2026-12-29 USER REQUEST] User skipped Zalo Careers due to repeated form submission errors. [BLOCKER - 2026-12-17] RECAPTCHA + UNLISTED_PERSONAL_FIELD: zalo.careers application form enforces Google reCAPTCHA v2 and requires unlisted Date of Birth (Day/Month/Year). Tailored v2 CV ready: /Users/truongtangquang/Documents/CV/cv-tailored/zalo-senior-software-engineer-golang-typescript-8xLIOVez0YFglMLr.pdf",
     "queryUsed": "zalo.careers",
     "fetchedAt": "2026-12-17T09:15:00+07:00"
   },
@@ -4019,10 +4021,11 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "saved",
-    "notes": "[BLOCKER - 2026-12-25] CLOUDFLARE_CHALLENGE + NEED_LOGIN: TopCV gated by Cloudflare security and candidate login. Pre-built strict-v2 CV ready: cv-tailored/dong-do-partners-fullstack-developer-2323383.pdf (upload as Truong_Tang_Quang_Fullstack_Engineer_CV.pdf).",
+    "status": "applied",
+    "notes": "[CONFIRMED - 2026-12-29] Applied via TopCV (apply-job-success?apply_id=51245630; UI: Ứng tuyển việc làm thành công!). Expected salary: 25-30M VND Net; available immediately. CV variant: nodejs-fullstack (strict-v2, Truong_Tang_Quang_Fullstack_Engineer_CV.pdf from cv-tailored/dong-do-partners-fullstack-developer-2323383.pdf).",
     "queryUsed": "topcv golang hcmc",
-    "fetchedAt": "2026-12-25T02:10:00Z"
+    "fetchedAt": "2026-12-25T02:10:00Z",
+    "appliedAt": "2026-12-29T10:16:43Z"
   },
   {
     "id": "talenthunter-50924",
@@ -6355,7 +6358,8 @@
     ],
     "status": "new",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-29T09:00:13.964437+07:00"
+    "fetchedAt": "2026-12-29T09:00:13.964437+07:00",
+    "description": "GreenNode — Senior AI Engineer (Agentic), Ho Chi Minh City, On-site, Full-time (external: https://career.vng.com.vn/en/job-search/detail/6880-ai-engineer-greennode-vi).\nResearch, design, and optimize AI Agent architectures (planning, tool-use/function calling, memory, multi-agent orchestration) and Agentic RAG pipelines (BM25, hybrid dense/sparse retrieval, reranking, RAGAS, MCP/A2A, Python, LangChain/LangGraph/LlamaIndex, Milvus/Qdrant/pgvector, Langfuse/OpenTelemetry). Requires 4+ yrs AI/ML engineering (1-2 yrs LLM apps) and good English technical reading."
   },
   {
     "id": "linkedin-4502361567",
@@ -6385,9 +6389,12 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-29T09:00:13.964437+07:00"
+    "fetchedAt": "2026-12-29T09:00:13.964437+07:00",
+    "appliedAt": "2026-12-29T11:33:01Z",
+    "description": "Masan Group (The CrownX) — Senior AI Engineer (Agentic AI/CV/NLP), Ho Chi Minh City, On-site, Full-time.\nDevelop production AI solutions including a multi-agent platform for text-based use cases (expanding into voice and vision). Requires 3+ years applied AI/SWE experience across Agentic AI (RAG, tool-calling, routing/orchestration, memory, evaluation), NLP (classification, extraction, semantic search, intent detection, LLM text processing), and CV (object detection/OCR/video analytics), plus REST APIs, testing, containerization, and cloud/on-prem deployment. Plus: LangChain/LangGraph, vector DBs, hybrid search/reranking, Kafka/Spark/Airflow, Docker, CI/CD, MLOps/LLMOps.",
+    "notes": "[CONFIRMED - 2026-12-29] Applied via LinkedIn Easy Apply (UI verified: Your application was sent to Masan Group! / Application submitted). CV variant: ai-native (strict-v2, Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)."
   },
   {
     "id": "linkedin-4501425084",
@@ -7480,9 +7487,10 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "ignored",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-29T09:00:13.964437+07:00"
+    "fetchedAt": "2026-12-29T09:00:13.964437+07:00",
+    "notes": "[SKIPPED - 2026-12-29 LOW FIT] Heavy PyTorch/TensorFlow/Hugging Face transformer training loops & model fine-tuning core (~45-55% fit)."
   },
   {
     "id": "itviec-middle-senior-backend-engineer-java-spring-boot-smilegate-vietnam-3655",
