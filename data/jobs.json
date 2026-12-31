@@ -7243,35 +7243,39 @@
   },
   {
     "id": "itviec-agentic-ai-engineer-accenture-1445",
-    "externalId": "agentic-ai-engineer-accenture-1445",
+    "externalId": "1445",
     "platform": "itviec",
     "title": "Agentic AI Engineer",
     "company": "Accenture",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg4NDkxMywicHVyIjoiYmxvYl9pZCJ9fQ==--0640ba5f6948676ef2cd460a191662517dbdb99d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/Acc_Logo_Black_Purple_RGB.png",
-    "location": "Ho Chi Minh",
+    "location": "285 Cach Mang Thang 8, Viettel Tower, Ho Chi Minh",
     "workMode": "Hybrid",
-    "salary": "Sign in on ITviec",
+    "salary": "Negotiable",
     "postedAt": "Posted 13 days ago",
     "url": "https://itviec.com/it-jobs/agentic-ai-engineer-accenture-1445",
     "skills": [
-      "Python",
+      "Agentic AI",
+      "LLM",
       "RAG",
+      "MCP",
       "AWS",
-      "AI",
-      "English"
+      "Azure",
+      "Python"
     ],
     "matchedSkills": [
-      "AI",
+      "Agentic AI",
+      "LLM",
+      "RAG",
+      "MCP",
       "AWS",
-      "Agentic",
-      "RAG"
+      "Azure"
     ],
     "missingSkills": [
       "Python"
     ],
-    "matchScore": 62,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "matchScore": 68,
+    "matchLevel": "high",
+    "recommendedTrack": "AI-Native Software Engineering",
     "recommendedProjects": [
       "COSMO8 — In-Store AI Skin Curator Platform",
       "Pulse-SDMS & Pulseim Enterprise Messaging"
@@ -7281,9 +7285,12 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Senior Backend",
-    "fetchedAt": "2026-12-31T09:00:10.696443+07:00"
+    "fetchedAt": "2026-12-31T09:04:29Z",
+    "description": "Accenture — Agentic AI Engineer (Viettel Tower, 285 CMT8, HCMC, Hybrid). 2+ yrs SWE; GenAI, LLM, Agentic AI (prompting, tool/function calling, context management, RAG, multi-agent systems, agent harness), practical Claude Code/Codex & MCP, AWS/Azure/Gemini cloud AI.",
+    "appliedAt": "2026-12-31T09:09:42Z",
+    "notes": "[CONFIRMED - 2026-12-31] Applied via ITviec (thankyou/agentic-ai-engineer-accenture-1445; UI: Amazing! We have received your CV; honest Go/TS primary & Basic English in cover letter). CV variant: ai-native (strict-v2, Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)."
   },
   {
     "id": "itviec-fullstack-developer-python-golang-c-oceannet-software-1823",
@@ -7579,36 +7586,45 @@
   },
   {
     "id": "itviec-remote-fullstack-engineer-ai-python-reactjs-geointegrate-0928",
-    "externalId": "remote-fullstack-engineer-ai-python-reactjs-geointegrate-0928",
+    "externalId": "0928",
     "platform": "itviec",
     "title": "Remote FullStack Engineer (AI/Python/ReactJS)",
     "company": "GeoIntegrate",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODM5OTYwNiwicHVyIjoiYmxvYl9pZCJ9fQ==--7c1c8db7ea167d5f055bbec8a02acec6ed2a3ac5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/Screenshot%202026-12-16%20093352.png",
-    "location": "Ha Noi - Da Nang - Ho Chi Minh",
+    "location": "Remote, Ho Chi Minh",
     "workMode": "Remote",
-    "salary": "Sign in on ITviec",
+    "salary": "1,000 - 1,800 USD",
     "postedAt": "Posted 9 days ago",
     "url": "https://itviec.com/it-jobs/remote-fullstack-engineer-ai-python-reactjs-geointegrate-0928",
     "skills": [
-      "Python",
-      "Django",
-      "English",
-      "AI",
+      "ReactJS",
       "TypeScript",
-      "ReactJS"
+      "JavaScript",
+      "AI Coding Agents",
+      "SQL",
+      "REST API",
+      "Docker",
+      "GitLab CI/CD",
+      "Python",
+      "Django"
     ],
     "matchedSkills": [
-      "AI",
       "ReactJS",
-      "TypeScript"
+      "TypeScript",
+      "JavaScript",
+      "AI Coding Agents",
+      "SQL",
+      "REST API",
+      "Docker",
+      "GitLab CI/CD"
     ],
     "missingSkills": [
       "Python",
       "Django"
     ],
-    "matchScore": 60,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "matchScore": 74,
+    "matchLevel": "high",
+    "recommendedTrack": "Backend & Full-Stack Software Engineering (TypeScript / React / AI)",
     "recommendedProjects": [
       "COSMO8 — In-Store AI Skin Curator Platform",
       "Pulse-SDMS & Pulseim Enterprise Messaging"
@@ -7619,9 +7635,12 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-31T09:00:11.480519+07:00"
+    "fetchedAt": "2026-12-31T09:04:29Z",
+    "description": "GeoIntegrate — Remote FullStack Engineer (AI/Python/ReactJS) (Remote VN, 1,000 - 1,800 USD). 2-5 yrs SWE; ReactJS, JavaScript, TypeScript; Python/Django or similar backend frameworks; SQL, REST APIs; directing & reviewing AI coding agents (Claude Code, Codex); Git, CI/CD, Docker, Linux, GitLab CI/CD, automated tests.",
+    "appliedAt": "2026-12-31T09:09:42Z",
+    "notes": "[CONFIRMED - 2026-12-31] Applied via ITviec (thankyou/remote-fullstack-engineer-ai-python-reactjs-geointegrate-0928; UI: Amazing! We have received your CV; honest Node.js/Go primary & Basic English in cover letter). CV variant: nodejs-fullstack (strict-v2, Truong_Tang_Quang_Fullstack_Engineer_CV.pdf)."
   },
   {
     "id": "itviec-senior-full-stack-python-php-angular-soxes-ag-5401",
@@ -7792,36 +7811,49 @@
   },
   {
     "id": "itviec-full-stack-engineers-ai-experienced-c-net-nodejs-devblock-vietnam-5219",
-    "externalId": "full-stack-engineers-ai-experienced-c-net-nodejs-devblock-vietnam-5219",
+    "externalId": "5219",
     "platform": "itviec",
     "title": "Full-stack Engineers (AI-experienced) C#, .NET, NodeJS",
     "company": "DEVBLOCK VIETNAM",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzYxMjQxNiwicHVyIjoiYmxvYl9pZCJ9fQ==--dd6fdf5b8a6f10e12fe68c311c6e789aa379bcc7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--38cf628da18014271cd7a04458be413e21f554ca/DB_8.jpg",
-    "location": "Ho Chi Minh",
-    "workMode": "At office",
-    "salary": "Xem chi tiết trên ITviec",
+    "location": "253 Hoang Van Thu, Tan Son Hoa, Ho Chi Minh",
+    "workMode": "Hybrid",
+    "salary": "Negotiable",
     "postedAt": "Posted 15 days ago",
     "url": "https://itviec.com/it-jobs/full-stack-engineers-ai-experienced-c-net-nodejs-devblock-vietnam-5219",
     "skills": [
-      "AI",
-      "AWS",
-      "Software Architecture",
       "NodeJS",
-      ".NET",
-      "C#"
+      "TypeScript",
+      "React",
+      "AI",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Azure",
+      "Docker",
+      "CI/CD",
+      "C#",
+      ".NET"
     ],
     "matchedSkills": [
+      "NodeJS",
+      "TypeScript",
+      "React",
       "AI",
+      "LLM",
+      "RAG",
       "AWS",
-      "Node.js"
+      "Azure",
+      "Docker",
+      "CI/CD"
     ],
     "missingSkills": [
       "C#",
       ".NET"
     ],
-    "matchScore": 59,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "matchScore": 88,
+    "matchLevel": "high",
+    "recommendedTrack": "Backend & Full-Stack Software Engineering (Node.js / AI)",
     "recommendedProjects": [
       "Busk 3PL Logistics & Kumho Electric BEMS IoT",
       "COSMO8 — In-Store AI Skin Curator Platform"
@@ -7832,9 +7864,12 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "NodeJS",
-    "fetchedAt": "2026-12-31T09:00:10.282144+07:00"
+    "fetchedAt": "2026-12-31T09:04:29Z",
+    "description": "DEVBLOCK VIETNAM — Full-stack Engineers (AI-experienced) C#, .NET, NodeJS (TTC Building, 253 Hoang Van Thu, HCMC, Hybrid). 5+ yrs full-stack with C#/.NET or Node.js/TypeScript + React/Angular/Vue; shipped production AI feature (LLM API, RAG, or agent workflow); daily Claude Code/Cursor/Copilot; SQL/NoSQL, REST API, AWS/Azure, Docker, CI/CD.",
+    "appliedAt": "2026-12-31T09:09:42Z",
+    "notes": "[CONFIRMED - 2026-12-31] Applied via ITviec (thankyou/full-stack-engineers-ai-experienced-c-net-nodejs-devblock-vietnam-5219; UI: Amazing! We have received your CV; described shipped 7-stage GPT-4o RAG & multi-LLM failover gateway in cover letter; honest Basic English & immediate start). CV variant: nodejs-fullstack (strict-v2, Truong_Tang_Quang_Fullstack_Engineer_CV.pdf)."
   },
   {
     "id": "linkedin-4499816561",
@@ -7876,33 +7911,41 @@
   },
   {
     "id": "itviec-agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
-    "externalId": "agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
+    "externalId": "4439",
     "platform": "itviec",
     "title": "Agentic AI Engineer (LLM, Python)",
     "company": "CÔNG TY TNHH NEXLAB IT SOLUTIONS",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODA2NjEyMSwicHVyIjoiYmxvYl9pZCJ9fQ==--2daef7638bfe1f6fb7ebdcbd3e75a71e14258485/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--38cf628da18014271cd7a04458be413e21f554ca/nexlab%20IT.jpg",
-    "location": "Ho Chi Minh",
-    "workMode": "At office",
-    "salary": "Sign in on ITviec",
+    "location": "20 Song Thao, Tan Son Hoa, Ho Chi Minh",
+    "workMode": "On-site",
+    "salary": "Negotiable",
     "postedAt": "Posted 30 days ago",
     "url": "https://itviec.com/it-jobs/agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439",
     "skills": [
       "Agentic AI",
       "LLM",
-      "AI",
+      "RAG",
+      "MCP",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
       "Python"
     ],
     "matchedSkills": [
-      "AI",
-      "Agentic",
-      "LLM"
+      "Agentic AI",
+      "LLM",
+      "RAG",
+      "MCP",
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
     ],
     "missingSkills": [
       "Python"
     ],
-    "matchScore": 58,
-    "matchLevel": "medium",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "matchScore": 75,
+    "matchLevel": "high",
+    "recommendedTrack": "AI-Native Software Engineering",
     "recommendedProjects": [
       "COSMO8 — In-Store AI Skin Curator Platform",
       "RMN — Retail Media Network Platform"
@@ -7912,9 +7955,12 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-31T09:00:11.480519+07:00"
+    "fetchedAt": "2026-12-31T09:04:29Z",
+    "description": "CÔNG TY TNHH NEXLAB IT SOLUTIONS — Agentic AI Engineer (LLM, Python) (20 Song Thao, HCMC, On-site). 5+ yrs SWE (2+ yrs production LLM/GenAI); shipped production agentic AI system; tool calling, structured outputs, production RAG (embeddings, vector DBs, hybrid retrieval), backend/platform (APIs, async queues, DBs, Docker/K8s, CI/CD, observability, daily Claude Code), AI security/OWASP, model routing & latency optimization.",
+    "appliedAt": "2026-12-31T09:09:42Z",
+    "notes": "[CONFIRMED - 2026-12-31] Applied via ITviec (thankyou/agentic-ai-engineer-llm-python-cong-ty-tnhh-nexlab-it-solutions-4439; UI: Amazing! We have received your CV; honest Go/TS primary & Basic English in cover letter). CV variant: ai-native (strict-v2, Truong_Tang_Quang_AI_Software_Engineer_CV.pdf)."
   },
   {
     "id": "linkedin-4495175374",
@@ -9320,34 +9366,36 @@
   },
   {
     "id": "itviec-software-engineer-hubble-pte-ltd-2152",
-    "externalId": "software-engineer-hubble-pte-ltd-2152",
+    "externalId": "2152",
     "platform": "itviec",
     "title": "Software Engineer",
     "company": "Hubble Pte. Ltd",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE2MzIxMiwicHVyIjoiYmxvYl9pZCJ9fQ==--49613b4373493d500e8a6edb7e80b7215f69eba3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/Logo.png",
-    "location": "Ho Chi Minh",
+    "location": "261 Hoang Van Thu st, Ho Chi Minh",
     "workMode": "Hybrid",
-    "salary": "Sign in on ITviec",
+    "salary": "1,000 - 3,000 USD",
     "postedAt": "Posted 11 days ago",
     "url": "https://itviec.com/it-jobs/software-engineer-hubble-pte-ltd-2152",
     "skills": [
-      "English",
+      "Golang",
       "ReactJS",
-      "React Native",
       "Ruby on Rails",
-      "Golang"
+      "React Native",
+      "AWS",
+      "English"
     ],
     "matchedSkills": [
       "Golang",
-      "ReactJS"
+      "ReactJS",
+      "AWS"
     ],
     "missingSkills": [
       "Ruby",
       "Ruby on Rails"
     ],
-    "matchScore": 50,
-    "matchLevel": "medium",
-    "recommendedTrack": "Fullstack (Go/Node + React/Flutter)",
+    "matchScore": 88,
+    "matchLevel": "high",
+    "recommendedTrack": "Backend & Full-Stack Software Engineering (Golang / React)",
     "recommendedProjects": [
       "COSMO8 — In-Store AI Skin Curator Platform",
       "Pulse-SDMS & Pulseim Enterprise Messaging"
@@ -9357,9 +9405,12 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "Golang",
-    "fetchedAt": "2026-12-31T09:00:09.666994+07:00"
+    "fetchedAt": "2026-12-31T09:04:29Z",
+    "description": "Hubble Pte. Ltd — Software Engineer (Hybrid 3 days/week, 261 Hoang Van Thu, HCMC, 1,000 - 3,000 USD). Min 2+ yrs SWE; web app architecture & design patterns; Golang, ReactJS, Ruby on Rails, React Native; deploying on scalable cloud platforms (AWS).",
+    "appliedAt": "2026-12-31T09:09:42Z",
+    "notes": "[CONFIRMED - 2026-12-31] Applied via ITviec (thankyou/software-engineer-hubble-pte-ltd-2152; UI: Amazing! We have received your CV; honest Basic conversational English & immediate start in cover letter). CV variant: golang (strict-v2, Truong_Tang_Quang_Backend_Engineer_CV.pdf)."
   },
   {
     "id": "itviec-backend-developer-shinhan-ds-1247",
@@ -9480,35 +9531,37 @@
   },
   {
     "id": "itviec-software-engineer-ai-coding-agent-net-java-ol-vietnam-5207",
-    "externalId": "software-engineer-ai-coding-agent-net-java-ol-vietnam-5207",
+    "externalId": "5207",
     "platform": "itviec",
     "title": "Software Engineer (AI Coding Agent/.Net/Java)",
     "company": "OL Vietnam",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MzUwNTU3OSwicHVyIjoiYmxvYl9pZCJ9fQ==--e4cfca1f2bf8f941ce0dbe416dce4b6bc1540204/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/2023%20OL%20Vietnam%20Logo%20PNG.png",
-    "location": "Ho Chi Minh - Ha Noi - Others",
-    "workMode": "At office",
-    "salary": "Sign in on ITviec",
+    "location": "37 Ton Duc Thang, Saigon Trade Center, Ho Chi Minh",
+    "workMode": "On-site",
+    "salary": "Negotiable",
     "postedAt": "Posted 9 days ago",
     "url": "https://itviec.com/it-jobs/software-engineer-ai-coding-agent-net-java-ol-vietnam-5207",
     "skills": [
-      ".NET",
-      "Java",
-      "PostgreSql",
-      "AI",
+      "AI Coding Agent",
+      "Backend",
+      "PostgreSQL",
       "Software Architecture",
-      "English"
+      ".NET",
+      "Java"
     ],
     "matchedSkills": [
-      "AI",
-      "PostgreSQL"
+      "AI Coding Agent",
+      "Backend",
+      "PostgreSQL",
+      "Software Architecture"
     ],
     "missingSkills": [
-      "Java",
-      ".NET"
+      ".NET",
+      "Java"
     ],
-    "matchScore": 47,
-    "matchLevel": "low",
-    "recommendedTrack": "AI-Native (LLM / RAG / Agents)",
+    "matchScore": 85,
+    "matchLevel": "high",
+    "recommendedTrack": "AI-Native Backend Software Engineering",
     "recommendedProjects": [
       "COSMO8 — In-Store AI Skin Curator Platform",
       "Pulse-SDMS & Pulseim Enterprise Messaging"
@@ -9518,9 +9571,12 @@
       "Lợi thế mạnh về AI/LLM/RAG/Agentic",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "new",
+    "status": "applied",
     "queryUsed": "AI Engineer",
-    "fetchedAt": "2026-12-31T09:00:11.480519+07:00"
+    "fetchedAt": "2026-12-31T09:04:29Z",
+    "description": "OL Vietnam (Orange Logic) — Software Engineer (AI Coding Agent/.Net/Java) (37 Ton Duc Thang, District 1, HCMC). 3+ yrs web applications; proficiency with ANY backend programming language (C#/.NET optional); must demonstrate ability to use AI coding agents for feature/bugfix delivery, review, unit testing, PR quality; PostgreSQL, scalable architecture.",
+    "appliedAt": "2026-12-31T09:09:42Z",
+    "notes": "[CONFIRMED - 2026-12-31] Applied via ITviec (thankyou/software-engineer-ai-coding-agent-net-java-ol-vietnam-5207; UI: Amazing! We have received your CV; honest Basic English & immediate start in cover letter). CV variant: master (strict-v2, Truong_Tang_Quang_Software_Engineer_CV.pdf)."
   },
   {
     "id": "itviec-ho-chi-minh-technical-architect-one-tech-stop-vietnam-company-ltd-2843",
