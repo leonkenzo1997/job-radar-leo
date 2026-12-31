@@ -268,12 +268,12 @@
     "title": "Senior/Lead Back-end Dev (TypeScript/NestJS/Python)",
     "company": "MERLOT TECHNOLOGIES",
     "companyLogo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODM0MjIxNCwicHVyIjoiYmxvYl9pZCJ9fQ==--b7bda6073a056f96fa027868162d7ba3829dc044/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/unnamed.png",
-    "location": "Ho Chi Minh",
+    "location": "Ho Chi Minh (Floor 8, MORE Building, 89 Phan Dinh Phung, Phu Nhuan)",
     "workMode": "At office",
     "salary": "Xem chi tiết trên ITviec",
     "postedAt": "Posted 22 days ago",
     "url": "https://itviec.com/it-jobs/senior-lead-back-end-dev-typescript-nestjs-python-merlot-technologies-0504",
-    "description": "Company: MERLOT TECHNOLOGIES\nTitle: Senior/Lead Back-end Dev (TypeScript/NestJS/Python)\nLocation: Ho Chi Minh City, Vietnam\nStack: TypeScript, NestJS, Node.js, PostgreSQL, Redis, Microservices, Docker, AWS, CI/CD, Python.\nNote: Full JD scrape on ITviec was blocked by Cloudflare Anti-Bot Challenge (Ray ID a66a9ddd7f9dd76d) and ITviec login wall.",
+    "description": "Company: MERLOT TECHNOLOGIES (merlottech.com, Tax ID 0319772441)\nTitle: Senior/Lead Back-end Dev (TypeScript/NestJS/Python)\nLocation: Floor 8, MORE Building, 89 Phan Dinh Phung, Cau Kieu / Phu Nhuan, Ho Chi Minh City (At office, Mon-Fri, No OT)\n\nProject Focus:\n- Design and build scalable backend services and microservices for a secure End-to-End Encrypted (E2EE) real-time chat application.\n- Build custom integrations, Matrix Application Services (AS), Identity Servers, and Push Notification Gateways (FCM/APNs) on top of the Matrix protocol (Synapse/Dendrite).\n\nCore Tech Stack:\n- TypeScript, NestJS, PostgreSQL, Redis, RDS, RabbitMQ, REST APIs, WebSockets, Microservices.\n- Infrastructure & DevOps: Docker, AWS, Ubuntu server, CI/CD pipelines, GitHub, Agile.\n- Bonus / Nice-to-have: Python or Go, Matrix protocol (Client-Server API / Application Services / Synapse / Dendrite), E2EE & cryptography, Push Gateways.\n\nRequirements:\n- 5+ years of backend development experience.\n- Strong architecture, design, and coding expertise in TypeScript & NestJS.\n- High-integrity, high-performance PostgreSQL & Redis database design, RESTful APIs, WebSockets, and microservices.\n- Solid DevOps mindset (Docker, AWS, CI/CD) and code review/leadership skills.\n- Proficient in reading and writing technical documents in English.\n\nBenefits:\n- Competitive base salary (hidden on ITviec), annual salary review, 13th-month salary + performance bonus, premium health insurance (family coverage for Lead+), lunch/parking/phone allowances.\n\nTake-Home Assignment (Received 2026-12-31, Deadline 2027-01-08):\n- Bank Reconciliation System: HTTP(s) API to import Excel/CSV files with >1M transaction records (date, content, amount, type: Deposit/Withdraw), optional client auth.\n- Minimum 2 backend web services with inter-service communication, solution/component/infra diagrams, detailed README + CURL commands, unit tests recommended, submitted via public GitHub repo.",
     "skills": [
       "TypeScript",
       "DevOps",
@@ -309,9 +309,9 @@
       "Trùng khớp Core Backend (Golang / Node.js / NestJS / TypeScript)",
       "Phù hợp địa điểm làm việc (TP.HCM / Remote / Hybrid)"
     ],
-    "status": "applied",
+    "status": "interviewing",
     "appliedAt": "2026-12-21T06:34:00Z",
-    "notes": "[CONFIRMED - 2026-12-21] Applied via ITviec (thankyou page verified) | Tailored CV: cv-variants/CV-English-Truong-Tang-Quang-NodeJS-Fullstack.pdf (nodejs-fullstack, 2p, strict-v2).",
+    "notes": "[CONFIRMED - 2026-12-21] Applied via ITviec (thankyou page verified) | Tailored CV: cv-variants/CV-English-Truong-Tang-Quang-NodeJS-Fullstack.pdf (nodejs-fullstack, 2p, strict-v2). | [TEST INVITE - 2026-12-31] Received Senior Backend Developer take-home assignment (Bank Reconciliation System, saved at JD/Merlot-Technologies-Assignment-BE.pdf) from HR Vo Thi Phuong Vy (hr.ta@merlottech.com, Zalo 086 203 9651); deadline 2027-01-08 via email reply with public GitHub repo link.",
     "queryUsed": "Senior Backend",
     "fetchedAt": "2026-12-31T09:00:10.696443+07:00"
   },
